@@ -1,0 +1,2539 @@
+{
+ "games": 20000,
+ "seed": 7,
+ "pool": "all",
+ "champions": [
+  {
+   "name": "Ed, Lovable Oaf",
+   "games": 1290,
+   "wins": 685,
+   "rate": 0.5310077519379846,
+   "ci": [
+    0.5037230520891699,
+    0.5581083189225522
+   ],
+   "tier": 1,
+   "isNew": true
+  },
+  {
+   "name": "Richie, Reliable Repairman",
+   "games": 1368,
+   "wins": 709,
+   "rate": 0.5182748538011696,
+   "ci": [
+    0.49178226722360574,
+    0.5446650893808301
+   ],
+   "tier": 1,
+   "isNew": true
+  },
+  {
+   "name": "Johnny, Precocious Scamp",
+   "games": 1294,
+   "wins": 667,
+   "rate": 0.5154559505409583,
+   "ci": [
+    0.48822026089454507,
+    0.5426001412254055
+   ],
+   "tier": 1,
+   "isNew": true
+  },
+  {
+   "name": "Lightweight Champ",
+   "games": 1309,
+   "wins": 654,
+   "rate": 0.49961802902979374,
+   "ci": [
+    0.4725721041794124,
+    0.5266661893054986
+   ],
+   "tier": 1,
+   "isNew": true
+  },
+  {
+   "name": "Training Dummy #8",
+   "games": 1337,
+   "wins": 646,
+   "rate": 0.4831712789827973,
+   "ci": [
+    0.45647145742813694,
+    0.5099675313383214
+   ],
+   "tier": 1,
+   "isNew": true
+  },
+  {
+   "name": "Vinnie, Strong and Silent",
+   "games": 1380,
+   "wins": 628,
+   "rate": 0.45507246376811594,
+   "ci": [
+    0.4289593828780267,
+    0.4814349859572505
+   ],
+   "tier": 1,
+   "isNew": true
+  },
+  {
+   "name": "Billy the Kid",
+   "games": 641,
+   "wins": 372,
+   "rate": 0.5803432137285491,
+   "ci": [
+    0.5417708520731611,
+    0.6179582969147454
+   ],
+   "tier": 2,
+   "isNew": true
+  },
+  {
+   "name": "Diogenes the Dog",
+   "games": 659,
+   "wins": 352,
+   "rate": 0.5341426403641881,
+   "ci": [
+    0.49596850134239134,
+    0.5719210215843531
+   ],
+   "tier": 2,
+   "isNew": true
+  },
+  {
+   "name": "Hard Puncher",
+   "games": 650,
+   "wins": 340,
+   "rate": 0.5230769230769231,
+   "ci": [
+    0.4846562641463498,
+    0.5612264083541457
+   ],
+   "tier": 2,
+   "isNew": true
+  },
+  {
+   "name": "Plato",
+   "games": 658,
+   "wins": 341,
+   "rate": 0.5182370820668692,
+   "ci": [
+    0.48006308753326066,
+    0.5561993655975186
+   ],
+   "tier": 2,
+   "isNew": true
+  },
+  {
+   "name": "Socrates",
+   "games": 641,
+   "wins": 327,
+   "rate": 0.5101404056162246,
+   "ci": [
+    0.47149568369633527,
+    0.54866430598175
+   ],
+   "tier": 2,
+   "isNew": true
+  },
+  {
+   "name": "Aristotle",
+   "games": 649,
+   "wins": 327,
+   "rate": 0.5038520801232665,
+   "ci": [
+    0.46547552866128766,
+    0.5421832970017828
+   ],
+   "tier": 2,
+   "isNew": true
+  },
+  {
+   "name": "Deborah Sampson",
+   "games": 692,
+   "wins": 345,
+   "rate": 0.4985549132947977,
+   "ci": [
+    0.4614120137244316,
+    0.535713768924953
+   ],
+   "tier": 2,
+   "isNew": true
+  },
+  {
+   "name": "Arthur, Honorable Outlaw",
+   "games": 684,
+   "wins": 339,
+   "rate": 0.4956140350877193,
+   "ci": [
+    0.4582735088773563,
+    0.5330035525856317
+   ],
+   "tier": 2,
+   "isNew": true
+  },
+  {
+   "name": "Barefoot Martial Artist",
+   "games": 700,
+   "wins": 342,
+   "rate": 0.48857142857142855,
+   "ci": [
+    0.45170410865590604,
+    0.5255635038296305
+   ],
+   "tier": 2,
+   "isNew": true
+  },
+  {
+   "name": "Edward, Degenerate Gambler",
+   "games": 637,
+   "wins": 310,
+   "rate": 0.48665620094191525,
+   "ci": [
+    0.448037441477984,
+    0.5254349423372989
+   ],
+   "tier": 2,
+   "isNew": true
+  },
+  {
+   "name": "Sister Agnes, Plague Doctor",
+   "games": 689,
+   "wins": 301,
+   "rate": 0.43686502177068215,
+   "ci": [
+    0.40028005357837326,
+    0.474150119205709
+   ],
+   "tier": 2,
+   "isNew": true
+  },
+  {
+   "name": "Garl, Lonesome Knight",
+   "games": 646,
+   "wins": 277,
+   "rate": 0.42879256965944273,
+   "ci": [
+    0.3911595957401138,
+    0.46726744247966173
+   ],
+   "tier": 2,
+   "isNew": true
+  },
+  {
+   "name": "Fumito the Fourth Sword",
+   "games": 477,
+   "wins": 278,
+   "rate": 0.5828092243186582,
+   "ci": [
+    0.5380683501679837,
+    0.6262269187937699
+   ],
+   "tier": 3,
+   "isNew": false
+  },
+  {
+   "name": "Charles Bronson",
+   "games": 507,
+   "wins": 286,
+   "rate": 0.5641025641025641,
+   "ci": [
+    0.5206162492729236,
+    0.6066247585071789
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "Desert Death Dealer",
+   "games": 484,
+   "wins": 258,
+   "rate": 0.5330578512396694,
+   "ci": [
+    0.4885241311175422,
+    0.5770709308861901
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "Saharan Silent Slayer",
+   "games": 482,
+   "wins": 253,
+   "rate": 0.524896265560166,
+   "ci": [
+    0.4802931731721909,
+    0.5691056432321682
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "Theodore, Rough Rider",
+   "games": 489,
+   "wins": 255,
+   "rate": 0.5214723926380368,
+   "ci": [
+    0.4772013548677656,
+    0.5654086845444918
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "Joan Of Arc",
+   "games": 450,
+   "wins": 233,
+   "rate": 0.5177777777777778,
+   "ci": [
+    0.4716544314402018,
+    0.563600159588915
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "Jack, The Last Cowboy",
+   "games": 473,
+   "wins": 244,
+   "rate": 0.5158562367864693,
+   "ci": [
+    0.47087231431761345,
+    0.5605846726566773
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "Wielder of the 4th Flame",
+   "games": 474,
+   "wins": 242,
+   "rate": 0.510548523206751,
+   "ci": [
+    0.4656420309005301,
+    0.5552854061413683
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "Agustina de Aragón",
+   "games": 510,
+   "wins": 259,
+   "rate": 0.5078431372549019,
+   "ci": [
+    0.4645571705816845,
+    0.5510118296705332
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "sasaki kojiro",
+   "games": 470,
+   "wins": 238,
+   "rate": 0.5063829787234042,
+   "ci": [
+    0.46131445474320293,
+    0.5513480046103024
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "Daniel Daly",
+   "games": 451,
+   "wins": 216,
+   "rate": 0.4789356984478936,
+   "ci": [
+    0.4332029509030682,
+    0.525024264901291
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "John, Lone Gunfighter",
+   "games": 477,
+   "wins": 227,
+   "rate": 0.4758909853249476,
+   "ci": [
+    0.4314436550384989,
+    0.5207235451371931
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "Miyamoto Musashi",
+   "games": 472,
+   "wins": 219,
+   "rate": 0.4639830508474576,
+   "ci": [
+    0.4194638888164271,
+    0.5090837623347123
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "Götz the Iron Hand",
+   "games": 505,
+   "wins": 230,
+   "rate": 0.45544554455445546,
+   "ci": [
+    0.4125089401251188,
+    0.49905489427835764
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "D.D. Cyber Savant",
+   "games": 487,
+   "wins": 221,
+   "rate": 0.4537987679671458,
+   "ci": [
+    0.41011420791382985,
+    0.49820652121752335
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "Wild Bill Hickok",
+   "games": 440,
+   "wins": 195,
+   "rate": 0.4431818181818182,
+   "ci": [
+    0.3974552606308154,
+    0.4898919371081978
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "Benkei",
+   "games": 486,
+   "wins": 213,
+   "rate": 0.4382716049382716,
+   "ci": [
+    0.3948127375324485,
+    0.48269868656873033
+   ],
+   "tier": 3,
+   "isNew": true
+  },
+  {
+   "name": "Ivar The Boneless",
+   "games": 442,
+   "wins": 244,
+   "rate": 0.5520361990950227,
+   "ci": [
+    0.5054250965956203,
+    0.59775056040902
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Fashionable Fist Fighter",
+   "games": 460,
+   "wins": 246,
+   "rate": 0.5347826086956522,
+   "ci": [
+    0.48910073043452695,
+    0.5798883382475404
+   ],
+   "tier": 4,
+   "isNew": false
+  },
+  {
+   "name": "Bass Reaves",
+   "games": 443,
+   "wins": 233,
+   "rate": 0.5259593679458239,
+   "ci": [
+    0.4794375529493939,
+    0.5720348256295028
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "George S. Patton",
+   "games": 410,
+   "wins": 213,
+   "rate": 0.5195121951219512,
+   "ci": [
+    0.4711938337504789,
+    0.5674683017139113
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Boris the Bear-Wrestler",
+   "games": 461,
+   "wins": 239,
+   "rate": 0.5184381778741866,
+   "ci": [
+    0.47286230524506445,
+    0.5637092924776866
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Simo Häyhä",
+   "games": 465,
+   "wins": 236,
+   "rate": 0.5075268817204301,
+   "ci": [
+    0.46221045529575455,
+    0.5527199604352728
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Grigori Rasputin",
+   "games": 470,
+   "wins": 238,
+   "rate": 0.5063829787234042,
+   "ci": [
+    0.46131445474320293,
+    0.5513480046103024
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Spartacus",
+   "games": 476,
+   "wins": 241,
+   "rate": 0.5063025210084033,
+   "ci": [
+    0.46151753109689714,
+    0.5509865952648022
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Ching Shih",
+   "games": 436,
+   "wins": 220,
+   "rate": 0.5045871559633027,
+   "ci": [
+    0.4578209621836197,
+    0.5512732208131682
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Hannibal, General of Cartha",
+   "games": 421,
+   "wins": 212,
+   "rate": 0.503562945368171,
+   "ci": [
+    0.4559860802955259,
+    0.5510753750798424
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Hugh Glass",
+   "games": 474,
+   "wins": 235,
+   "rate": 0.4957805907172996,
+   "ci": [
+    0.45098451065177997,
+    0.5406445145314606
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Okami, Nameless Ronin",
+   "games": 452,
+   "wins": 221,
+   "rate": 0.4889380530973451,
+   "ci": [
+    0.44314173995695155,
+    0.5349208151060354
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Il Duce",
+   "games": 439,
+   "wins": 214,
+   "rate": 0.4874715261958998,
+   "ci": [
+    0.44102517242410133,
+    0.5341352461092975
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Bloody Maria",
+   "games": 439,
+   "wins": 211,
+   "rate": 0.4806378132118451,
+   "ci": [
+    0.4342708735977222,
+    0.5273406823175306
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Stonewall Jackson",
+   "games": 439,
+   "wins": 208,
+   "rate": 0.47380410022779046,
+   "ci": [
+    0.42752521809666144,
+    0.5205374752004454
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Geronimo",
+   "games": 418,
+   "wins": 197,
+   "rate": 0.47129186602870815,
+   "ci": [
+    0.42391669019588313,
+    0.5191899166442198
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Al Capone",
+   "games": 455,
+   "wins": 210,
+   "rate": 0.46153846153846156,
+   "ci": [
+    0.41624451922507244,
+    0.5074764337138067
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Napoleon Bonaparte",
+   "games": 442,
+   "wins": 203,
+   "rate": 0.4592760180995475,
+   "ci": [
+    0.41336719980252395,
+    0.5058866338460185
+   ],
+   "tier": 4,
+   "isNew": true
+  },
+  {
+   "name": "Setsuo the Seventh Sword",
+   "games": 652,
+   "wins": 403,
+   "rate": 0.6180981595092024,
+   "ci": [
+    0.5802155286582267,
+    0.6545972676023338
+   ],
+   "tier": 5,
+   "isNew": false
+  },
+  {
+   "name": "Warren Wanton Werewolf",
+   "games": 625,
+   "wins": 361,
+   "rate": 0.5776,
+   "ci": [
+    0.5385164809725199,
+    0.61573540058239
+   ],
+   "tier": 5,
+   "isNew": false
+  },
+  {
+   "name": "Cleopatra, Jewel of the Nile",
+   "games": 654,
+   "wins": 348,
+   "rate": 0.5321100917431193,
+   "ci": [
+    0.4937920131099771,
+    0.570053143535635
+   ],
+   "tier": 5,
+   "isNew": true
+  },
+  {
+   "name": "Gilgamesh, the First Hero",
+   "games": 626,
+   "wins": 330,
+   "rate": 0.5271565495207667,
+   "ci": [
+    0.48799915573070857,
+    0.5659826708110758
+   ],
+   "tier": 5,
+   "isNew": true
+  },
+  {
+   "name": "Attila the Hun",
+   "games": 664,
+   "wins": 329,
+   "rate": 0.4954819277108434,
+   "ci": [
+    0.45758762138559483,
+    0.5334282123091015
+   ],
+   "tier": 5,
+   "isNew": true
+  },
+  {
+   "name": "Alexander, World Conquerer",
+   "games": 639,
+   "wins": 314,
+   "rate": 0.49139280125195617,
+   "ci": [
+    0.45279774227302083,
+    0.5300907328972233
+   ],
+   "tier": 5,
+   "isNew": true
+  },
+  {
+   "name": "Vlad the Impaler",
+   "games": 665,
+   "wins": 325,
+   "rate": 0.48872180451127817,
+   "ci": [
+    0.45090269313441916,
+    0.5266704721710882
+   ],
+   "tier": 5,
+   "isNew": true
+  },
+  {
+   "name": "Lü Bu",
+   "games": 678,
+   "wins": 325,
+   "rate": 0.47935103244837757,
+   "ci": [
+    0.4419687114712519,
+    0.5169660323167481
+   ],
+   "tier": 5,
+   "isNew": true
+  },
+  {
+   "name": "Lesser Dragon Tarn",
+   "games": 650,
+   "wins": 310,
+   "rate": 0.47692307692307695,
+   "ci": [
+    0.4387735916458542,
+    0.5153437358536502
+   ],
+   "tier": 5,
+   "isNew": true
+  },
+  {
+   "name": "Achilles",
+   "games": 711,
+   "wins": 326,
+   "rate": 0.45850914205344584,
+   "ci": [
+    0.4222038704342368,
+    0.4952603622013569
+   ],
+   "tier": 5,
+   "isNew": true
+  },
+  {
+   "name": "madJack Churchill",
+   "games": 693,
+   "wins": 302,
+   "rate": 0.4357864357864358,
+   "ci": [
+    0.39932179840340265,
+    0.47295907575795615
+   ],
+   "tier": 5,
+   "isNew": true
+  },
+  {
+   "name": "Genghis Khan",
+   "games": 643,
+   "wins": 277,
+   "rate": 0.4307931570762053,
+   "ci": [
+    0.39304036578052515,
+    0.46936798890785597
+   ],
+   "tier": 5,
+   "isNew": true
+  }
+ ],
+ "cards": [
+  {
+   "id": "mvnt/Jab",
+   "inDeck": 17719,
+   "played": 17434,
+   "plays": 76457,
+   "winWhenPlayed": 9965,
+   "winWhenNot": 88,
+   "notPlayed": 285,
+   "playRate": 0.9839155708561431,
+   "wwp": 0.5715842606401285,
+   "wwn": 0.3087719298245614,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Right Low Kick",
+   "inDeck": 30307,
+   "played": 30207,
+   "plays": 131012,
+   "winWhenPlayed": 15137,
+   "winWhenNot": 54,
+   "notPlayed": 100,
+   "playRate": 0.9967004322433761,
+   "wwp": 0.5011090144668454,
+   "wwn": 0.54,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Left Hook",
+   "inDeck": 16032,
+   "played": 15758,
+   "plays": 66163,
+   "winWhenPlayed": 9081,
+   "winWhenNot": 102,
+   "notPlayed": 274,
+   "playRate": 0.9829091816367266,
+   "wwp": 0.5762787155730422,
+   "wwn": 0.3722627737226277,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Strike",
+   "inDeck": 33720,
+   "played": 33294,
+   "plays": 145310,
+   "winWhenPlayed": 16545,
+   "winWhenNot": 232,
+   "notPlayed": 426,
+   "playRate": 0.9873665480427046,
+   "wwp": 0.4969363849342224,
+   "wwn": 0.5446009389671361,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Uppercut",
+   "inDeck": 11431,
+   "played": 11139,
+   "plays": 38233,
+   "winWhenPlayed": 6684,
+   "winWhenNot": 107,
+   "notPlayed": 292,
+   "playRate": 0.9744554282215029,
+   "wwp": 0.6000538647993536,
+   "wwn": 0.3664383561643836,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Straight Right Punch",
+   "inDeck": 16055,
+   "played": 15816,
+   "plays": 68689,
+   "winWhenPlayed": 9129,
+   "winWhenNot": 75,
+   "notPlayed": 239,
+   "playRate": 0.9851136717533479,
+   "wwp": 0.5772003034901366,
+   "wwn": 0.3138075313807531,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Leap",
+   "inDeck": 26983,
+   "played": 0,
+   "plays": 0,
+   "winWhenPlayed": 0,
+   "winWhenNot": 13059,
+   "notPlayed": 26983,
+   "playRate": 0,
+   "wwp": 0,
+   "wwn": 0.48397138939332174,
+   "isNew": false
+  },
+  {
+   "id": "prep/Cross Block",
+   "inDeck": 8667,
+   "played": 4162,
+   "plays": 6253,
+   "winWhenPlayed": 2309,
+   "winWhenNot": 2566,
+   "notPlayed": 4505,
+   "playRate": 0.4802122995269413,
+   "wwp": 0.5547813551177319,
+   "wwn": 0.5695893451720311,
+   "isNew": false
+  },
+  {
+   "id": "prep/Quick Block",
+   "inDeck": 17170,
+   "played": 10483,
+   "plays": 17779,
+   "winWhenPlayed": 5375,
+   "winWhenNot": 3171,
+   "notPlayed": 6687,
+   "playRate": 0.6105416423995341,
+   "wwp": 0.512734904130497,
+   "wwn": 0.47420367877972186,
+   "isNew": false
+  },
+  {
+   "id": "prep/Bear Hug",
+   "inDeck": 4022,
+   "played": 1197,
+   "plays": 1655,
+   "winWhenPlayed": 626,
+   "winWhenNot": 1621,
+   "notPlayed": 2825,
+   "playRate": 0.29761312779711585,
+   "wwp": 0.5229741019214703,
+   "wwn": 0.5738053097345133,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Ring of Charisma",
+   "inDeck": 15106,
+   "played": 9876,
+   "plays": 10758,
+   "winWhenPlayed": 4849,
+   "winWhenNot": 2679,
+   "notPlayed": 5230,
+   "playRate": 0.6537799549847743,
+   "wwp": 0.49098825435398946,
+   "wwn": 0.5122370936902486,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Round Brass Shield",
+   "inDeck": 10910,
+   "played": 7687,
+   "plays": 9222,
+   "winWhenPlayed": 3992,
+   "winWhenNot": 1699,
+   "notPlayed": 3223,
+   "playRate": 0.7045829514207149,
+   "wwp": 0.5193183296474567,
+   "wwn": 0.52714861929879,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Spiked Boxing Gloves",
+   "inDeck": 4524,
+   "played": 3101,
+   "plays": 3260,
+   "winWhenPlayed": 1882,
+   "winWhenNot": 821,
+   "notPlayed": 1423,
+   "playRate": 0.6854553492484527,
+   "wwp": 0.6069009996775234,
+   "wwn": 0.5769501054111033,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Ring of Strength",
+   "inDeck": 14976,
+   "played": 10819,
+   "plays": 11913,
+   "winWhenPlayed": 5873,
+   "winWhenNot": 1999,
+   "notPlayed": 4157,
+   "playRate": 0.7224225427350427,
+   "wwp": 0.5428412977169794,
+   "wwn": 0.4808756314649988,
+   "isNew": false
+  },
+  {
+   "id": "cons/Bandages",
+   "inDeck": 13993,
+   "played": 3382,
+   "plays": 6361,
+   "winWhenPlayed": 1434,
+   "winWhenNot": 5319,
+   "notPlayed": 10611,
+   "playRate": 0.24169227470878296,
+   "wwp": 0.4240094618568894,
+   "wwn": 0.5012722646310432,
+   "isNew": false
+  },
+  {
+   "id": "cons/Refreshing Beverage",
+   "inDeck": 13865,
+   "played": 13431,
+   "plays": 39413,
+   "winWhenPlayed": 6450,
+   "winWhenNot": 223,
+   "notPlayed": 434,
+   "playRate": 0.9686981608366391,
+   "wwp": 0.4802322984141166,
+   "wwn": 0.5138248847926268,
+   "isNew": false
+  },
+  {
+   "id": "cons/Stick of Dynamite",
+   "inDeck": 13847,
+   "played": 13735,
+   "plays": 40705,
+   "winWhenPlayed": 7245,
+   "winWhenNot": 57,
+   "notPlayed": 112,
+   "playRate": 0.9919116054018922,
+   "wwp": 0.5274845285766291,
+   "wwn": 0.5089285714285714,
+   "isNew": false
+  },
+  {
+   "id": "cons/Healing Gourd",
+   "inDeck": 13968,
+   "played": 13785,
+   "plays": 43071,
+   "winWhenPlayed": 7789,
+   "winWhenNot": 82,
+   "notPlayed": 183,
+   "playRate": 0.9868986254295533,
+   "wwp": 0.5650344577439246,
+   "wwn": 0.44808743169398907,
+   "isNew": false
+  },
+  {
+   "id": "arena/Gravity Chamber",
+   "inDeck": 7340,
+   "played": 1850,
+   "plays": 3041,
+   "winWhenPlayed": 988,
+   "winWhenNot": 2667,
+   "notPlayed": 5490,
+   "playRate": 0.25204359673024523,
+   "wwp": 0.534054054054054,
+   "wwn": 0.48579234972677593,
+   "isNew": false
+  },
+  {
+   "id": "arena/Highwire Act",
+   "inDeck": 7257,
+   "played": 1652,
+   "plays": 2919,
+   "winWhenPlayed": 886,
+   "winWhenNot": 2760,
+   "notPlayed": 5605,
+   "playRate": 0.22764227642276422,
+   "wwp": 0.5363196125907991,
+   "wwn": 0.49241748438893845,
+   "isNew": false
+  },
+  {
+   "id": "boon/Blessing of Strength",
+   "inDeck": 12611,
+   "played": 12507,
+   "plays": 16426,
+   "winWhenPlayed": 6101,
+   "winWhenNot": 72,
+   "notPlayed": 104,
+   "playRate": 0.9917532313060027,
+   "wwp": 0.48780682817622134,
+   "wwn": 0.6923076923076923,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Quick Step",
+   "inDeck": 15177,
+   "played": 0,
+   "plays": 0,
+   "winWhenPlayed": 0,
+   "winWhenNot": 7283,
+   "notPlayed": 15177,
+   "playRate": 0,
+   "wwp": 0,
+   "wwn": 0.47987085721815903,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Hack",
+   "inDeck": 15987,
+   "played": 11478,
+   "plays": 47789,
+   "winWhenPlayed": 6103,
+   "winWhenNot": 702,
+   "notPlayed": 4509,
+   "playRate": 0.7179583411521862,
+   "wwp": 0.5317128419585294,
+   "wwn": 0.15568862275449102,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Slice",
+   "inDeck": 16001,
+   "played": 11482,
+   "plays": 47595,
+   "winWhenPlayed": 6135,
+   "winWhenNot": 703,
+   "notPlayed": 4519,
+   "playRate": 0.7175801512405474,
+   "wwp": 0.5343145793415781,
+   "wwn": 0.15556539057313565,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Slash",
+   "inDeck": 14273,
+   "played": 10360,
+   "plays": 43337,
+   "winWhenPlayed": 5428,
+   "winWhenNot": 498,
+   "notPlayed": 3913,
+   "playRate": 0.7258460029426189,
+   "wwp": 0.523938223938224,
+   "wwn": 0.12726808075645285,
+   "isNew": false
+  },
+  {
+   "id": "prep/Duck",
+   "inDeck": 17436,
+   "played": 6762,
+   "plays": 10212,
+   "winWhenPlayed": 3331,
+   "winWhenNot": 5369,
+   "notPlayed": 10674,
+   "playRate": 0.38781830695113556,
+   "wwp": 0.49260573794735285,
+   "wwn": 0.5029979389169945,
+   "isNew": false
+  },
+  {
+   "id": "prep/Parry",
+   "inDeck": 7610,
+   "played": 1108,
+   "plays": 1965,
+   "winWhenPlayed": 579,
+   "winWhenNot": 2594,
+   "notPlayed": 6502,
+   "playRate": 0.14559789750328514,
+   "wwp": 0.5225631768953068,
+   "wwn": 0.3989541679483236,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Ring of Dexterity",
+   "inDeck": 15025,
+   "played": 10470,
+   "plays": 11530,
+   "winWhenPlayed": 5367,
+   "winWhenNot": 2231,
+   "notPlayed": 4555,
+   "playRate": 0.6968386023294509,
+   "wwp": 0.5126074498567336,
+   "wwn": 0.4897914379802415,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Ring of Mind",
+   "inDeck": 15052,
+   "played": 9974,
+   "plays": 10900,
+   "winWhenPlayed": 4938,
+   "winWhenNot": 2585,
+   "notPlayed": 5078,
+   "playRate": 0.6626361945256445,
+   "wwp": 0.4950872267896531,
+   "wwn": 0.5090586845214652,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Bo Staff",
+   "inDeck": 3389,
+   "played": 975,
+   "plays": 993,
+   "winWhenPlayed": 427,
+   "winWhenNot": 1044,
+   "notPlayed": 2414,
+   "playRate": 0.28769548539392154,
+   "wwp": 0.4379487179487179,
+   "wwn": 0.43247721623860813,
+   "isNew": false
+  },
+  {
+   "id": "cons/Stone Skin Elixir",
+   "inDeck": 13945,
+   "played": 13806,
+   "plays": 41844,
+   "winWhenPlayed": 6952,
+   "winWhenNot": 78,
+   "notPlayed": 139,
+   "playRate": 0.990032269630692,
+   "wwp": 0.5035491815152832,
+   "wwn": 0.5611510791366906,
+   "isNew": false
+  },
+  {
+   "id": "cons/Salt Cured Beef",
+   "inDeck": 13888,
+   "played": 11917,
+   "plays": 26349,
+   "winWhenPlayed": 5685,
+   "winWhenNot": 1101,
+   "notPlayed": 1971,
+   "playRate": 0.8580789170506913,
+   "wwp": 0.4770495930183771,
+   "wwn": 0.558599695585997,
+   "isNew": false
+  },
+  {
+   "id": "arena/Operating Room",
+   "inDeck": 7373,
+   "played": 1892,
+   "plays": 2881,
+   "winWhenPlayed": 857,
+   "winWhenNot": 2858,
+   "notPlayed": 5481,
+   "playRate": 0.2566119625661196,
+   "wwp": 0.45295983086680763,
+   "wwn": 0.521437693851487,
+   "isNew": false
+  },
+  {
+   "id": "arena/Crosstown Traffic",
+   "inDeck": 7319,
+   "played": 0,
+   "plays": 0,
+   "winWhenPlayed": 0,
+   "winWhenNot": 3616,
+   "notPlayed": 7319,
+   "playRate": 0,
+   "wwp": 0,
+   "wwn": 0.49405656510452245,
+   "isNew": false
+  },
+  {
+   "id": "boon/Blessing of Dexterity",
+   "inDeck": 8326,
+   "played": 8234,
+   "plays": 9029,
+   "winWhenPlayed": 4037,
+   "winWhenNot": 66,
+   "notPlayed": 92,
+   "playRate": 0.988950276243094,
+   "wwp": 0.49028418751518094,
+   "wwn": 0.717391304347826,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Crushing Blows",
+   "inDeck": 6566,
+   "played": 6362,
+   "plays": 22376,
+   "winWhenPlayed": 3878,
+   "winWhenNot": 50,
+   "notPlayed": 204,
+   "playRate": 0.9689308559244594,
+   "wwp": 0.6095567431625275,
+   "wwn": 0.24509803921568626,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Rot the Root",
+   "inDeck": 6594,
+   "played": 6572,
+   "plays": 33736,
+   "winWhenPlayed": 3350,
+   "winWhenNot": 4,
+   "notPlayed": 22,
+   "playRate": 0.9966636336063087,
+   "wwp": 0.5097382836275106,
+   "wwn": 0.18181818181818182,
+   "isNew": true
+  },
+  {
+   "id": "mvnt/Silver Tongue",
+   "inDeck": 7121,
+   "played": 7121,
+   "plays": 33744,
+   "winWhenPlayed": 3583,
+   "winWhenNot": 0,
+   "notPlayed": 0,
+   "playRate": 1,
+   "wwp": 0.5031596685858728,
+   "wwn": 0,
+   "isNew": true
+  },
+  {
+   "id": "prep/Battle Focus",
+   "inDeck": 5029,
+   "played": 4726,
+   "plays": 17881,
+   "winWhenPlayed": 2356,
+   "winWhenNot": 189,
+   "notPlayed": 303,
+   "playRate": 0.9397494531716047,
+   "wwp": 0.49851883199322894,
+   "wwn": 0.6237623762376238,
+   "isNew": true
+  },
+  {
+   "id": "eqip/Upper Exo-Suit",
+   "inDeck": 2583,
+   "played": 1629,
+   "plays": 1843,
+   "winWhenPlayed": 1080,
+   "winWhenNot": 437,
+   "notPlayed": 954,
+   "playRate": 0.6306620209059234,
+   "wwp": 0.6629834254143646,
+   "wwn": 0.4580712788259958,
+   "isNew": false
+  },
+  {
+   "id": "cons/Liquid Courage",
+   "inDeck": 5092,
+   "played": 5082,
+   "plays": 15445,
+   "winWhenPlayed": 2416,
+   "winWhenNot": 8,
+   "notPlayed": 10,
+   "playRate": 0.9980361351139042,
+   "wwp": 0.4754033844942936,
+   "wwn": 0.8,
+   "isNew": false
+  },
+  {
+   "id": "cons/Charcoal Medicine",
+   "inDeck": 5129,
+   "played": 1159,
+   "plays": 2790,
+   "winWhenPlayed": 478,
+   "winWhenNot": 1982,
+   "notPlayed": 3970,
+   "playRate": 0.22596997465392865,
+   "wwp": 0.41242450388265744,
+   "wwn": 0.49924433249370276,
+   "isNew": false
+  },
+  {
+   "id": "arena/Meditation Chamber",
+   "inDeck": 7276,
+   "played": 2927,
+   "plays": 5336,
+   "winWhenPlayed": 1441,
+   "winWhenNot": 2176,
+   "notPlayed": 4349,
+   "playRate": 0.4022814733369984,
+   "wwp": 0.49231294841134265,
+   "wwn": 0.5003449068751437,
+   "isNew": false
+  },
+  {
+   "id": "arena/Mountain Side",
+   "inDeck": 7256,
+   "played": 5512,
+   "plays": 10034,
+   "winWhenPlayed": 2712,
+   "winWhenNot": 952,
+   "notPlayed": 1744,
+   "playRate": 0.7596471885336273,
+   "wwp": 0.49201741654571846,
+   "wwn": 0.5458715596330275,
+   "isNew": false
+  },
+  {
+   "id": "boon/Overclock",
+   "inDeck": 2747,
+   "played": 1961,
+   "plays": 2159,
+   "winWhenPlayed": 916,
+   "winWhenNot": 394,
+   "notPlayed": 786,
+   "playRate": 0.7138696760101929,
+   "wwp": 0.46710861805201426,
+   "wwn": 0.5012722646310432,
+   "isNew": false
+  },
+  {
+   "id": "boon/Life Coach",
+   "inDeck": 2868,
+   "played": 2868,
+   "plays": 3162,
+   "winWhenPlayed": 1532,
+   "winWhenNot": 0,
+   "notPlayed": 0,
+   "playRate": 1,
+   "wwp": 0.5341701534170153,
+   "wwn": 0,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Envenomed Strike",
+   "inDeck": 7449,
+   "played": 7425,
+   "plays": 25852,
+   "winWhenPlayed": 3913,
+   "winWhenNot": 12,
+   "notPlayed": 24,
+   "playRate": 0.9967780910189287,
+   "wwp": 0.527003367003367,
+   "wwn": 0.5,
+   "isNew": true
+  },
+  {
+   "id": "mvnt/Axe Kick",
+   "inDeck": 7553,
+   "played": 7526,
+   "plays": 25880,
+   "winWhenPlayed": 3773,
+   "winWhenNot": 14,
+   "notPlayed": 27,
+   "playRate": 0.9964252614855025,
+   "wwp": 0.5013287270794579,
+   "wwn": 0.5185185185185185,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Disarming Strike",
+   "inDeck": 3326,
+   "played": 2657,
+   "plays": 8767,
+   "winWhenPlayed": 1649,
+   "winWhenNot": 361,
+   "notPlayed": 669,
+   "playRate": 0.7988574864702345,
+   "wwp": 0.6206247647722996,
+   "wwn": 0.5396113602391629,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Flash Step",
+   "inDeck": 4586,
+   "played": 4525,
+   "plays": 7922,
+   "winWhenPlayed": 3120,
+   "winWhenNot": 33,
+   "notPlayed": 61,
+   "playRate": 0.986698648059311,
+   "wwp": 0.6895027624309392,
+   "wwn": 0.5409836065573771,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Crimson Cut",
+   "inDeck": 7595,
+   "played": 1300,
+   "plays": 3892,
+   "winWhenPlayed": 762,
+   "winWhenNot": 2930,
+   "notPlayed": 6295,
+   "playRate": 0.17116524028966426,
+   "wwp": 0.5861538461538461,
+   "wwn": 0.4654487688641779,
+   "isNew": true
+  },
+  {
+   "id": "prep/Counter Punch",
+   "inDeck": 2002,
+   "played": 1018,
+   "plays": 1472,
+   "winWhenPlayed": 636,
+   "winWhenNot": 628,
+   "notPlayed": 984,
+   "playRate": 0.5084915084915085,
+   "wwp": 0.6247544204322201,
+   "wwn": 0.6382113821138211,
+   "isNew": false
+  },
+  {
+   "id": "prep/Iron Body",
+   "inDeck": 8030,
+   "played": 0,
+   "plays": 0,
+   "winWhenPlayed": 0,
+   "winWhenNot": 3814,
+   "notPlayed": 8030,
+   "playRate": 0,
+   "wwp": 0,
+   "wwn": 0.4749688667496887,
+   "isNew": true
+  },
+  {
+   "id": "eqip/Ring of Spirit",
+   "inDeck": 14927,
+   "played": 10310,
+   "plays": 11262,
+   "winWhenPlayed": 4969,
+   "winWhenNot": 2356,
+   "notPlayed": 4617,
+   "playRate": 0.6906947142761439,
+   "wwp": 0.4819592628516004,
+   "wwn": 0.5102880658436214,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Stab Proof Vest",
+   "inDeck": 14976,
+   "played": 7902,
+   "plays": 8553,
+   "winWhenPlayed": 3813,
+   "winWhenNot": 3580,
+   "notPlayed": 7074,
+   "playRate": 0.5276442307692307,
+   "wwp": 0.48253606681852695,
+   "wwn": 0.5060785976816511,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Lucky Rabbits Foot",
+   "inDeck": 1914,
+   "played": 1155,
+   "plays": 1289,
+   "winWhenPlayed": 556,
+   "winWhenNot": 390,
+   "notPlayed": 759,
+   "playRate": 0.603448275862069,
+   "wwp": 0.48138528138528136,
+   "wwn": 0.5138339920948617,
+   "isNew": false
+  },
+  {
+   "id": "cons/Caltrops",
+   "inDeck": 7887,
+   "played": 7800,
+   "plays": 21954,
+   "winWhenPlayed": 3743,
+   "winWhenNot": 52,
+   "notPlayed": 87,
+   "playRate": 0.9889691898060099,
+   "wwp": 0.4798717948717949,
+   "wwn": 0.5977011494252874,
+   "isNew": false
+  },
+  {
+   "id": "cons/Kunai",
+   "inDeck": 7871,
+   "played": 7811,
+   "plays": 21969,
+   "winWhenPlayed": 3921,
+   "winWhenNot": 45,
+   "notPlayed": 60,
+   "playRate": 0.9923770804218015,
+   "wwp": 0.5019843810011522,
+   "wwn": 0.75,
+   "isNew": false
+  },
+  {
+   "id": "arena/Caveside Painting",
+   "inDeck": 7349,
+   "played": 5780,
+   "plays": 10465,
+   "winWhenPlayed": 2881,
+   "winWhenNot": 832,
+   "notPlayed": 1569,
+   "playRate": 0.7865015648387536,
+   "wwp": 0.49844290657439444,
+   "wwn": 0.5302740599107711,
+   "isNew": false
+  },
+  {
+   "id": "boon/Blessing of Charisma",
+   "inDeck": 5326,
+   "played": 5309,
+   "plays": 5910,
+   "winWhenPlayed": 2628,
+   "winWhenNot": 15,
+   "notPlayed": 17,
+   "playRate": 0.9968081111528352,
+   "wwp": 0.4950084761725372,
+   "wwn": 0.8823529411764706,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Heavy Slash",
+   "inDeck": 4791,
+   "played": 3557,
+   "plays": 13670,
+   "winWhenPlayed": 1682,
+   "winWhenNot": 130,
+   "notPlayed": 1234,
+   "playRate": 0.7424337299102484,
+   "wwp": 0.4728703964014619,
+   "wwn": 0.1053484602917342,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Ripping Slash",
+   "inDeck": 10809,
+   "played": 7721,
+   "plays": 29162,
+   "winWhenPlayed": 3899,
+   "winWhenNot": 387,
+   "notPlayed": 3088,
+   "playRate": 0.7143121472846702,
+   "wwp": 0.5049864007252947,
+   "wwn": 0.1253238341968912,
+   "isNew": false
+  },
+  {
+   "id": "prep/Brace",
+   "inDeck": 2974,
+   "played": 0,
+   "plays": 0,
+   "winWhenPlayed": 0,
+   "winWhenNot": 1453,
+   "notPlayed": 2974,
+   "playRate": 0,
+   "wwp": 0,
+   "wwn": 0.48856758574310694,
+   "isNew": true
+  },
+  {
+   "id": "eqip/Bloodletting Knife",
+   "inDeck": 4951,
+   "played": 3198,
+   "plays": 3738,
+   "winWhenPlayed": 1883,
+   "winWhenNot": 722,
+   "notPlayed": 1753,
+   "playRate": 0.6459301151282569,
+   "wwp": 0.5888055034396498,
+   "wwn": 0.41186537364517967,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Double-Barrel Shotgun",
+   "inDeck": 1558,
+   "played": 769,
+   "plays": 848,
+   "winWhenPlayed": 74,
+   "winWhenNot": 344,
+   "notPlayed": 789,
+   "playRate": 0.49358151476251605,
+   "wwp": 0.09622886866059818,
+   "wwn": 0.43599493029150826,
+   "isNew": true
+  },
+  {
+   "id": "cons/Holy Sacrament",
+   "inDeck": 6004,
+   "played": 5930,
+   "plays": 15058,
+   "winWhenPlayed": 2798,
+   "winWhenNot": 31,
+   "notPlayed": 74,
+   "playRate": 0.9876748834110592,
+   "wwp": 0.4718381112984823,
+   "wwn": 0.4189189189189189,
+   "isNew": false
+  },
+  {
+   "id": "arena/Dusty Main Street",
+   "inDeck": 4513,
+   "played": 4469,
+   "plays": 8763,
+   "winWhenPlayed": 2241,
+   "winWhenNot": 24,
+   "notPlayed": 44,
+   "playRate": 0.9902503877686682,
+   "wwp": 0.5014544640859253,
+   "wwn": 0.5454545454545454,
+   "isNew": true
+  },
+  {
+   "id": "mvnt/Ember Strike",
+   "inDeck": 2580,
+   "played": 2580,
+   "plays": 12021,
+   "winWhenPlayed": 1267,
+   "winWhenNot": 0,
+   "notPlayed": 0,
+   "playRate": 1,
+   "wwp": 0.4910852713178295,
+   "wwn": 0,
+   "isNew": true
+  },
+  {
+   "id": "prep/Second Wind",
+   "inDeck": 2015,
+   "played": 1927,
+   "plays": 6075,
+   "winWhenPlayed": 1001,
+   "winWhenNot": 53,
+   "notPlayed": 88,
+   "playRate": 0.9563275434243176,
+   "wwp": 0.5194603009859886,
+   "wwn": 0.6022727272727273,
+   "isNew": true
+  },
+  {
+   "id": "eqip/Flame Gauntlets",
+   "inDeck": 1557,
+   "played": 1194,
+   "plays": 1267,
+   "winWhenPlayed": 613,
+   "winWhenNot": 175,
+   "notPlayed": 363,
+   "playRate": 0.766859344894027,
+   "wwp": 0.5134003350083752,
+   "wwn": 0.4820936639118457,
+   "isNew": true
+  },
+  {
+   "id": "eqip/Charm of Warding",
+   "inDeck": 6589,
+   "played": 0,
+   "plays": 0,
+   "winWhenPlayed": 0,
+   "winWhenNot": 3216,
+   "notPlayed": 6589,
+   "playRate": 0,
+   "wwp": 0,
+   "wwn": 0.4880862042798604,
+   "isNew": true
+  },
+  {
+   "id": "cons/Field Dressing",
+   "inDeck": 2501,
+   "played": 2297,
+   "plays": 5856,
+   "winWhenPlayed": 1191,
+   "winWhenNot": 112,
+   "notPlayed": 204,
+   "playRate": 0.9184326269492203,
+   "wwp": 0.5185023944275141,
+   "wwn": 0.5490196078431373,
+   "isNew": true
+  },
+  {
+   "id": "boon/Proctection of the Forest",
+   "inDeck": 2229,
+   "played": 1870,
+   "plays": 1996,
+   "winWhenPlayed": 1041,
+   "winWhenNot": 166,
+   "notPlayed": 359,
+   "playRate": 0.8389412292507851,
+   "wwp": 0.5566844919786096,
+   "wwn": 0.4623955431754875,
+   "isNew": false
+  },
+  {
+   "id": "prep/Weave",
+   "inDeck": 9542,
+   "played": 6484,
+   "plays": 10366,
+   "winWhenPlayed": 3389,
+   "winWhenNot": 1383,
+   "notPlayed": 3058,
+   "playRate": 0.6795221127646196,
+   "wwp": 0.5226711906230722,
+   "wwn": 0.45225637671680835,
+   "isNew": false
+  },
+  {
+   "id": "cons/Throwing Knife",
+   "inDeck": 7962,
+   "played": 7808,
+   "plays": 21698,
+   "winWhenPlayed": 3863,
+   "winWhenNot": 92,
+   "notPlayed": 154,
+   "playRate": 0.9806581260989701,
+   "wwp": 0.4947489754098361,
+   "wwn": 0.5974025974025974,
+   "isNew": false
+  },
+  {
+   "id": "boon/Nurse of the Holy Order",
+   "inDeck": 5832,
+   "played": 5372,
+   "plays": 5862,
+   "winWhenPlayed": 2664,
+   "winWhenNot": 254,
+   "notPlayed": 460,
+   "playRate": 0.921124828532236,
+   "wwp": 0.4959046909903202,
+   "wwn": 0.5521739130434783,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Fan the Hammer",
+   "inDeck": 4191,
+   "played": 1395,
+   "plays": 4333,
+   "winWhenPlayed": 714,
+   "winWhenNot": 1377,
+   "notPlayed": 2796,
+   "playRate": 0.33285612025769507,
+   "wwp": 0.5118279569892473,
+   "wwn": 0.4924892703862661,
+   "isNew": true
+  },
+  {
+   "id": "mvnt/Quick Draw",
+   "inDeck": 7482,
+   "played": 2522,
+   "plays": 8130,
+   "winWhenPlayed": 1197,
+   "winWhenNot": 2453,
+   "notPlayed": 4960,
+   "playRate": 0.33707564822240044,
+   "wwp": 0.4746233148295004,
+   "wwn": 0.49455645161290324,
+   "isNew": true
+  },
+  {
+   "id": "mvnt/Quick Roll",
+   "inDeck": 4500,
+   "played": 3051,
+   "plays": 5327,
+   "winWhenPlayed": 1582,
+   "winWhenNot": 632,
+   "notPlayed": 1449,
+   "playRate": 0.678,
+   "wwp": 0.5185185185185185,
+   "wwn": 0.4361628709454796,
+   "isNew": false
+  },
+  {
+   "id": "prep/Shadow Step",
+   "inDeck": 9190,
+   "played": 8875,
+   "plays": 25217,
+   "winWhenPlayed": 4395,
+   "winWhenNot": 224,
+   "notPlayed": 315,
+   "playRate": 0.9657236126224157,
+   "wwp": 0.4952112676056338,
+   "wwn": 0.7111111111111111,
+   "isNew": true
+  },
+  {
+   "id": "eqip/Arm Mounted Crossbow",
+   "inDeck": 4767,
+   "played": 2897,
+   "plays": 3204,
+   "winWhenPlayed": 1593,
+   "winWhenNot": 908,
+   "notPlayed": 1870,
+   "playRate": 0.6077197398783302,
+   "wwp": 0.5498791853641698,
+   "wwn": 0.4855614973262032,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Parry Buckler",
+   "inDeck": 4778,
+   "played": 2852,
+   "plays": 3177,
+   "winWhenPlayed": 1549,
+   "winWhenNot": 981,
+   "notPlayed": 1926,
+   "playRate": 0.5969024696525743,
+   "wwp": 0.5431276297335204,
+   "wwn": 0.5093457943925234,
+   "isNew": false
+  },
+  {
+   "id": "arena/Burning Dojo",
+   "inDeck": 3294,
+   "played": 3272,
+   "plays": 6470,
+   "winWhenPlayed": 1606,
+   "winWhenNot": 8,
+   "notPlayed": 22,
+   "playRate": 0.9933211900425015,
+   "wwp": 0.4908312958435208,
+   "wwn": 0.36363636363636365,
+   "isNew": true
+  },
+  {
+   "id": "boon/Blessing of Spirit",
+   "inDeck": 5837,
+   "played": 5753,
+   "plays": 6324,
+   "winWhenPlayed": 2727,
+   "winWhenNot": 30,
+   "notPlayed": 84,
+   "playRate": 0.985609045742676,
+   "wwp": 0.47401355814357726,
+   "wwn": 0.35714285714285715,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Precision Punches",
+   "inDeck": 3140,
+   "played": 2927,
+   "plays": 9681,
+   "winWhenPlayed": 1908,
+   "winWhenNot": 50,
+   "notPlayed": 213,
+   "playRate": 0.9321656050955414,
+   "wwp": 0.6518619747181414,
+   "wwn": 0.2347417840375587,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Snake Fang Fists",
+   "inDeck": 2450,
+   "played": 1000,
+   "plays": 1060,
+   "winWhenPlayed": 657,
+   "winWhenNot": 916,
+   "notPlayed": 1450,
+   "playRate": 0.40816326530612246,
+   "wwp": 0.657,
+   "wwn": 0.6317241379310344,
+   "isNew": false
+  },
+  {
+   "id": "cons/Pain Pills",
+   "inDeck": 5187,
+   "played": 4579,
+   "plays": 11513,
+   "winWhenPlayed": 2346,
+   "winWhenNot": 339,
+   "notPlayed": 608,
+   "playRate": 0.8827838827838828,
+   "wwp": 0.5123389386328893,
+   "wwn": 0.5575657894736842,
+   "isNew": false
+  },
+  {
+   "id": "boon/Way of the Blade",
+   "inDeck": 8146,
+   "played": 8066,
+   "plays": 8901,
+   "winWhenPlayed": 4229,
+   "winWhenNot": 50,
+   "notPlayed": 80,
+   "playRate": 0.990179229069482,
+   "wwp": 0.5242995288866849,
+   "wwn": 0.625,
+   "isNew": true
+  },
+  {
+   "id": "mvnt/Blood Control - Knife",
+   "inDeck": 5979,
+   "played": 2996,
+   "plays": 3211,
+   "winWhenPlayed": 1320,
+   "winWhenNot": 1268,
+   "notPlayed": 2983,
+   "playRate": 0.5010871383174443,
+   "wwp": 0.44058744993324434,
+   "wwn": 0.42507542742205834,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Piercing Stab",
+   "inDeck": 4417,
+   "played": 3086,
+   "plays": 10175,
+   "winWhenPlayed": 1636,
+   "winWhenNot": 277,
+   "notPlayed": 1331,
+   "playRate": 0.6986642517545846,
+   "wwp": 0.5301360985093972,
+   "wwn": 0.20811419984973703,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Revolver",
+   "inDeck": 2408,
+   "played": 1391,
+   "plays": 1509,
+   "winWhenPlayed": 500,
+   "winWhenNot": 421,
+   "notPlayed": 1017,
+   "playRate": 0.5776578073089701,
+   "wwp": 0.35945363048166784,
+   "wwn": 0.4139626352015733,
+   "isNew": true
+  },
+  {
+   "id": "eqip/Lever-Action Rifle",
+   "inDeck": 1801,
+   "played": 575,
+   "plays": 595,
+   "winWhenPlayed": 125,
+   "winWhenNot": 536,
+   "notPlayed": 1226,
+   "playRate": 0.3192670738478623,
+   "wwp": 0.21739130434782608,
+   "wwn": 0.4371941272430669,
+   "isNew": true
+  },
+  {
+   "id": "arena/Library Courtyard",
+   "inDeck": 7103,
+   "played": 2704,
+   "plays": 5109,
+   "winWhenPlayed": 1373,
+   "winWhenNot": 2232,
+   "notPlayed": 4399,
+   "playRate": 0.38068421793608337,
+   "wwp": 0.5077662721893491,
+   "wwn": 0.5073880427369857,
+   "isNew": false
+  },
+  {
+   "id": "boon/Gunslinger's Code",
+   "inDeck": 8219,
+   "played": 8149,
+   "plays": 8959,
+   "winWhenPlayed": 3931,
+   "winWhenNot": 50,
+   "notPlayed": 70,
+   "playRate": 0.9914831488015574,
+   "wwp": 0.48239047735918517,
+   "wwn": 0.7142857142857143,
+   "isNew": true
+  },
+  {
+   "id": "mvnt/Parry",
+   "inDeck": 2436,
+   "played": 418,
+   "plays": 707,
+   "winWhenPlayed": 215,
+   "winWhenNot": 714,
+   "notPlayed": 2018,
+   "playRate": 0.17159277504105092,
+   "wwp": 0.5143540669856459,
+   "wwn": 0.3538156590683845,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Swift Slash",
+   "inDeck": 4479,
+   "played": 3177,
+   "plays": 10395,
+   "winWhenPlayed": 1673,
+   "winWhenNot": 238,
+   "notPlayed": 1302,
+   "playRate": 0.709310113864702,
+   "wwp": 0.5265974189486937,
+   "wwn": 0.1827956989247312,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Tongue Tied",
+   "inDeck": 4534,
+   "played": 4534,
+   "plays": 20409,
+   "winWhenPlayed": 2244,
+   "winWhenNot": 0,
+   "notPlayed": 0,
+   "playRate": 1,
+   "wwp": 0.4949272165857962,
+   "wwn": 0,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Claymore",
+   "inDeck": 1472,
+   "played": 561,
+   "plays": 602,
+   "winWhenPlayed": 228,
+   "winWhenNot": 360,
+   "notPlayed": 911,
+   "playRate": 0.3811141304347826,
+   "wwp": 0.40641711229946526,
+   "wwn": 0.3951701427003293,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Club",
+   "inDeck": 4256,
+   "played": 2882,
+   "plays": 3089,
+   "winWhenPlayed": 1492,
+   "winWhenNot": 595,
+   "notPlayed": 1374,
+   "playRate": 0.6771616541353384,
+   "wwp": 0.5176960444136016,
+   "wwn": 0.433042212518195,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/World Crushing Fist",
+   "inDeck": 1341,
+   "played": 1155,
+   "plays": 4227,
+   "winWhenPlayed": 642,
+   "winWhenNot": 46,
+   "notPlayed": 186,
+   "playRate": 0.8612975391498882,
+   "wwp": 0.5558441558441558,
+   "wwn": 0.24731182795698925,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Iaijutsu Draw",
+   "inDeck": 4229,
+   "played": 1326,
+   "plays": 3968,
+   "winWhenPlayed": 778,
+   "winWhenNot": 1271,
+   "notPlayed": 2903,
+   "playRate": 0.31354930243556395,
+   "wwp": 0.5867269984917044,
+   "wwn": 0.437822941784361,
+   "isNew": true
+  },
+  {
+   "id": "prep/Return Fire",
+   "inDeck": 3690,
+   "played": 22,
+   "plays": 25,
+   "winWhenPlayed": 14,
+   "winWhenNot": 1757,
+   "notPlayed": 3668,
+   "playRate": 0.005962059620596206,
+   "wwp": 0.6363636363636364,
+   "wwn": 0.47900763358778625,
+   "isNew": true
+  },
+  {
+   "id": "eqip/Glass Wrapped Fists",
+   "inDeck": 2490,
+   "played": 725,
+   "plays": 771,
+   "winWhenPlayed": 452,
+   "winWhenNot": 1103,
+   "notPlayed": 1765,
+   "playRate": 0.29116465863453816,
+   "wwp": 0.623448275862069,
+   "wwn": 0.624929178470255,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Venomous Dagger",
+   "inDeck": 1817,
+   "played": 1002,
+   "plays": 1118,
+   "winWhenPlayed": 520,
+   "winWhenNot": 373,
+   "notPlayed": 815,
+   "playRate": 0.5514584479911943,
+   "wwp": 0.5189620758483033,
+   "wwn": 0.45766871165644174,
+   "isNew": true
+  },
+  {
+   "id": "arena/Town Square",
+   "inDeck": 7258,
+   "played": 2677,
+   "plays": 5277,
+   "winWhenPlayed": 1361,
+   "winWhenNot": 2247,
+   "notPlayed": 4581,
+   "playRate": 0.368834389639019,
+   "wwp": 0.5084049308927905,
+   "wwn": 0.4905042567125082,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Healing Rite",
+   "inDeck": 5107,
+   "played": 4182,
+   "plays": 7497,
+   "winWhenPlayed": 2415,
+   "winWhenNot": 419,
+   "notPlayed": 925,
+   "playRate": 0.8188760524769924,
+   "wwp": 0.5774748923959828,
+   "wwn": 0.45297297297297295,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Flame Wave",
+   "inDeck": 1281,
+   "played": 1276,
+   "plays": 5546,
+   "winWhenPlayed": 625,
+   "winWhenNot": 1,
+   "notPlayed": 5,
+   "playRate": 0.9960967993754879,
+   "wwp": 0.4898119122257053,
+   "wwn": 0.2,
+   "isNew": true
+  },
+  {
+   "id": "mvnt/Hemorrhage",
+   "inDeck": 888,
+   "played": 860,
+   "plays": 2859,
+   "winWhenPlayed": 414,
+   "winWhenNot": 12,
+   "notPlayed": 28,
+   "playRate": 0.9684684684684685,
+   "wwp": 0.4813953488372093,
+   "wwn": 0.42857142857142855,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Falchion",
+   "inDeck": 2768,
+   "played": 1771,
+   "plays": 1939,
+   "winWhenPlayed": 843,
+   "winWhenNot": 406,
+   "notPlayed": 997,
+   "playRate": 0.6398121387283237,
+   "wwp": 0.47600225861095424,
+   "wwn": 0.40722166499498497,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Cybernetic Arm",
+   "inDeck": 5776,
+   "played": 3875,
+   "plays": 4262,
+   "winWhenPlayed": 1872,
+   "winWhenNot": 962,
+   "notPlayed": 1901,
+   "playRate": 0.6708795013850416,
+   "wwp": 0.4830967741935484,
+   "wwn": 0.5060494476591267,
+   "isNew": false
+  },
+  {
+   "id": "cons/Adrenaline Shot",
+   "inDeck": 826,
+   "played": 823,
+   "plays": 2381,
+   "winWhenPlayed": 438,
+   "winWhenNot": 1,
+   "notPlayed": 3,
+   "playRate": 0.9963680387409201,
+   "wwp": 0.5321992709599028,
+   "wwn": 0.3333333333333333,
+   "isNew": true
+  },
+  {
+   "id": "cons/Coagulated Concoction",
+   "inDeck": 6000,
+   "played": 5673,
+   "plays": 15037,
+   "winWhenPlayed": 2680,
+   "winWhenNot": 173,
+   "notPlayed": 327,
+   "playRate": 0.9455,
+   "wwp": 0.472413185263529,
+   "wwn": 0.5290519877675841,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Broken Sword",
+   "inDeck": 6276,
+   "played": 0,
+   "plays": 0,
+   "winWhenPlayed": 0,
+   "winWhenNot": 2591,
+   "notPlayed": 6276,
+   "playRate": 0,
+   "wwp": 0,
+   "wwn": 0.412842574888464,
+   "isNew": false
+  },
+  {
+   "id": "arena/Venom Swamp",
+   "inDeck": 2847,
+   "played": 0,
+   "plays": 0,
+   "winWhenPlayed": 0,
+   "winWhenNot": 1376,
+   "notPlayed": 2847,
+   "playRate": 0,
+   "wwp": 0,
+   "wwn": 0.48331577098700385,
+   "isNew": true
+  },
+  {
+   "id": "mvnt/Intimidate",
+   "inDeck": 2637,
+   "played": 2636,
+   "plays": 11512,
+   "winWhenPlayed": 1302,
+   "winWhenNot": 1,
+   "notPlayed": 1,
+   "playRate": 0.999620781190747,
+   "wwp": 0.4939301972685888,
+   "wwn": 1,
+   "isNew": true
+  },
+  {
+   "id": "mvnt/Mind Spike",
+   "inDeck": 1973,
+   "played": 1971,
+   "plays": 9481,
+   "winWhenPlayed": 1007,
+   "winWhenNot": 1,
+   "notPlayed": 2,
+   "playRate": 0.9989863152559554,
+   "wwp": 0.510908168442415,
+   "wwn": 0.5,
+   "isNew": true
+  },
+  {
+   "id": "mvnt/Hand it Over",
+   "inDeck": 443,
+   "played": 443,
+   "plays": 1500,
+   "winWhenPlayed": 235,
+   "winWhenNot": 0,
+   "notPlayed": 0,
+   "playRate": 1,
+   "wwp": 0.5304740406320542,
+   "wwn": 0,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Heavy Debt",
+   "inDeck": 410,
+   "played": 410,
+   "plays": 1349,
+   "winWhenPlayed": 227,
+   "winWhenNot": 0,
+   "notPlayed": 0,
+   "playRate": 1,
+   "wwp": 0.5536585365853659,
+   "wwn": 0,
+   "isNew": false
+  },
+  {
+   "id": "cons/Antivenom Draught",
+   "inDeck": 706,
+   "played": 142,
+   "plays": 274,
+   "winWhenPlayed": 68,
+   "winWhenNot": 279,
+   "notPlayed": 564,
+   "playRate": 0.20113314447592068,
+   "wwp": 0.4788732394366197,
+   "wwn": 0.4946808510638298,
+   "isNew": true
+  },
+  {
+   "id": "boon/Blessing of Mind",
+   "inDeck": 5662,
+   "played": 5624,
+   "plays": 6430,
+   "winWhenPlayed": 2826,
+   "winWhenNot": 13,
+   "notPlayed": 38,
+   "playRate": 0.9932885906040269,
+   "wwp": 0.5024893314366998,
+   "wwn": 0.34210526315789475,
+   "isNew": false
+  },
+  {
+   "id": "cons/Molotov Cocktail",
+   "inDeck": 3543,
+   "played": 3526,
+   "plays": 9751,
+   "winWhenPlayed": 1764,
+   "winWhenNot": 12,
+   "notPlayed": 17,
+   "playRate": 0.9952018063787751,
+   "wwp": 0.5002836074872377,
+   "wwn": 0.7058823529411765,
+   "isNew": true
+  },
+  {
+   "id": "boon/Venom Lore",
+   "inDeck": 2174,
+   "played": 2156,
+   "plays": 2317,
+   "winWhenPlayed": 1226,
+   "winWhenNot": 3,
+   "notPlayed": 18,
+   "playRate": 0.9917203311867525,
+   "wwp": 0.5686456400742115,
+   "wwn": 0.16666666666666666,
+   "isNew": true
+  },
+  {
+   "id": "mvnt/Perfect Parry",
+   "inDeck": 177,
+   "played": 16,
+   "plays": 21,
+   "winWhenPlayed": 8,
+   "winWhenNot": 87,
+   "notPlayed": 161,
+   "playRate": 0.0903954802259887,
+   "wwp": 0.5,
+   "wwn": 0.5403726708074534,
+   "isNew": false
+  },
+  {
+   "id": "prep/Telepathic Strength",
+   "inDeck": 1299,
+   "played": 1285,
+   "plays": 3614,
+   "winWhenPlayed": 626,
+   "winWhenNot": 11,
+   "notPlayed": 14,
+   "playRate": 0.9892224788298691,
+   "wwp": 0.48715953307392995,
+   "wwn": 0.7857142857142857,
+   "isNew": false
+  },
+  {
+   "id": "prep/Riposte",
+   "inDeck": 1478,
+   "played": 241,
+   "plays": 303,
+   "winWhenPlayed": 154,
+   "winWhenNot": 528,
+   "notPlayed": 1237,
+   "playRate": 0.16305818673883626,
+   "wwp": 0.6390041493775933,
+   "wwn": 0.42683912691996767,
+   "isNew": true
+  },
+  {
+   "id": "eqip/Masterwork Katana",
+   "inDeck": 619,
+   "played": 332,
+   "plays": 358,
+   "winWhenPlayed": 190,
+   "winWhenNot": 135,
+   "notPlayed": 287,
+   "playRate": 0.5363489499192245,
+   "wwp": 0.572289156626506,
+   "wwn": 0.47038327526132406,
+   "isNew": true
+  },
+  {
+   "id": "eqip/Tower Shield",
+   "inDeck": 548,
+   "played": 247,
+   "plays": 299,
+   "winWhenPlayed": 131,
+   "winWhenNot": 125,
+   "notPlayed": 301,
+   "playRate": 0.45072992700729925,
+   "wwp": 0.5303643724696356,
+   "wwn": 0.4152823920265781,
+   "isNew": false
+  },
+  {
+   "id": "prep/IT ALL ADDS UP",
+   "inDeck": 474,
+   "played": 0,
+   "plays": 0,
+   "winWhenPlayed": 0,
+   "winWhenNot": 233,
+   "notPlayed": 474,
+   "playRate": 0,
+   "wwp": 0,
+   "wwn": 0.49156118143459915,
+   "isNew": false
+  },
+  {
+   "id": "mvnt/Called Shot",
+   "inDeck": 672,
+   "played": 352,
+   "plays": 1159,
+   "winWhenPlayed": 206,
+   "winWhenNot": 187,
+   "notPlayed": 320,
+   "playRate": 0.5238095238095238,
+   "wwp": 0.5852272727272727,
+   "wwn": 0.584375,
+   "isNew": true
+  },
+  {
+   "id": "eqip/Sky Splitting Sword",
+   "inDeck": 203,
+   "played": 44,
+   "plays": 50,
+   "winWhenPlayed": 28,
+   "winWhenNot": 73,
+   "notPlayed": 159,
+   "playRate": 0.21674876847290642,
+   "wwp": 0.6363636363636364,
+   "wwn": 0.4591194968553459,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Technorganic Limb",
+   "inDeck": 881,
+   "played": 490,
+   "plays": 556,
+   "winWhenPlayed": 247,
+   "winWhenNot": 203,
+   "notPlayed": 391,
+   "playRate": 0.5561861520998865,
+   "wwp": 0.5040816326530613,
+   "wwn": 0.5191815856777494,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Demon Hunter's Club",
+   "inDeck": 955,
+   "played": 612,
+   "plays": 727,
+   "winWhenPlayed": 326,
+   "winWhenNot": 139,
+   "notPlayed": 343,
+   "playRate": 0.6408376963350786,
+   "wwp": 0.5326797385620915,
+   "wwn": 0.40524781341107874,
+   "isNew": false
+  },
+  {
+   "id": "eqip/World Splitting Axe",
+   "inDeck": 520,
+   "played": 240,
+   "plays": 283,
+   "winWhenPlayed": 122,
+   "winWhenNot": 120,
+   "notPlayed": 280,
+   "playRate": 0.46153846153846156,
+   "wwp": 0.5083333333333333,
+   "wwn": 0.42857142857142855,
+   "isNew": false
+  },
+  {
+   "id": "eqip/Knights' Heavy Shield",
+   "inDeck": 69,
+   "played": 17,
+   "plays": 17,
+   "winWhenPlayed": 5,
+   "winWhenNot": 16,
+   "notPlayed": 52,
+   "playRate": 0.2463768115942029,
+   "wwp": 0.29411764705882354,
+   "wwn": 0.3076923076923077,
+   "isNew": false
+  }
+ ],
+ "reasons": {
+  "ko": 41884,
+  "turnCap": 4334,
+  "bloodLoss": 231
+ },
+ "greedyVsRandom": 0.64365,
+ "avgTurns": 52.66085,
+ "capShare": 0.09330663738724192
+}

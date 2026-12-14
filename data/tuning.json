@@ -1,0 +1,262 @@
+{
+ "Training Dummy #8": {
+  "vit": 60,
+  "base": 50,
+  "rate": 0.486
+ },
+ "Johnny, Precocious Scamp": {
+  "vit": 40,
+  "base": 20,
+  "rate": 0.516
+ },
+ "Lightweight Champ": {
+  "vit": 45,
+  "base": 20,
+  "rate": 0.499
+ },
+ "Ed, Lovable Oaf": {
+  "vit": 35,
+  "base": 40,
+  "rate": 0.524
+ },
+ "Richie, Reliable Repairman": {
+  "vit": 40,
+  "base": 20,
+  "rate": 0.485
+ },
+ "Vinnie, Strong and Silent": {
+  "vit": 30,
+  "base": 35,
+  "rate": 0.492
+ },
+ "Hard Puncher": {
+  "vit": 20,
+  "base": 40,
+  "rate": 0.491
+ },
+ "Barefoot Martial Artist": {
+  "vit": 35,
+  "base": 40,
+  "rate": 0.469
+ },
+ "Edward, Degenerate Gambler": {
+  "vit": 70,
+  "base": 30,
+  "rate": 0.532
+ },
+ "Arthur, Honorable Outlaw": {
+  "vit": 55,
+  "base": 30,
+  "rate": 0.478
+ },
+ "Garl, Lonesome Knight": {
+  "vit": 20,
+  "base": 50,
+  "rate": 0.566
+ },
+ "Diogenes the Dog": {
+  "vit": 80,
+  "base": 40,
+  "rate": 0.562
+ },
+ "Socrates": {
+  "vit": 70,
+  "base": 40,
+  "rate": 0.489
+ },
+ "Plato": {
+  "vit": 20,
+  "base": 40,
+  "rate": 0.503
+ },
+ "Aristotle": {
+  "vit": 50,
+  "base": 20,
+  "rate": 0.467
+ },
+ "Billy the Kid": {
+  "vit": 25,
+  "base": 30,
+  "rate": 0.423
+ },
+ "Sister Agnes, Plague Doctor": {
+  "vit": 20,
+  "base": 30,
+  "rate": 0.502
+ },
+ "Wielder of the 4th Flame": {
+  "vit": 65,
+  "base": 60,
+  "rate": 0.497
+ },
+ "Saharan Silent Slayer": {
+  "vit": 55,
+  "base": 50,
+  "rate": 0.514
+ },
+ "John, Lone Gunfighter": {
+  "vit": 50,
+  "base": 55,
+  "rate": 0.46
+ },
+ "Jack, The Last Cowboy": {
+  "vit": 60,
+  "base": 50,
+  "rate": 0.522
+ },
+ "Theodore, Rough Rider": {
+  "vit": 75,
+  "base": 55,
+  "rate": 0.504
+ },
+ "Götz the Iron Hand": {
+  "vit": 65,
+  "base": 60,
+  "rate": 0.494
+ },
+ "Daniel Daly": {
+  "vit": 60,
+  "base": 50,
+  "rate": 0.453
+ },
+ "Joan Of Arc": {
+  "vit": 55,
+  "base": 50,
+  "rate": 0.548
+ },
+ "Agustina de Aragón": {
+  "vit": 55,
+  "base": 50,
+  "rate": 0.494
+ },
+ "Wild Bill Hickok": {
+  "vit": 55,
+  "base": 50,
+  "rate": 0.483
+ },
+ "D.D. Cyber Savant": {
+  "vit": 65,
+  "base": 50,
+  "rate": 0.44
+ },
+ "Simo Häyhä": {
+  "vit": 105,
+  "base": 90,
+  "rate": 0.539
+ },
+ "Bass Reaves": {
+  "vit": 80,
+  "base": 70,
+  "rate": 0.503
+ },
+ "Geronimo": {
+  "vit": 75,
+  "base": 70,
+  "rate": 0.532
+ },
+ "Hannibal, General of Cartha": {
+  "vit": 75,
+  "base": 70,
+  "rate": 0.512
+ },
+ "Ching Shih": {
+  "vit": 85,
+  "base": 70,
+  "rate": 0.507
+ },
+ "Ivar The Boneless": {
+  "vit": 80,
+  "base": 70,
+  "rate": 0.528
+ },
+ "George S. Patton": {
+  "vit": 95,
+  "base": 70,
+  "rate": 0.478
+ },
+ "Napoleon Bonaparte": {
+  "vit": 120,
+  "base": 80,
+  "rate": 0.43
+ },
+ "Stonewall Jackson": {
+  "vit": 55,
+  "base": 70,
+  "rate": 0.492
+ },
+ "Al Capone": {
+  "vit": 110,
+  "base": 70,
+  "rate": 0.442
+ },
+ "Grigori Rasputin": {
+  "vit": 65,
+  "base": 70,
+  "rate": 0.456
+ },
+ "Il Duce": {
+  "vit": 105,
+  "base": 70,
+  "rate": 0.498
+ },
+ "Bloody Maria": {
+  "vit": 65,
+  "base": 70,
+  "rate": 0.475
+ },
+ "Okami, Nameless Ronin": {
+  "vit": 65,
+  "base": 70,
+  "rate": 0.517
+ },
+ "Boris the Bear-Wrestler": {
+  "vit": 55,
+  "base": 70,
+  "rate": 0.534
+ },
+ "Lü Bu": {
+  "vit": 95,
+  "base": 90,
+  "rate": 0.495
+ },
+ "Genghis Khan": {
+  "vit": 120,
+  "base": 90,
+  "rate": 0.51
+ },
+ "Attila the Hun": {
+  "vit": 115,
+  "base": 90,
+  "rate": 0.515
+ },
+ "Alexander, World Conquerer": {
+  "vit": 125,
+  "base": 100,
+  "rate": 0.451
+ },
+ "Cleopatra, Jewel of the Nile": {
+  "vit": 120,
+  "base": 90,
+  "rate": 0.515
+ },
+ "Gilgamesh, the First Hero": {
+  "vit": 135,
+  "base": 110,
+  "rate": 0.527
+ },
+ "Vlad the Impaler": {
+  "vit": 80,
+  "base": 90,
+  "rate": 0.466
+ },
+ "Lesser Dragon Tarn": {
+  "vit": 145,
+  "base": 110,
+  "rate": 0.486
+ },
+ "madJack Churchill": {
+  "vit": 130,
+  "base": 90,
+  "rate": 0.419
+ }
+}

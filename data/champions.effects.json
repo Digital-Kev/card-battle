@@ -1,0 +1,8 @@
+{
+ "Setsuo the Seventh Sword": { "tags": ["Humanoid", "Samurai"], "freeKatana": { "dmg": 1 } },
+ "Fumito the Fourth Sword": { "tags": ["Humanoid", "Samurai"], "freeKatana": { "dmg": 1 } },
+ "Fashionable Fist Fighter": { "tags": ["Humanoid", "MartialArtist"], "noWeapons": true, "wearableSlots": 4 },
+ "Warren Wanton Werewolf": { "tags": ["BeastKin"] },
+ "Mico, Hard Puncher": { "tags": ["Humanoid", "MartialArtist"], "noMelee": true },
+ "Sabu, Barefoot Martial Artist": { "tags": ["Humanoid", "MartialArtist"] }
+}

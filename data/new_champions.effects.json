@@ -1,0 +1,699 @@
+{
+ "Training Dummy #8": {
+  "tags": [],
+  "passive": [
+   {
+    "type": "reduceAll",
+    "amount": 1
+   }
+  ]
+ },
+ "Johnny, Precocious Scamp": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "drawExtra",
+    "amount": 1
+   }
+  ]
+ },
+ "Lightweight Champ": {
+  "tags": [
+   "Humanoid",
+   "MartialArtist"
+  ],
+  "noMelee": true,
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "punch"
+   }
+  ]
+ },
+ "Ed, Lovable Oaf": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "immune",
+    "to": "blood"
+   }
+  ]
+ },
+ "Richie, Reliable Repairman": {
+  "tags": [
+   "Humanoid"
+  ],
+  "wearableSlots": 3
+ },
+ "Vinnie, Strong and Silent": {
+  "tags": [
+   "Humanoid"
+  ],
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "punch"
+   }
+  ]
+ },
+ "Hard Puncher": {
+  "tags": [
+   "Humanoid"
+  ],
+  "noMelee": true,
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "punch"
+   }
+  ]
+ },
+ "Barefoot Martial Artist": {
+  "tags": [
+   "Humanoid",
+   "MartialArtist"
+  ],
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "kick"
+   }
+  ]
+ },
+ "Edward, Degenerate Gambler": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "advantage"
+   }
+  ]
+ },
+ "Arthur, Honorable Outlaw": {
+  "tags": [
+   "Humanoid",
+   "Gunslinger"
+  ],
+  "startEquipped": [
+   "eqip/Revolver"
+  ]
+ },
+ "Garl, Lonesome Knight": {
+  "tags": [
+   "Humanoid",
+   "Knight"
+  ],
+  "passive": [
+   {
+    "type": "reduceAll",
+    "amount": 1
+   }
+  ]
+ },
+ "Deborah Sampson": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "immune",
+    "to": "blood"
+   }
+  ]
+ },
+ "Diogenes the Dog": {
+  "tags": [
+   "Humanoid"
+  ],
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "chr"
+   }
+  ]
+ },
+ "Socrates": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "drawExtra",
+    "amount": 1
+   }
+  ]
+ },
+ "Plato": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "requirementMod",
+    "stat": "MND",
+    "amount": -1
+   }
+  ]
+ },
+ "Aristotle": {
+  "tags": [
+   "Humanoid"
+  ]
+ },
+ "Billy the Kid": {
+  "tags": [
+   "Humanoid",
+   "Gunslinger"
+  ],
+  "rangedAttacks": true,
+  "startEquipped": [
+   "eqip/Revolver"
+  ]
+ },
+ "Sister Agnes, Plague Doctor": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "immune",
+    "to": "poison"
+   },
+   {
+    "type": "poisonOnAttack"
+   }
+  ]
+ },
+ "Wielder of the 4th Flame": {
+  "tags": [
+   "Humanoid"
+  ],
+  "attackDmgType": "Fire",
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "fire"
+   }
+  ]
+ },
+ "Desert Death Dealer": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "poisonOnAttack"
+   }
+  ]
+ },
+ "Saharan Silent Slayer": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "bloodOnAttack",
+    "amount": 1
+   }
+  ]
+ },
+ "John, Lone Gunfighter": {
+  "tags": [
+   "Humanoid",
+   "Gunslinger"
+  ],
+  "startEquipped": [
+   "eqip/Revolver"
+  ],
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "Firearm"
+   }
+  ]
+ },
+ "Jack, The Last Cowboy": {
+  "tags": [
+   "Humanoid",
+   "Gunslinger"
+  ],
+  "startEquipped": [
+   "eqip/Revolver"
+  ],
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "ranged"
+   }
+  ]
+ },
+ "Theodore, Rough Rider": {
+  "tags": [
+   "Humanoid"
+  ],
+  "attackBonus": [
+   {
+    "amount": 2,
+    "appliesTo": "chr"
+   }
+  ]
+ },
+ "Miyamoto Musashi": {
+  "tags": [
+   "Humanoid",
+   "Samurai"
+  ],
+  "dualWield": true,
+  "freeKatana": {
+   "dmg": 1
+  }
+ },
+ "sasaki kojiro": {
+  "tags": [
+   "Humanoid",
+   "Samurai"
+  ],
+  "reach": true,
+  "freeKatana": {
+   "dmg": 1
+  }
+ },
+ "Benkei": {
+  "tags": [
+   "Humanoid"
+  ],
+  "reach": true
+ },
+ "Götz the Iron Hand": {
+  "tags": [
+   "Humanoid",
+   "Knight"
+  ],
+  "startEquipped": [
+   "eqip/Cybernetic Arm"
+  ]
+ },
+ "Charles Bronson": {
+  "tags": [
+   "Humanoid"
+  ],
+  "noMelee": true,
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "punch"
+   }
+  ],
+  "passive": [
+   {
+    "type": "immune",
+    "to": "blood"
+   }
+  ]
+ },
+ "Daniel Daly": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "reduceAll",
+    "amount": 1
+   }
+  ]
+ },
+ "Joan Of Arc": {
+  "tags": [
+   "Humanoid",
+   "Knight"
+  ],
+  "passive": [
+   {
+    "type": "immune",
+    "to": "poison"
+   }
+  ],
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "melee"
+   }
+  ]
+ },
+ "Agustina de Aragón": {
+  "tags": [
+   "Humanoid"
+  ],
+  "rangedAttacks": true
+ },
+ "Wild Bill Hickok": {
+  "tags": [
+   "Humanoid",
+   "Gunslinger"
+  ],
+  "passive": [
+   {
+    "type": "advantage"
+   }
+  ]
+ },
+ "D.D. Cyber Savant": {
+  "tags": [
+   "Humanoid",
+   "Cybernetic"
+  ],
+  "startEquipped": [
+   "eqip/Cybernetic Arm"
+  ]
+ },
+ "Simo Häyhä": {
+  "tags": [
+   "Humanoid",
+   "Gunslinger"
+  ],
+  "rangedAttacks": true,
+  "startEquipped": [
+   "eqip/Lever-Action Rifle"
+  ]
+ },
+ "Bass Reaves": {
+  "tags": [
+   "Humanoid",
+   "Gunslinger"
+  ],
+  "startEquipped": [
+   "eqip/Revolver"
+  ],
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "Firearm"
+   }
+  ]
+ },
+ "Hugh Glass": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "immune",
+    "to": "poison"
+   },
+   {
+    "type": "immune",
+    "to": "blood"
+   }
+  ]
+ },
+ "Geronimo": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "immune",
+    "to": "blood"
+   }
+  ]
+ },
+ "Spartacus": {
+  "tags": [
+   "Humanoid"
+  ],
+  "dualWield": true
+ },
+ "Hannibal, General of Cartha": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "drawExtra",
+    "amount": 1
+   }
+  ]
+ },
+ "Ching Shih": {
+  "tags": [
+   "Humanoid"
+  ],
+  "dualWield": true,
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "chr"
+   }
+  ]
+ },
+ "Ivar The Boneless": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "ignoreMeleeOncePerTurn"
+   }
+  ]
+ },
+ "George S. Patton": {
+  "tags": [
+   "Humanoid"
+  ],
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "all"
+   }
+  ]
+ },
+ "Napoleon Bonaparte": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "requirementMod",
+    "stat": "MND",
+    "amount": -1
+   },
+   {
+    "type": "requirementMod",
+    "stat": "CHR",
+    "amount": -1
+   }
+  ]
+ },
+ "Stonewall Jackson": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "reduceAll",
+    "amount": 1
+   },
+   {
+    "type": "ignoreMeleeOncePerTurn"
+   }
+  ]
+ },
+ "Al Capone": {
+  "tags": [
+   "Humanoid"
+  ],
+  "startEquipped": [
+   "eqip/Revolver"
+  ],
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "chr"
+   }
+  ]
+ },
+ "Grigori Rasputin": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "immune",
+    "to": "poison"
+   },
+   {
+    "type": "immune",
+    "to": "blood"
+   }
+  ]
+ },
+ "Il Duce": {
+  "tags": [
+   "Humanoid"
+  ],
+  "attackBonus": [
+   {
+    "amount": 2,
+    "appliesTo": "chr"
+   }
+  ]
+ },
+ "Bloody Maria": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "bloodOnAttack",
+    "amount": 1
+   }
+  ]
+ },
+ "Okami, Nameless Ronin": {
+  "tags": [
+   "Humanoid",
+   "Samurai"
+  ],
+  "freeKatana": {
+   "dmg": 1
+  },
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "Sword"
+   }
+  ]
+ },
+ "Boris the Bear-Wrestler": {
+  "tags": [
+   "BeastKin"
+  ],
+  "noMelee": true,
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "punch"
+   }
+  ],
+  "passive": [
+   {
+    "type": "immune",
+    "to": "blood"
+   }
+  ]
+ },
+ "Lü Bu": {
+  "tags": [
+   "Humanoid"
+  ],
+  "reach": true
+ },
+ "Genghis Khan": {
+  "tags": [
+   "Humanoid"
+  ],
+  "rangedAttacks": true
+ },
+ "Attila the Hun": {
+  "tags": [
+   "Humanoid"
+  ],
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "all"
+   }
+  ]
+ },
+ "Alexander, World Conquerer": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "requirementMod",
+    "stat": "STR",
+    "amount": -1
+   },
+   {
+    "type": "requirementMod",
+    "stat": "DEX",
+    "amount": -1
+   }
+  ]
+ },
+ "Cleopatra, Jewel of the Nile": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "immune",
+    "to": "poison"
+   },
+   {
+    "type": "poisonOnAttack"
+   }
+  ]
+ },
+ "Gilgamesh, the First Hero": {
+  "tags": [],
+  "passive": [
+   {
+    "type": "reduceAll",
+    "amount": 1
+   }
+  ]
+ },
+ "Vlad the Impaler": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "bloodOnAttack",
+    "amount": 2
+   }
+  ]
+ },
+ "Achilles": {
+  "tags": [
+   "Humanoid"
+  ],
+  "passive": [
+   {
+    "type": "reduceAll",
+    "amount": 2
+   }
+  ]
+ },
+ "Lesser Dragon Tarn": {
+  "tags": [],
+  "attackDmgType": "Fire",
+  "attackBonus": [
+   {
+    "amount": 2,
+    "appliesTo": "fire"
+   }
+  ]
+ },
+ "madJack Churchill": {
+  "tags": [
+   "Humanoid"
+  ],
+  "startEquipped": [
+   "eqip/Claymore"
+  ],
+  "attackBonus": [
+   {
+    "amount": 1,
+    "appliesTo": "Sword"
+   }
+  ]
+ }
+}

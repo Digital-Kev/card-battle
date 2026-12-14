@@ -1,0 +1,2133 @@
+{
+ "deck": "Battle Tendency (new content)",
+ "note": "New champions complete the placeholder rows; new cards fill design gaps. All rows carry \"new\": true. Master data is untouched.",
+ "champions": [
+  {
+   "section": "Champs",
+   "name": "Training Dummy #8",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Padded — takes 1 less damage from every attack",
+   "stats": {
+    "VIT": 60,
+    "STR": 1,
+    "DEX": 0,
+    "MND": 0,
+    "SPR": 1,
+    "CHR": 0
+   },
+   "tier": 1,
+   "movement": 1,
+   "type": "Construct",
+   "subType": "Dummy",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Johnny, Precocious Scamp",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Light Fingers — draws 1 extra card each turn",
+   "stats": {
+    "VIT": 40,
+    "STR": 0,
+    "DEX": 1,
+    "MND": 0,
+    "SPR": 0,
+    "CHR": 1
+   },
+   "tier": 1,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Urchin",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Lightweight Champ",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Bare Handed only. Punches +1 DMG",
+   "stats": {
+    "VIT": 45,
+    "STR": 1,
+    "DEX": 1,
+    "MND": 0,
+    "SPR": 0,
+    "CHR": 0
+   },
+   "tier": 1,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Martial Artist",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Ed, Lovable Oaf",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Thick Skull — immune to Blood Loss",
+   "stats": {
+    "VIT": 35,
+    "STR": 2,
+    "DEX": 0,
+    "MND": 0,
+    "SPR": 0,
+    "CHR": 0
+   },
+   "tier": 1,
+   "movement": 2,
+   "type": "Humanoid",
+   "subType": "Brute",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Richie, Reliable Repairman",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Tool Belt — 3 wearable slots",
+   "stats": {
+    "VIT": 40,
+    "STR": 1,
+    "DEX": 0,
+    "MND": 1,
+    "SPR": 0,
+    "CHR": 0
+   },
+   "tier": 1,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Mechanic",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Vinnie, Strong and Silent",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Hits like a truck — punches +1 DMG",
+   "stats": {
+    "VIT": 30,
+    "STR": 2,
+    "DEX": 0,
+    "MND": 0,
+    "SPR": 0,
+    "CHR": 0
+   },
+   "tier": 1,
+   "movement": 2,
+   "type": "Humanoid",
+   "subType": "Enforcer",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Hard Puncher",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Bare Handed only. Punches +1 DMG",
+   "stats": {
+    "VIT": 20,
+    "STR": 3,
+    "DEX": 1,
+    "MND": 0,
+    "SPR": 0,
+    "CHR": 0
+   },
+   "tier": 2,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Boxer",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Barefoot Martial Artist",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Kicks +1 DMG",
+   "stats": {
+    "VIT": 35,
+    "STR": 1,
+    "DEX": 2,
+    "MND": 0,
+    "SPR": 1,
+    "CHR": 0
+   },
+   "tier": 2,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Martial Artist",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Edward, Degenerate Gambler",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Lucky Streak — Advantage on die rolls",
+   "stats": {
+    "VIT": 70,
+    "STR": 0,
+    "DEX": 1,
+    "MND": 1,
+    "SPR": 0,
+    "CHR": 2
+   },
+   "tier": 2,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Gambler",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Arthur, Honorable Outlaw",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Fair Fight — starts every round with a Revolver equipped",
+   "stats": {
+    "VIT": 55,
+    "STR": 1,
+    "DEX": 2,
+    "MND": 0,
+    "SPR": 0,
+    "CHR": 1
+   },
+   "tier": 2,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Gunslinger",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Garl, Lonesome Knight",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Plate Armour — takes 1 less damage from every attack",
+   "stats": {
+    "VIT": 20,
+    "STR": 3,
+    "DEX": 0,
+    "MND": 0,
+    "SPR": 1,
+    "CHR": 0
+   },
+   "tier": 2,
+   "movement": 2,
+   "type": "Humanoid",
+   "subType": "Knight",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Deborah Sampson",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Steel Nerves — immune to Blood Loss",
+   "stats": {
+    "VIT": 40,
+    "STR": 2,
+    "DEX": 1,
+    "MND": 0,
+    "SPR": 1,
+    "CHR": 0
+   },
+   "tier": 2,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Soldier",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Diogenes the Dog",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Cynic — CHR attacks +1 DMG",
+   "stats": {
+    "VIT": 80,
+    "STR": 0,
+    "DEX": 0,
+    "MND": 2,
+    "SPR": 0,
+    "CHR": 2
+   },
+   "tier": 2,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Philosopher",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Socrates",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Questioning — draws 1 extra card each turn",
+   "stats": {
+    "VIT": 70,
+    "STR": 0,
+    "DEX": 0,
+    "MND": 2,
+    "SPR": 0,
+    "CHR": 1
+   },
+   "tier": 2,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Philosopher",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Plato",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Ideal Forms — all MND requirements -1",
+   "stats": {
+    "VIT": 20,
+    "STR": 0,
+    "DEX": 0,
+    "MND": 2,
+    "SPR": 2,
+    "CHR": 0
+   },
+   "tier": 2,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Philosopher",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Aristotle",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Peripatetic — a restless mind; 4 Movement but fragile",
+   "stats": {
+    "VIT": 50,
+    "STR": 0,
+    "DEX": 1,
+    "MND": 3,
+    "SPR": 0,
+    "CHR": 0
+   },
+   "tier": 2,
+   "movement": 4,
+   "type": "Humanoid",
+   "subType": "Philosopher",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Billy the Kid",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Quick Hands — every attack has Reach; starts every round with a Revolver",
+   "stats": {
+    "VIT": 25,
+    "STR": 0,
+    "DEX": 3,
+    "MND": 0,
+    "SPR": 0,
+    "CHR": 1
+   },
+   "tier": 2,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Gunslinger",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Sister Agnes, Plague Doctor",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Immune to Poison; attacks Poison",
+   "stats": {
+    "VIT": 20,
+    "STR": 0,
+    "DEX": 1,
+    "MND": 1,
+    "SPR": 2,
+    "CHR": 0
+   },
+   "tier": 2,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Healer",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Wielder of the 4th Flame",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Flame Born — all attacks deal Fire damage; Fire attacks +1 DMG",
+   "stats": {
+    "VIT": 65,
+    "STR": 1,
+    "DEX": 1,
+    "MND": 1,
+    "SPR": 3,
+    "CHR": 0
+   },
+   "tier": 3,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Pyromancer",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Desert Death Dealer",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Scorpion Blade — attacks Poison",
+   "stats": {
+    "VIT": 50,
+    "STR": 1,
+    "DEX": 4,
+    "MND": 1,
+    "SPR": 0,
+    "CHR": 0
+   },
+   "tier": 3,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Assassin",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Saharan Silent Slayer",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Silent Cut — attacks add 1 Blood Loss counter",
+   "stats": {
+    "VIT": 55,
+    "STR": 0,
+    "DEX": 4,
+    "MND": 1,
+    "SPR": 1,
+    "CHR": 0
+   },
+   "tier": 3,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Assassin",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "John, Lone Gunfighter",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Quick on the Draw — starts every round with a Revolver; Firearm attacks +1 DMG",
+   "stats": {
+    "VIT": 50,
+    "STR": 1,
+    "DEX": 4,
+    "MND": 0,
+    "SPR": 0,
+    "CHR": 1
+   },
+   "tier": 3,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Gunslinger",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Jack, The Last Cowboy",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Last Stand — Ranged attacks +1 DMG; starts every round with a Revolver",
+   "stats": {
+    "VIT": 60,
+    "STR": 2,
+    "DEX": 3,
+    "MND": 0,
+    "SPR": 1,
+    "CHR": 0
+   },
+   "tier": 3,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Gunslinger",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Theodore, Rough Rider",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Speak Softly — CHR attacks +2 DMG",
+   "stats": {
+    "VIT": 75,
+    "STR": 3,
+    "DEX": 0,
+    "MND": 0,
+    "SPR": 1,
+    "CHR": 2
+   },
+   "tier": 3,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Soldier",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Miyamoto Musashi",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Two Heavens — dual-wields: both weapons add their damage; equips a Katana for 0 Mvmt cost (4)",
+   "stats": {
+    "VIT": 50,
+    "STR": 1,
+    "DEX": 4,
+    "MND": 0,
+    "SPR": 1,
+    "CHR": 0
+   },
+   "tier": 3,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Samurai",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "sasaki kojiro",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Swallow Cutter — long blade: Reach; equips a Katana for 0 Mvmt cost (4)",
+   "stats": {
+    "VIT": 50,
+    "STR": 0,
+    "DEX": 4,
+    "MND": 1,
+    "SPR": 1,
+    "CHR": 0
+   },
+   "tier": 3,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Samurai",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Benkei",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Naginata — Reach",
+   "stats": {
+    "VIT": 70,
+    "STR": 4,
+    "DEX": 1,
+    "MND": 0,
+    "SPR": 1,
+    "CHR": 0
+   },
+   "tier": 3,
+   "movement": 2,
+   "type": "Humanoid",
+   "subType": "Warrior Monk",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Götz the Iron Hand",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Iron Hand — starts every round with a Cybernetic Arm",
+   "stats": {
+    "VIT": 65,
+    "STR": 4,
+    "DEX": 1,
+    "MND": 0,
+    "SPR": 1,
+    "CHR": 0
+   },
+   "tier": 3,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Knight",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Charles Bronson",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Bare Handed only. Punches +1 DMG; immune to Blood Loss",
+   "stats": {
+    "VIT": 50,
+    "STR": 4,
+    "DEX": 1,
+    "MND": 0,
+    "SPR": 1,
+    "CHR": 0
+   },
+   "tier": 3,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Prisoner",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Daniel Daly",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Come On, You Sons — takes 1 less damage from every attack",
+   "stats": {
+    "VIT": 60,
+    "STR": 3,
+    "DEX": 2,
+    "MND": 0,
+    "SPR": 1,
+    "CHR": 0
+   },
+   "tier": 3,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Marine",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Joan Of Arc",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Divine Mandate — immune to Poison; melee weapon attacks +1 DMG",
+   "stats": {
+    "VIT": 55,
+    "STR": 2,
+    "DEX": 0,
+    "MND": 0,
+    "SPR": 3,
+    "CHR": 1
+   },
+   "tier": 3,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Knight",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Agustina de Aragón",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Cannoneer — every attack has Reach",
+   "stats": {
+    "VIT": 55,
+    "STR": 1,
+    "DEX": 3,
+    "MND": 2,
+    "SPR": 0,
+    "CHR": 0
+   },
+   "tier": 3,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Artillerist",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Wild Bill Hickok",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Dead Man's Hand — Advantage on die rolls",
+   "stats": {
+    "VIT": 55,
+    "STR": 0,
+    "DEX": 4,
+    "MND": 1,
+    "SPR": 0,
+    "CHR": 1
+   },
+   "tier": 3,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Gunslinger",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "D.D. Cyber Savant",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Cyber Savant — Cybernetic; starts every round with a Cybernetic Arm",
+   "stats": {
+    "VIT": 65,
+    "STR": 3,
+    "DEX": 2,
+    "MND": 1,
+    "SPR": 0,
+    "CHR": 0
+   },
+   "tier": 3,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Cybernetic",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Simo Häyhä",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: White Death — every attack has Reach; starts every round with a Lever-Action Rifle",
+   "stats": {
+    "VIT": 105,
+    "STR": 0,
+    "DEX": 5,
+    "MND": 2,
+    "SPR": 1,
+    "CHR": 0
+   },
+   "tier": 4,
+   "movement": 2,
+   "type": "Humanoid",
+   "subType": "Gunslinger",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Bass Reaves",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Lawman — starts every round with a Revolver; Firearm attacks +1 DMG",
+   "stats": {
+    "VIT": 80,
+    "STR": 2,
+    "DEX": 4,
+    "MND": 0,
+    "SPR": 1,
+    "CHR": 1
+   },
+   "tier": 4,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Gunslinger",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Hugh Glass",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Survivor — immune to Poison and Blood Loss",
+   "stats": {
+    "VIT": 90,
+    "STR": 4,
+    "DEX": 0,
+    "MND": 1,
+    "SPR": 3,
+    "CHR": 0
+   },
+   "tier": 4,
+   "movement": 2,
+   "type": "Humanoid",
+   "subType": "Frontiersman",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Geronimo",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Ghost of the Plains — immune to Blood Loss",
+   "stats": {
+    "VIT": 75,
+    "STR": 2,
+    "DEX": 4,
+    "MND": 0,
+    "SPR": 2,
+    "CHR": 0
+   },
+   "tier": 4,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Warrior",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Spartacus",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Gladiator — dual-wields: both weapons add their damage",
+   "stats": {
+    "VIT": 70,
+    "STR": 4,
+    "DEX": 3,
+    "MND": 0,
+    "SPR": 0,
+    "CHR": 1
+   },
+   "tier": 4,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Gladiator",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Hannibal, General of Cartha",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Strategist — draws 1 extra card each turn",
+   "stats": {
+    "VIT": 75,
+    "STR": 1,
+    "DEX": 0,
+    "MND": 4,
+    "SPR": 0,
+    "CHR": 3
+   },
+   "tier": 4,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "General",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Ching Shih",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Pirate Queen — dual-wields; CHR attacks +1 DMG",
+   "stats": {
+    "VIT": 85,
+    "STR": 2,
+    "DEX": 3,
+    "MND": 0,
+    "SPR": 0,
+    "CHR": 3
+   },
+   "tier": 4,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Pirate",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Ivar The Boneless",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Boneless — ignores the first melee weapon attack each turn",
+   "stats": {
+    "VIT": 80,
+    "STR": 4,
+    "DEX": 0,
+    "MND": 0,
+    "SPR": 2,
+    "CHR": 2
+   },
+   "tier": 4,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Viking",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "George S. Patton",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Blood and Guts — all attacks +1 DMG",
+   "stats": {
+    "VIT": 95,
+    "STR": 3,
+    "DEX": 0,
+    "MND": 2,
+    "SPR": 0,
+    "CHR": 3
+   },
+   "tier": 4,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "General",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Napoleon Bonaparte",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Grande Armée — all MND and CHR requirements -1",
+   "stats": {
+    "VIT": 120,
+    "STR": 0,
+    "DEX": 0,
+    "MND": 4,
+    "SPR": 0,
+    "CHR": 4
+   },
+   "tier": 4,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Emperor",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Stonewall Jackson",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Stonewall — takes 1 less damage from every attack; ignores the first melee attack each turn",
+   "stats": {
+    "VIT": 55,
+    "STR": 3,
+    "DEX": 0,
+    "MND": 1,
+    "SPR": 4,
+    "CHR": 0
+   },
+   "tier": 4,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "General",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Al Capone",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Protection Racket — starts every round with a Revolver; CHR attacks +1 DMG",
+   "stats": {
+    "VIT": 110,
+    "STR": 2,
+    "DEX": 2,
+    "MND": 0,
+    "SPR": 0,
+    "CHR": 4
+   },
+   "tier": 4,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Gangster",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Grigori Rasputin",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Impossible to Kill — immune to Poison and Blood Loss",
+   "stats": {
+    "VIT": 65,
+    "STR": 0,
+    "DEX": 0,
+    "MND": 1,
+    "SPR": 4,
+    "CHR": 3
+   },
+   "tier": 4,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Mystic",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Il Duce",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Rally — CHR attacks +2 DMG",
+   "stats": {
+    "VIT": 105,
+    "STR": 2,
+    "DEX": 0,
+    "MND": 2,
+    "SPR": 0,
+    "CHR": 4
+   },
+   "tier": 4,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Dictator",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Bloody Maria",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Blood Queen — attacks add 1 Blood Loss counter",
+   "stats": {
+    "VIT": 65,
+    "STR": 2,
+    "DEX": 4,
+    "MND": 0,
+    "SPR": 2,
+    "CHR": 0
+   },
+   "tier": 4,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Pirate",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Okami, Nameless Ronin",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Masterless — equips a Katana for 0 Mvmt cost (4); Sword attacks +1 DMG",
+   "stats": {
+    "VIT": 65,
+    "STR": 2,
+    "DEX": 4,
+    "MND": 0,
+    "SPR": 2,
+    "CHR": 0
+   },
+   "tier": 4,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Samurai",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Boris the Bear-Wrestler",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Bear Blood — Bare Handed only. Punches +1 DMG; immune to Blood Loss",
+   "stats": {
+    "VIT": 55,
+    "STR": 5,
+    "DEX": 1,
+    "MND": 0,
+    "SPR": 2,
+    "CHR": 0
+   },
+   "tier": 4,
+   "movement": 3,
+   "type": "BeastKin",
+   "subType": "Grappler",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Lü Bu",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Sky Piercer — halberd reach: every attack has Reach",
+   "stats": {
+    "VIT": 95,
+    "STR": 6,
+    "DEX": 3,
+    "MND": 0,
+    "SPR": 0,
+    "CHR": 1
+   },
+   "tier": 5,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Warlord",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Genghis Khan",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Horse Archer — every attack has Reach",
+   "stats": {
+    "VIT": 120,
+    "STR": 3,
+    "DEX": 3,
+    "MND": 0,
+    "SPR": 0,
+    "CHR": 4
+   },
+   "tier": 5,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Khan",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Attila the Hun",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Scourge of God — all attacks +1 DMG",
+   "stats": {
+    "VIT": 115,
+    "STR": 5,
+    "DEX": 2,
+    "MND": 0,
+    "SPR": 0,
+    "CHR": 3
+   },
+   "tier": 5,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Warlord",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Alexander, World Conquerer",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Gordian Knot — all STR and DEX requirements -1",
+   "stats": {
+    "VIT": 125,
+    "STR": 3,
+    "DEX": 3,
+    "MND": 2,
+    "SPR": 0,
+    "CHR": 2
+   },
+   "tier": 5,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "King",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Cleopatra, Jewel of the Nile",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Asp's Gift — immune to Poison; attacks Poison",
+   "stats": {
+    "VIT": 120,
+    "STR": 0,
+    "DEX": 0,
+    "MND": 3,
+    "SPR": 1,
+    "CHR": 6
+   },
+   "tier": 5,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Queen",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Gilgamesh, the First Hero",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Two-Thirds God — takes 1 less damage from every attack",
+   "stats": {
+    "VIT": 135,
+    "STR": 6,
+    "DEX": 2,
+    "MND": 0,
+    "SPR": 2,
+    "CHR": 0
+   },
+   "tier": 5,
+   "movement": 2,
+   "type": "Demigod",
+   "subType": "Hero",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Vlad the Impaler",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Impaler — attacks add 2 Blood Loss counters",
+   "stats": {
+    "VIT": 80,
+    "STR": 4,
+    "DEX": 0,
+    "MND": 2,
+    "SPR": 0,
+    "CHR": 4
+   },
+   "tier": 5,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Voivode",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Achilles",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Invulnerable (but for the heel) — takes 2 less damage from every attack",
+   "stats": {
+    "VIT": 90,
+    "STR": 5,
+    "DEX": 4,
+    "MND": 0,
+    "SPR": 1,
+    "CHR": 0
+   },
+   "tier": 5,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Hero",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "Lesser Dragon Tarn",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Dragonfire — all attacks deal Fire damage; Fire attacks +2 DMG",
+   "stats": {
+    "VIT": 145,
+    "STR": 5,
+    "DEX": 0,
+    "MND": 1,
+    "SPR": 4,
+    "CHR": 0
+   },
+   "tier": 5,
+   "movement": 2,
+   "type": "Dragon",
+   "subType": "Wyrm",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  },
+  {
+   "section": "Champs",
+   "name": "madJack Churchill",
+   "image": {
+    "file": null
+   },
+   "text": "Specialty: Broadsword and Bagpipes — starts every round with a Claymore; Sword attacks +1 DMG",
+   "stats": {
+    "VIT": 130,
+    "STR": 5,
+    "DEX": 3,
+    "MND": 0,
+    "SPR": 2,
+    "CHR": 0
+   },
+   "tier": 5,
+   "movement": 3,
+   "type": "Humanoid",
+   "subType": "Soldier",
+   "level": 1,
+   "status": "designed (new)",
+   "new": true
+  }
+ ],
+ "cards": [
+  {
+   "section": "mvnt",
+   "name": "Quick Draw",
+   "cost": 1,
+   "requirementRaw": "DEX 3",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 3
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Firearm\nReach\n+3 DMG",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "mvnt",
+   "name": "Fan the Hammer",
+   "cost": 2,
+   "requirementRaw": "DEX 4",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 4
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Firearm\nReach\n+5 DMG",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "mvnt",
+   "name": "Called Shot",
+   "cost": 2,
+   "requirementRaw": "DEX 5",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 5
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Firearm\nReach\n+4 DMG\nRemove one Equipped or Perpetual card from opponent",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "mvnt",
+   "name": "Iaijutsu Draw",
+   "cost": 1,
+   "requirementRaw": "DEX 4",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 4
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Katana\n+4 DMG",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "mvnt",
+   "name": "Crimson Cut",
+   "cost": 2,
+   "requirementRaw": "DEX 3",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 3
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Katana\n+3 DMG\n+1 Blood Loss",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "mvnt",
+   "name": "Ember Strike",
+   "cost": 1,
+   "requirementRaw": "SPR 3",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "SPR": 3
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Fire\n+3 DMG",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "mvnt",
+   "name": "Flame Wave",
+   "cost": 2,
+   "requirementRaw": "SPR 4",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "SPR": 4
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Fire\n+5 DMG",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "mvnt",
+   "name": "Inferno",
+   "cost": 3,
+   "requirementRaw": "SPR 5",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "SPR": 5
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Fire\n+6 DMG",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "mvnt",
+   "name": "Silver Tongue",
+   "cost": 1,
+   "requirementRaw": "CHR 2",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "CHR": 2
+    }
+   },
+   "secondaryNumber": null,
+   "text": "+2 DMG\nOpponent -1 CHR until next turn",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "mvnt",
+   "name": "Intimidate",
+   "cost": 2,
+   "requirementRaw": "CHR 4",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "CHR": 4
+    }
+   },
+   "secondaryNumber": null,
+   "text": "+2 DMG\n-1 Movement on opponent's next turn",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "mvnt",
+   "name": "Mind Spike",
+   "cost": 1,
+   "requirementRaw": "MND 3",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "MND": 3
+    }
+   },
+   "secondaryNumber": null,
+   "text": "+3 DMG",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "mvnt",
+   "name": "Psychic Crush",
+   "cost": 2,
+   "requirementRaw": "MND 5",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "MND": 5
+    }
+   },
+   "secondaryNumber": null,
+   "text": "+4 DMG\nSelect an opponent's card randomly and discard it",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "mvnt",
+   "name": "Envenomed Strike",
+   "cost": 1,
+   "requirementRaw": "DEX 3",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 3
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Bare Handed / Melee Weapon\n+1 DMG\nPoison",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "mvnt",
+   "name": "Rot the Root",
+   "cost": 1,
+   "requirementRaw": "MND 2",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "MND": 2
+    }
+   },
+   "secondaryNumber": null,
+   "text": "+1 DMG\n+3 DMG more against a poisoned champion",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "prep",
+   "name": "Return Fire",
+   "cost": 2,
+   "requirementRaw": "DEX 3",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 3
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Firearm\nIgnore Dmg from a Ranged attack",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "prep",
+   "name": "Iron Body",
+   "cost": 2,
+   "requirementRaw": "STR 2",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "STR": 2
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Bare Handed / Melee Weapon\nReduce all Dmg taken from one attack by 3",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "prep",
+   "name": "Riposte",
+   "cost": 2,
+   "requirementRaw": "DEX 4",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 4
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Melee Weapon\nReverse all Dmg from a Melee weapon attack back onto the attacker",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "prep",
+   "name": "Brace",
+   "cost": 1,
+   "requirementRaw": "STR 4",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "STR": 4
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Reduce all Dmg taken from one attack by 4",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "prep",
+   "name": "Second Wind",
+   "cost": 2,
+   "requirementRaw": "SPR 3",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "SPR": 3
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Heal 8 VIT",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "prep",
+   "name": "Shadow Step",
+   "cost": 2,
+   "requirementRaw": "DEX 2",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 2
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Disengage until your next turn\nDraw 1 card",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "prep",
+   "name": "Battle Focus",
+   "cost": 2,
+   "requirementRaw": "MND 2",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "MND": 2
+    }
+   },
+   "secondaryNumber": null,
+   "text": "+2 DEX for 2 turns",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "eqip",
+   "name": "Revolver",
+   "cost": 1,
+   "requirementRaw": "DEX 2",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 2
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Firearm / 1H\nReach\nYour Ranged attacks +2 DMG",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "eqip",
+   "name": "Lever-Action Rifle",
+   "cost": 1,
+   "requirementRaw": "DEX 3",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 3
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Firearm / 2H\nReach\nYour Ranged attacks +3 DMG",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "eqip",
+   "name": "Double-Barrel Shotgun",
+   "cost": 2,
+   "requirementRaw": "STR 3",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "STR": 3
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Firearm / 2H\nReach\nYour Ranged attacks +4 DMG",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "eqip",
+   "name": "Masterwork Katana",
+   "cost": 1,
+   "requirementRaw": "DEX 3",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 3
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Samurai / Melee Weapon / 1H\n+3 DMG",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "eqip",
+   "name": "Flame Gauntlets",
+   "cost": 1,
+   "requirementRaw": "SPR 2",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "SPR": 2
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Bare Handed / 2H\nYour Fire attacks +3 DMG",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "eqip",
+   "name": "Venomous Dagger",
+   "cost": 1,
+   "requirementRaw": "DEX 3",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 3
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Melee Weapon / 1H\n+1 DMG\nAttacks Poison",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "eqip",
+   "name": "Charm of Warding",
+   "cost": 1,
+   "requirementRaw": "SPR 1",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "SPR": 1
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Immune to Poison",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "cons",
+   "name": "Antivenom Draught",
+   "cost": 1,
+   "requirementRaw": "MND 3",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "MND": 3
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Cure Poison\nImmune to Poison for 2 turns",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "cons",
+   "name": "Field Dressing",
+   "cost": 2,
+   "requirementRaw": "SPR 2",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "SPR": 2
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Heal 4 VIT\nRemove all Blood Loss counters",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "cons",
+   "name": "Molotov Cocktail",
+   "cost": 1,
+   "requirementRaw": "DEX 3",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 3
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Fire\nDeal 3 Fire Dmg to all opponents engaged in combat",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "cons",
+   "name": "Adrenaline Shot",
+   "cost": 1,
+   "requirementRaw": "SPR 3",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "SPR": 3
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Adds 1 movement on your next turn\nHeal 2 VIT",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "arena",
+   "name": "Burning Dojo",
+   "cost": 1,
+   "requirementRaw": "SPR 1",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "SPR": 1
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Your Fire attacks +2 DMG",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "arena",
+   "name": "Dusty Main Street",
+   "cost": 1,
+   "requirementRaw": "DEX 1",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 1
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Your Ranged attacks +1 DMG\nYour champion has Reach",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "arena",
+   "name": "Venom Swamp",
+   "cost": 1,
+   "requirementRaw": "MND 1",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "MND": 1
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Poison costs 2 more VIT each turn for both champions",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "boon",
+   "name": "Gunslinger's Code",
+   "cost": 1,
+   "requirementRaw": "DEX 1",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 1
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Your Ranged attacks +2 DMG",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "boon",
+   "name": "Way of the Blade",
+   "cost": 1,
+   "requirementRaw": "DEX 1",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "DEX": 1
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Your Melee weapon attacks +2 DMG",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  },
+  {
+   "section": "boon",
+   "name": "Venom Lore",
+   "cost": 1,
+   "requirementRaw": "SPR 2",
+   "requirement": {
+    "mode": "all",
+    "stats": {
+     "SPR": 2
+    }
+   },
+   "secondaryNumber": null,
+   "text": "Your attacks also Poison",
+   "copies": 1,
+   "image": {
+    "file": null
+   },
+   "new": true
+  }
+ ]
+}

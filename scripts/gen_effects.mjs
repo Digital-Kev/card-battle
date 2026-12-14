@@ -1,0 +1,130 @@
+// Generates data/cards.effects.json from compact JS helpers (kept in repo so the designer can regenerate).
+// The JSON file itself is the source of truth consumed by the engine.
+import fs from 'node:fs'
+const E = {}
+const BH = ['BareHanded'], MW = ['MeleeWeapon'], BOTH = ['BareHanded', 'MeleeWeapon']
+const add = (id, fx) => { E[id] = fx }
+const atk = (id, tags, usableWith, a, extra = {}) => add(id, { tags, usableWith, attack: a, ...extra })
+
+// ---------------- mvnt ----------------
+atk('mvnt/Straight Right Punch', ['Punch'], BH, { dmg: 2, height: 'high' })
+add('mvnt/Leap', { tags: [], onPlay: [{ type: 'disengage', target: 'self' }] })
+atk('mvnt/Strike', [], [], { dmg: 0, stat: ['STR', 'DEX', 'MND', 'SPR', 'CHR'], noWeaponBonus: true }, { note: 'DMG equal to one ability modifier: the best of your six stats.' })
+add('mvnt/Healing Rite', { tags: [], perpetual: true, residency: 'perpetual', triggers: [{ on: 'ownerTurnStart', effects: [{ type: 'heal', amount: 5, target: 'self' }] }] })
+atk('mvnt/Left Hook', ['Punch'], BH, { dmg: 1, height: 'high' })
+atk('mvnt/Uppercut', ['Punch'], BH, { dmg: 3, height: 'high' })
+atk('mvnt/Slash', ['Sword'], MW, { dmg: 2, melee: true })
+add('mvnt/Quick Step', { tags: [], onPlay: [{ type: 'nextAttackFromRear' }] })
+add('mvnt/Flash Step', { tags: [], perpetual: true, residency: 'perpetual', passive: [{ type: 'dodgePerOppTurn', amount: 1 }] })
+atk('mvnt/Hack', ['Axe'], MW, { dmg: 1, melee: true, height: 'high', bonusIfWeapon: { tag: 'Axe', amount: 1 } })
+atk('mvnt/Crushing Blows', ['Punch'], BH, { dmg: 0, d6x: 'STR' })
+atk('mvnt/Precision Punches', ['Punch'], BH, { dmg: 0, d6x: 'DEX' })
+atk('mvnt/Slice', ['Sword'], MW, { dmg: 1, melee: true, bonusIfWeapon: { tag: 'Sword', amount: 1 } })
+atk('mvnt/Jab', ['Punch'], BH, { dmg: 1, height: 'high' })
+atk('mvnt/Right Low Kick', ['Kick'], BOTH, { dmg: 2, height: 'low' })
+atk('mvnt/Axe Kick', ['Kick'], BOTH, { dmg: 4, height: 'high' })
+add('mvnt/Quick Roll', { tags: [], quickPlay: true, reaction: { outcomes: [{ type: 'ignoreDamage' }] } })
+atk('mvnt/Heavy Slash', ['Sword'], MW, { dmg: 4, melee: true, height: 'high' })
+atk('mvnt/Ripping Slash', ['Sword'], MW, { dmg: 1, melee: true, onHit: [{ type: 'addCounters', counter: 'blood', amount: 1, target: 'opp' }] })
+atk('mvnt/Swift Slash', ['Sword'], MW, { dmg: 3, melee: true })
+add('mvnt/Parry', { tags: [], usableWith: MW, quickPlay: true, reaction: { filter: { melee: true }, onlyIfMatch: true, outcomes: [{ type: 'ignoreDamage' }] } })
+add('mvnt/Perfect Parry', { tags: [], usableWith: MW, quickPlay: true, reaction: { filter: { melee: true }, onlyIfMatch: true, outcomes: [{ type: 'ignoreDamage' }, { type: 'endAttackerTurn' }] } })
+atk('mvnt/Piercing Stab', ['Sword'], MW, { dmg: 2, melee: true, onHit: [{ type: 'discardRandom', target: 'opp', count: 1 }] })
+atk('mvnt/Piercing Strike', ['Punch'], BH, { dmg: 3, height: 'high', onHit: [{ type: 'discardRandom', target: 'opp', count: 1 }] }, { needs: ['MartialArtist'] })
+atk('mvnt/Disarming Strike', ['Punch'], BH, { dmg: 2, onHit: [{ type: 'removeEquipped', target: 'opp' }] })
+atk('mvnt/Disarming Fist', ['Punch'], BH, { dmg: 5, onHit: [{ type: 'removeEquipped', target: 'opp' }] }, { needs: ['MartialArtist'] })
+atk('mvnt/Disarming Kick', ['Kick'], BH, { dmg: 4, height: 'low', onHit: [{ type: 'removeEquipped', target: 'opp' }] }, { needs: ['MartialArtist'] })
+atk('mvnt/World Crushing Fist', ['Punch'], BH, { dmg: 4, onHit: [{ type: 'removeArena', target: 'opp' }] })
+atk('mvnt/Hurricane Kick', ['Kick'], BH, { dmg: 5, height: 'high', onHit: [{ type: 'removeArena', target: 'opp' }] }, { needs: ['MartialArtist'] })
+add('mvnt/Heavy Debt', { tags: [], perpetual: true, residency: 'perpetual', debt: true, note: 'Rolls a D6 at the end of each of your turns; when removed (or cashed in) the total is dealt to your opponent.' })
+atk('mvnt/Palm Strike', ['Punch'], BH, { dmg: 4 }, { needs: ['MartialArtist'] })
+atk('mvnt/Tongue Tied', ['Charisma'], [], { dmg: 2, stat: 'CHR', noWeaponBonus: true, onHit: [{ type: 'statMod', stat: 'CHR', amount: -1, target: 'opp', duration: { turns: 1 } }] })
+add('mvnt/Hand it Over', { tags: ['Charisma'], onPlay: [{ type: 'stealEquipped' }] })
+atk('mvnt/Suplex', ['Grapple'], BH, { dmg: 5, onHit: [{ type: 'mvtMod', amount: -1, target: 'opp', duration: { turns: 1 } }] }, { needs: ['MartialArtist'] })
+add('mvnt/Blood Control - Knife', { tags: ['Knife'], usableWith: [], becomesEquipment: true, residency: 'equipped', onPlay: [{ type: 'selfDamage', amount: 2 }], equip: { slot: 'hand', hands: 1, weapon: true, melee: true }, passive: [{ type: 'weaponBonus', oneHand: 1, twoHand: 1 }] })
+add('mvnt/Hemorrhage', { tags: [], onPlay: [{ type: 'addCounters', counter: 'blood', amount: 'X', target: 'opp', loseRoundOnTrigger: true }] })
+add('mvnt/Movement', { tags: [], unplayable: true, note: 'Template row, not a playable card.' })
+
+// ---------------- prep ----------------
+add('prep/Counter Punch', { tags: [], usableWith: BH, reaction: { filter: { tag: 'Punch' }, outcomes: [{ type: 'reflectDamage' }], otherwise: [{ type: 'ignoreDamage' }] } })
+add('prep/Cross Block', { tags: [], usableWith: BH, reaction: { filter: { direction: 'frontal' }, onlyIfMatch: true, outcomes: [{ type: 'ignoreDamage' }] } })
+add('prep/Quick Block', { tags: [], usableWith: BOTH, quickPlay: true, reaction: { outcomes: [{ type: 'reduceD6' }] } })
+add('prep/Bear Hug', { tags: ['Grapple'], usableWith: BH, reaction: { outcomes: [{ type: 'zeroAttackerMpAfterHit' }] } })
+add('prep/Parry', { tags: [], usableWith: MW, reaction: { filter: { melee: true }, onlyIfMatch: true, outcomes: [{ type: 'ignoreDamage' }] } })
+add('prep/IT ALL ADDS UP', { tags: [], perpetual: true, residency: 'perpetual', triggers: [{ on: 'ownerTurnStart', effects: [{ type: 'revealRandomCard' }] }] })
+add('prep/Fester with Boils', { tags: [], attack: { dmg: 5, stat: ['SPR', 'MND'], noWeaponBonus: true, onHit: [{ type: 'winRoundIf', oppVitBelow: 5 }] } })
+add('prep/Weave', { tags: [], reaction: { outcomes: [{ type: 'ignoreDamage' }] } })
+add('prep/Duck', { tags: [], reaction: { filter: { height: 'high' }, onlyIfMatch: true, outcomes: [{ type: 'ignoreDamage' }] } })
+add('prep/Telepathic Strength', { tags: ['Mind'], residency: 'cons', duration: { turns: 2 }, passive: [{ type: 'statMod', stat: 'STR', amount: 2 }] })
+add('prep/Static Field', { tags: [], perpetual: true, residency: 'perpetual', triggers: [{ on: 'ownerTurnEnd', effects: [{ type: 'loseVit', amount: 5, target: 'cybernetic' }] }], note: '"-5 VIT": loses VIT directly (not damage).' })
+
+// ---------------- eqip ----------------
+const hand = (hands, weapon, melee, onEquip) => ({ slot: 'hand', hands, weapon, melee, ...(onEquip ? { onEquip } : {}) })
+const wear = (extra = {}) => ({ slot: 'wearable', ...extra })
+add('eqip/Broken Sword', { tags: ['MeleeWeapon', '1H', 'Sword'], residency: 'equipped', equip: hand(1, true, true), passive: [{ type: 'weaponBonus', oneHand: 0, twoHand: 0 }] })
+add('eqip/Bo Staff', { tags: ['MeleeWeapon', '2H', 'Reach', 'Staff'], residency: 'equipped', equip: hand(2, true, true), passive: [{ type: 'weaponBonus', oneHand: 0, twoHand: 0 }, { type: 'reach' }] })
+add('eqip/Falchion', { tags: ['MeleeWeapon', '1H', '2H', 'Sword'], residency: 'equipped', equip: hand('either', true, true), passive: [{ type: 'weaponBonus', oneHand: 1, twoHand: 2 }] })
+add('eqip/Bloodletting Knife', { tags: ['MeleeWeapon', '1H', 'Knife'], residency: 'equipped', equip: hand(1, true, true), passive: [{ type: 'weaponBonus', oneHand: 0, twoHand: 0 }, { type: 'bloodOnAttack', amount: 1 }] })
+add('eqip/Glass Wrapped Fists', { tags: ['BareHanded', '2H'], usableWith: BH, residency: 'equipped', equip: hand(2, false, false), passive: [{ type: 'bloodOnAttack', amount: 2 }] })
+for (const [s, n] of [['Strength', 'STR'], ['Dexterity', 'DEX'], ['Mind', 'MND'], ['Spirit', 'SPR'], ['Charisma', 'CHR']])
+  add(`eqip/Ring of ${s}`, { tags: [], residency: 'equipped', equip: wear(), passive: [{ type: 'statMod', stat: n, amount: 1 }] })
+add('eqip/Club', { tags: ['MeleeWeapon', '1H', '2H', 'Club'], residency: 'equipped', equip: hand('either', true, true), passive: [{ type: 'weaponBonus', oneHand: 1, twoHand: 2 }] })
+add("eqip/Demon Hunter's Club", { tags: ['MeleeWeapon', '1H', '2H', 'Club'], residency: 'equipped', equip: hand('either', true, true), passive: [{ type: 'weaponBonus', oneHand: 4, twoHand: 5 }] })
+add('eqip/Claymore', { tags: ['MeleeWeapon', '2H', 'Reach', 'Sword'], residency: 'equipped', equip: hand(2, true, true), passive: [{ type: 'weaponBonus', oneHand: 2, twoHand: 2 }, { type: 'reach' }] })
+add('eqip/World Splitting Axe', { tags: ['MeleeWeapon', '2H', 'Axe'], residency: 'equipped', equip: hand(2, true, true, [{ type: 'removeArena', target: 'opp' }]), passive: [{ type: 'weaponBonus', oneHand: 5, twoHand: 5 }] })
+add('eqip/Sky Splitting Sword', { tags: ['MeleeWeapon', '2H', 'Sword'], residency: 'equipped', equip: hand(2, true, true, [{ type: 'removeArena', target: 'opp' }]), passive: [{ type: 'weaponBonus', oneHand: 5, twoHand: 5 }] })
+add('eqip/Snake Fang Fists', { tags: ['BareHanded', '2H', 'Poison'], usableWith: BH, residency: 'equipped', equip: hand(2, false, false), passive: [{ type: 'attackBonus', amount: 1, appliesTo: 'BareHanded' }, { type: 'poisonOnAttack' }] })
+add('eqip/Stab Proof Vest', { tags: [], residency: 'equipped', equip: wear(), passive: [{ type: 'blockBloodLoss' }] })
+add('eqip/Spiked Boxing Gloves', { tags: ['BareHanded', '2H'], usableWith: BH, residency: 'equipped', equip: hand(2, false, false), passive: [{ type: 'attackBonus', amount: 2, appliesTo: 'punch' }, { type: 'bloodOnAttack', amount: 1, appliesTo: 'punch' }] })
+add('eqip/Upper Exo-Suit', { tags: ['Humanoid'], needs: ['Humanoid'], residency: 'equipped', equip: wear(), passive: [{ type: 'statMod', stat: 'STR', amount: 3 }, { type: 'attackBonus', amount: 1, appliesTo: 'punch' }] })
+add('eqip/Round Brass Shield', { tags: ['Shield', '1H'], usableWith: BOTH, residency: 'equipped', equip: hand(1, false, false), passive: [{ type: 'vitMax', amount: 5 }, { type: 'reduceMelee', amount: 1 }] })
+add('eqip/Parry Buckler', { tags: ['Shield', '1H'], usableWith: BOTH, residency: 'equipped', equip: hand(1, false, false), passive: [{ type: 'ignoreMeleeOncePerTurn' }] })
+add("eqip/Knights' Heavy Shield", { tags: ['Shield', '1H', 'Knight'], usableWith: MW, needs: ['Knight'], residency: 'equipped', equip: hand(1, false, false), passive: [{ type: 'vitMax', amount: 5 }, { type: 'reduceMelee', amount: 3 }] })
+add('eqip/Tower Shield', { tags: ['Shield', '1H'], usableWith: BOTH, residency: 'equipped', equip: hand(1, false, false), passive: [{ type: 'vitMax', amount: 10 }, { type: 'reduceMelee', amount: 5 }] })
+add('eqip/Arm Mounted Crossbow', { tags: ['Ranged', 'Reach', '1H'], usableWith: BOTH, residency: 'equipped', equip: hand(1, false, false), passive: [{ type: 'attackBonus', amount: 2, appliesTo: 'all' }, { type: 'reach' }] })
+add('eqip/Cybernetic Arm', { tags: ['Humanoid'], needs: ['Humanoid'], residency: 'equipped', equip: wear(), passive: [{ type: 'cybernetic' }, { type: 'requirementMod', stat: 'STR', amount: -1, section: 'eqip' }] })
+add('eqip/Technorganic Limb', { tags: ['Humanoid'], needs: ['Humanoid'], residency: 'equipped', equip: wear(), passive: [{ type: 'cybernetic' }, { type: 'requirementMod', stat: 'STR', amount: -2, section: 'eqip' }, { type: 'statMod', stat: 'STR', amount: 1 }] })
+add('eqip/Lucky Rabbits Foot', { tags: [], residency: 'equipped', equip: wear(), passive: [{ type: 'advantage' }] })
+
+// ---------------- cons ----------------
+add('cons/Refreshing Beverage', { tags: [], onPlay: [{ type: 'mvtMod', amount: 1, target: 'self', duration: { turns: 1 } }] })
+add('cons/Healing Gourd', { tags: [], onPlay: [{ type: 'heal', amount: 10, target: 'self' }] })
+add('cons/Salt Cured Beef', { tags: [], residency: 'cons', duration: { turns: 3 }, passive: [{ type: 'statMod', stat: 'STR', amount: 1 }] })
+add('cons/Bandages', { tags: [], onPlay: [{ type: 'removeCounters', counter: 'blood', amount: 'all', target: 'self' }] })
+add('cons/Throwing Knife', { tags: ['Thrown', 'Knife'], usableWith: BOTH, onPlay: [{ type: 'damage', amount: 1, target: 'opp' }] })
+add('cons/Kunai', { tags: ['Thrown'], onPlay: [{ type: 'coinFlips', count: 3, damagePerHit: 2 }] })
+add('cons/Stick of Dynamite', { tags: ['Fire'], onPlay: [{ type: 'damage', amount: 5, target: 'allEngagedOpp', dmgType: 'Fire' }] })
+add('cons/Pain Pills', { tags: [], residency: 'cons', duration: { turns: 3 }, passive: [{ type: 'ignoreAllDamage' }], onExpire: [{ type: 'bankPrevented' }], note: 'Ignored damage is banked and dealt when the pills wear off.' })
+add('cons/Liquid Courage', { tags: [], residency: 'cons', duration: { turns: 2 }, passive: [{ type: 'statMod', stat: 'CHR', amount: 2 }, { type: 'statMod', stat: 'DEX', amount: -1 }] })
+add('cons/Holy Sacrament', { tags: [], residency: 'cons', duration: { turns: 2 }, passive: [{ type: 'statMod', stat: 'SPR', amount: 2 }, { type: 'statMod', stat: 'DEX', amount: -1 }] })
+add('cons/Charcoal Medicine', { tags: [], onPlay: [{ type: 'curePoison', target: 'self' }] })
+add('cons/Caltrops', { tags: [], onPlay: [{ type: 'mvtMod', amount: -1, target: 'opp', duration: { turns: 1 } }] })
+add('cons/Stone Skin Elixir', { tags: [], residency: 'cons', duration: { turns: 0 }, passive: [{ type: 'halveDamage' }, { type: 'negateDmgType', dmgType: 'Fire' }] })
+add('cons/Coagulated Concoction', { tags: [], residency: 'cons', duration: { turns: 0 }, passive: [{ type: 'lifestealOnOppLoss' }] })
+
+// ---------------- arena ----------------
+const arena = (s, n) => add(`arena/${s}`, { tags: [], residency: 'arena', passive: [{ type: 'statMod', stat: n, amount: 1, who: 'all' }] })
+arena('Caveside Painting', 'STR'); arena('Mountain Side', 'DEX'); arena('Library Courtyard', 'MND'); arena('Meditation Chamber', 'SPR'); arena('Town Square', 'CHR')
+add('arena/Operating Room', { tags: [], residency: 'arena', passive: [{ type: 'bloodThresholdMod', amount: 3, who: 'all' }], triggers: [{ on: 'anyTurnEnd', effects: [{ type: 'removeCounters', counter: 'blood', amount: 3, target: 'active' }] }] })
+add('arena/Highwire Act', { tags: [], residency: 'arena', passive: [{ type: 'mvtMod', amount: -1, who: 'all', condition: { statBelow: { stat: 'DEX', value: 3 } } }] })
+add('arena/Gravity Chamber', { tags: [], residency: 'arena', passive: [{ type: 'mvtMod', amount: -1, who: 'all', condition: { statBelow: { stat: 'STR', value: 3 } } }] })
+add('arena/Crosstown Traffic', { tags: [], residency: 'arena', passive: [{ type: 'mvtMod', amount: -1, who: 'all' }] })
+add('arena/Distortion Field', { tags: [], residency: 'arena', triggers: [{ on: 'anyTurnEnd', effects: [{ type: 'loseVit', amount: 5, target: 'active' }] }], note: '"-5 VIT": loses VIT directly (not damage).' })
+
+// ---------------- boon ----------------
+add('boon/Ringside Coach', { tags: [], residency: 'boon', passive: [{ type: 'drawExtra', amount: 1 }] })
+add('boon/Nurse of the Holy Order', { tags: [], residency: 'boon', onPlay: [{ type: 'removeCounters', counter: 'blood', amount: 'all', target: 'self' }], passive: [{ type: 'blockBloodLoss' }] })
+for (const [s, n] of [['Strength', 'STR'], ['Dexterity', 'DEX'], ['Mind', 'MND'], ['Spirit', 'SPR'], ['Charisma', 'CHR']])
+  add(`boon/Blessing of ${s}`, { tags: [], residency: 'boon', passive: [{ type: 'requirementMod', stat: n, amount: -1 }] })
+add('boon/Life Coach', { tags: [], residency: 'boon', passive: [{ type: 'attackBonus', amount: 2, appliesTo: 'chr' }] })
+add('boon/Overclock', { tags: [], residency: 'boon', passive: [{ type: 'mvtMod', amount: 1, condition: { cybernetic: true } }] })
+add('boon/Proctection of the Forest', { tags: [], residency: 'boon', passive: [{ type: 'reduceAll', amount: 'forestArmor', condition: { humanoid: true } }] })
+
+// default residency
+for (const [id, fx] of Object.entries(E)) {
+  if (!fx.residency) fx.residency = 'discard'
+}
+const out = {}
+for (const k of Object.keys(E).sort()) out[k] = E[k]
+fs.writeFileSync(new URL('../data/cards.effects.json', import.meta.url), JSON.stringify(out, null, 1))
+console.log(Object.keys(out).length, 'effect entries')

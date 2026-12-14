@@ -1,0 +1,110 @@
+﻿section,name,cost,secondaryNumber,requirement,copies,text,image
+mvnt,Straight Right Punch,1,,STR 1 / DEX 1,1,Bare Handed | +2 DMG,SOTW-Straight-Punch-BLANK-600.jpg
+mvnt,Leap,2,,Basic,1,Disengage until your next turn (Opponent's attack miss without reach),d2z0bkw-8fd3a5c9-a998-4e6f-97fd-88b23fcdad36.jpg
+mvnt,Strike,1,,Basic,1,Deal DMG equal to one ability modifier,1000_F_242278600_xvMzoLqomxliTk55VSvxHZyD55HK9Cxw.jpg
+mvnt,Healing Rite,3,,SPR 2,1,Perpetual | Heal 5 VIT every turn,3356071-praying-buddhist-monk-with-folded-hands-buddhist-photocase-stock-photo-large.webp
+mvnt,Left Hook,1,,STR 1 / DEX 1,1,Bare Handed | +1 DMG,142746.jpg
+mvnt,Uppercut,2,,STR 2 / DEX 2,1,Bare Handed | +3 DMG,Uppercut.webp
+mvnt,Slash,1,,STR 1 / DEX 1,1,Melee Weapon | +2 DMG,7_380aefea-977d-417a-8c11-7cf37b49605b.webp
+mvnt,Quick Step,1,,DEX 1,1,Champions next attack this turn is from the rear,speed-icon-fast-walk-burning-260nw-2329351893.webp
+mvnt,Flash Step,2,2,DEX 3,1,Perpetual | Dodge one movement during opponents turn,naruto_dodge.webp
+mvnt,Hack,1,,Basic,1,Melee Weapon | DMG +1 (Axe +1),0_fdQSvh7PcgmhkI_G.jpg
+mvnt,Crushing Blows,2,2,STR 3,1,"Bare Handed | Roll a D6, multiply by STR",images.jpg
+mvnt,Precision Punches,2,2,DEX 3,1,"Bare Handed | Roll a D6, multiply by DEX",MG.Punch.Ep.097.webp
+mvnt,Slice,1,,Basic,1,Melee Weapon | Dmg +1 (Sword +1),istockphoto-1250265056-640x640.jpg
+mvnt,Jab,1,,Basic,1,Bare Handed | Dmg +1,Allongecolor.jpg
+mvnt,Right Low Kick,1,,STR 1 / DEX 1,1,Bare Handed / Melee Weapon | +2 Dmg,low-kick-set-up.jpg
+mvnt,Axe Kick,2,,DEX 3,1,Bare Handed / Melee Weapon | +4 Dmg,maxresdefault.jpg
+mvnt,Quick Roll,1,,DEX 2,1,Quick play: can be played from hand | Ignore all Dmg from opponent movement,149-1491537_classic-sonic-roll-120px-sonic-rolling.jpg
+mvnt,Heavy Slash,1,,STR 3,1,Melee Weapon | +4 Dmg,75aeaf3a-a007-4115-8ca7-d13e24ec3893.webp
+mvnt,Ripping Slash,1,,STR 2 / DEX 2,1,Melee Weapon | +1 Dmg / +1 Blood Loss,fb1b1c82-a602-4d83-b0a8-340e2505bf50.webp
+mvnt,Swift Slash,1,,DEX 3,1,Melee Weapon | +3 Dmg,aa0344a5-5c10-4a63-a50e-db087af073cb.webp
+mvnt,Parry,1,,DEX 2,1,Melee Weapon | Quick play | Ignore Dmg from opponent Melee weapon attack,
+mvnt,Perfect Parry,2,,DEX 5,1,"Melee Weapon | Quick play | Ignore Dmg from opponent Melee weapon attack, and end their turn",phmc54.jpg
+mvnt,Piercing Stab,2,,DEX 3,1,Melee Weapon | +2 Dmg | Select an opponent's card randomly and discard it,how_to_draw_sword_stabbing_by_starynight9846_d9m09o1-fullview.jpg
+mvnt,Piercing Strike,2,,STR 2 + DEX 4,1,Bare Handed / Martial Artist | +3 Dmg | Select an opponent's card randomly and discard it,SLTX7BxwsBj42Ol3AaCZ4UtthzR0oP4IQXi8cBVRIdw.webp
+mvnt,Disarming Strike,3,,STR 2 + DEX 2,1,Bare Handed | +2 Dmg | Remove one Equipped or Perpetual card from opponent,
+mvnt,Disarming Fist,2,,STR 5 + DEX 2,1,Bare Handed / Martial Artist | +5 Dmg | Remove one Equipped or Perpetual card from opponent,
+mvnt,Disarming Kick,2,,STR 3 + DEX 4,1,Bare Handed / Martial Artist | +4 Dmg | Remove one Equipped or Perpetual card from opponent,
+mvnt,World Crushing Fist,2,2,STR 5 + SPR 1,1,Bare Handed | +4 Dmg | Remove opponents Arena,planet-earth-crushed-human-fist-222969276.webp
+mvnt,Hurricane Kick,2,,DEX 4 + SPR 2,1,Bare Handed / Martial Artist | +5 Dmg | Remove opponents Arena,hqdefault.jpg
+mvnt,Heavy Debt,1,,CHR 5 + MND 2,1,"Perpetual | Roll a D6 once each turn, when this card is removed deal total as damage to opponents champion",heavy-debt-20409201.webp
+mvnt,Palm Strike,1,,DEX 3 + STR 1,1,Bare Handed / Martial Artist | +4 Dmg,qxvn9uqewhu1gnesmlei.webp
+mvnt,Tongue Tied,1,,CHR 3,1,+2 Dmg | Opponent -1 CHR until next turn,tongue-tied-man-DM8W5K.jpg
+mvnt,Hand it Over,2,,CHR 5,1,"Take on of your opponents equipped cards, and equip or discard it",whats-the-difference-between-give-it-to-me-and-hand-it-over-v0-v2cu2iazo3jc1.webp
+mvnt,Suplex,1,,STR 4 + DEX 2,1,Bare Handed / Martial Artist | +5 Dmg | -1 Movement on opponent's next turn,2165608338.jpg
+mvnt,Blood Control - Knife,1,,SPR 1,1,-2 VIT create a +1 knife from champions blood | This Card becomes an Equipment,
+mvnt,Hemorrhage,X,,SPR 4,1,"Add (X) Blood counters, if this card inflicts Blood Loss that Champion loses the round",maxresdefault.jpg
+mvnt,Movement,1,,(template),1,Description | Flavor Text,
+prep,Counter Punch,2,,DEX 2,1,"Bare Handed | When playing against an opponents punch, reverse all DMG back onto them, otherwise negate all damage",images.jpg
+prep,Cross Block,2,2,Basic,1,Bare Handed | Block all DMG from a frontal attack,why-is-the-cross-guard-used-like-this-in-the-show-v0-207thiosko9c1.webp
+prep,Quick Block,1,,Basic,1,"Bare Handed / Melee Weapon | Roll a D6, subtract result from DMG taken | Quick play: can be played from the hand",strike-and-parry1-768.jpg
+prep,Bear Hug,2,2,STR 2,1,Bare Handed | After taking DMG prevent further movements from your opponent,BearHug.webp
+prep,Parry,1,,STR 1 / DEX 1,1,Melee Weapon | Ignore Dmg from opponent Melee weapon attack,220px-Parry-prime.png
+prep,IT ALL ADDS UP,2,,MND 4,1,Perpetual | Once per turn randomly select an opponents card and view it,
+prep,Fester with Boils,2,,SPR 4 + MND 2,1,+5 Dmg | If your opponent's champions has less than 5 VIT you win the round,Job-with-boils-400x200.jpg
+prep,Weave,1,,DEX 1,1,Ignore Dmg from 1 movement,n4exm8204ts21.png
+prep,Duck,1,,Basic,1,Ignore Dmg from High Attacks,naruto_dodge.webp
+prep,Telepathic Strength,2,,MND 3,1,Champion gains +2 STR for 2 turns (moves to cons slot),457792-cassandra_nova_john_cassaday05_super.webp
+prep,Static Field,2,,MND 5,1,Perpetual | At the end of your turn all cybernetics take -5 VIT,sample_0.jpg
+eqip,Broken Sword,1,,Basic,1,"Melee Weapon / 1H | Sword broken from battle, seemingly useless at first glance",il_fullxfull.4980629776_nafz.webp
+eqip,Bo Staff,1,,DEX 1,1,Melee Weapon / 2H | Reach (Champions with reach can attack disengaged opponents) | Just a simple stick,Bo(weapon).png
+eqip,Falchion,1,,STR 2,1,"Melee Weapon / 1H +1 Dmg, 2H +2Dmg | A curved sword with a short heavy slashing blade",Falchion-Shadow.png
+eqip,Bloodletting Knife,1,,DEX 1 / MND 1,1,Melee Weapon / 1H | Attacks add 1 Blood Loss counter (6 counters lose half VIT) | Knife used by blood thirsty marauders,wulfgarprops_87of1_4afe228b-0a88-4e08-bff9-035e2489bba6.webp
+eqip,Glass Wrapped Fists,2,,DEX 2,1,Bare Handed / 2H / Attacks add 2 Blood Loss counters | A brutal technique used in illegal underground street fights,qvWptvV5PEqEGrls5JmgKXiJ0UU.jpg
+eqip,Ring of Strength,1,,Basic,1,"Equipment / Grants wearer +1 STR | Ring of mysterious origin, maybe there are more like it?",4db72242-f370-4d5d-9446-97c27a2cc536.webp
+eqip,Ring of Dexterity,1,,Basic,1,"Equipment / Grants wearer +1 DEX | Ring of mysterious origin, maybe there are more like it?",74e85d21-edf6-4e65-98ba-c407eb613f88.webp
+eqip,Ring of Mind,1,,Basic,1,"Equipment / Grants wearer +1 MND | Ring of mysterious origin, maybe there are more like it?",57b07082-378d-4d1a-ba1c-90d23b303dac.webp
+eqip,Ring of Spirit,1,,Basic,1,"Equipment / Grants wearer +1 SPR | Ring of mysterious origin, maybe there are more like it?",7e74027a-e714-4c5d-8cf8-4aa0981c8d76.webp
+eqip,Ring of Charisma,1,,Basic,1,"Equipment / Grants wearer +1 CHR | Ring of mysterious origin, maybe there are more like it?",04673d58-925d-4847-9b0d-16ee44a7a3ca.webp
+eqip,Club,1,,STR 1,1,"Melee Weapon / 1H +1 DMG 2H +2 DMG | Simple, crude, and effective",1000_F_273711876_HVdbERjXLbwdaEGpsjVQGwrvXN6mGGFO.jpg
+eqip,Demon Hunter's Club,1,,STR 4,1,Melee Weapon / 2H +5 DMG 1H +4 DMG (STR 5) | A massive spiked club said to be carried by Oni,download.jpg
+eqip,Claymore,1,,STR 2 + DEX 1,1,Melee Weapon / 2H +2 DMG | Reach (Champions with reach can attack disengaged opponents) | Two-handed cutting sword used in the Highlands of Scotland,51WtjSVlOgL._AC_SL1500_.jpg
+eqip,World Splitting Axe,2,,STR 5,1,Melee Weapon / 2H +5 DMG | Special: Equip remove opponent's arena,Bui%27s_Axe.webp
+eqip,Sky Splitting Sword,2,,DEX 5,1,Melee Weapon / 2H +5 DMG | Special: Equip remove opponent's arena,2584850.jpg
+eqip,Snake Fang Fists,1,,DEX 2,1,Bare Handed / 2H +1 DMG | Poison | Fighting gauntlets fashioned from giant poisonous snake heads,be4a37e2-df8b-4acf-8fed-3baaeac87a18.webp
+eqip,Stab Proof Vest,2,,Basic,1,Prevent Blood Loss counter build up,61BKGDYPbFL.jpg
+eqip,Spiked Boxing Gloves,1,,STR 2,1,Bare Handed / 2H | All punch attacks gain +2 Dmg and add 1 Blood Loss counter,24 Punch-a-bunch with Metal Glove.jpg
+eqip,Upper Exo-Suit,3,,STR 1 + MND 1,1,Humanoid | STR +3 / Punch Attacks +1 Dmg,280723.jpg
+eqip,Round Brass Shield,1,,STR 1,1,"Bare Handed / Melee Weapon | +5 VIT, -1 Dmg from Melee weapons",il_fullxfull.5920371642_sm82.webp
+eqip,Parry Buckler,1,,DEX 2,1,Bare Handed / Melee Weapon | Ignore Dmg from opponent Melee weapon attack once per turn,92BKPB_1__34325.jpg
+eqip,Knights' Heavy Shield,1,,STR 4,1,"Melee Weapon / Knight | +5 VIT, -3 Dmg from Melee weapons",stock-photo-the-girl-knight-in-heavy-armor-with-a-huge-tower-shield-and-a-sword-peacefully-catches-the-rays-of-1941667516.jpg
+eqip,Tower Shield,3,,STR 5 + DEX 3,1,"Bare Handed / Melee Weapon | +10 VIT, -5 Dmg from Melee weapons",download.jpg
+eqip,Arm Mounted Crossbow,1,,DEX 2,1,Bare Handed / Melee Weapons | Reach | +2 Dmg,allan-politano-render01.jpg
+eqip,Cybernetic Arm,1,,MND 1,1,"Humanoid | Champion is now Cybernetic | Choose one hand, Equipment STR rqmt -1",fffaf48c556cec2c03509afe568c91a7.jpg
+eqip,Technorganic Limb,2,,MND 3,1,"Humanoid | Champion is now Cybernetic | Choose one hand, Equipment STR rqmt -2 / STR +1",f531e96061a7d76b3866d669ef3f33b4.jpg
+eqip,Lucky Rabbits Foot,2,,CHR 3,1,Gain Advantage on Die rolls,download.jpg
+cons,Refreshing Beverage,1,,Basic,1,Adds 1 movement on your next turn | That is a tasty Beverage,glass-bottle-isolated-cartoon-in-3d-rendering-on-colored-background_9621681.jpg
+cons,Healing Gourd,1,,Basic,1,Restore 10 VIT | Blessed Vessel filled with ordinary water,97a01d6b-a19f-406d-8aeb-852fca1f2c1a.543414f6ec9306f5edb62934df20d429.jpg
+cons,Salt Cured Beef,2,,Basic,1,"Adds 1 STR for the next 3 turns | Smoked, salted, and dried meat. Enough to keep any Champion fighting",dziuks-2138.jpg
+cons,Bandages,1,,Basic,1,Remove all Blood Loss counters | High quality cloth bandages,0000379_cardinal-health-100-cotton-gauze-bandage-roll-4-x-41yd-3-ply-sterile_550.png
+cons,Throwing Knife,1,,DEX 1,1,Bare Handed / Melee Weapon | Deal 1 DMG to opponent | An ordinary steel throwing knife,can-we-please-make-it-so-the-throwing-knife-can-be-picked-v0-5qn3pnt05s6d1.webp
+cons,Kunai,1,,DEX 1,1,"Flip a coin 3 times, for each correct call deal 2 Dmg",DM1118TH-1.jpg
+cons,Stick of Dynamite,1,,Basic,1,Deals 5 Dmg to all opponents engaged in combat,dynamite-drawing-burning-stick-39520591.webp
+cons,Pain Pills,2,,MND 1,1,"Ignore all Dmg taken for 3 turns, on the start of your 4th turn all damage is dealt to your champion",th.jpg
+cons,Liquid Courage,1,,CHR 1,1,+2 CHR / -1 DEX for the next 2 turns,liquidcourage-2.jpg
+cons,Holy Sacrament,1,,SPR 1,1,+2 SPR / -1 DEX for the next 2 turns,gad40e40fq3ds5cp3eeh6fg3d0l.png
+cons,Charcoal Medicine,1,,MND 1,1,Your Champion is no longer poisoned,Activated-Charcoal-Benefits-and-side-effects.webp
+cons,Caltrops,1,,DEX 1,1,Reduce your opponents movement by 1 next turn,Tumblr_ndqb9mF1Vb1tc3wpso1_500.webp
+cons,Stone Skin Elixir,1,,Basic,1,Reduce all incoming Dmg by half next turn. Fire Dmg is negated,Stoneskin_CLB.webp
+cons,Coagulated Concoction,1,,SPR 1,1,Champion +1 VIT for every -1 VIT opponent loses,download.jpg
+arena,Caveside Painting,1,,Basic,1,Champions gain +1 STR,caveart.jpg
+arena,Mountain Side,1,,Basic,1,Champions gain +1 DEX,download.jpg
+arena,Library Courtyard,1,,Basic,1,Champions gain +1 MND,webpc-passthru.webp
+arena,Meditation Chamber,1,,Basic,1,Champions gain +1 SPR,minimalist-meditation-chamber-symmetrical-wall-patterns-created-generative-ai-293984275.webp
+arena,Town Square,1,,Basic,1,Champions gain +1 CHR,sample_0.jpg
+arena,Operating Room,1,,Basic,1,+3 counters for Blood loss affect you champion | -3 counters for blood loss status,Theatre-2022.jpg
+arena,Highwire Act,1,,Basic,1,"Champions with less than DEX 3, -1 movement",l_riggs_1983-7-27_web.jpg
+arena,Gravity Chamber,1,,Basic,1,"Champions with less than STR 3, -1 movement",images.jpg
+arena,Crosstown Traffic,1,,Basic,1,-1 Mvmt while this card is in play,29906170001_5461347444001_5461335892001-vs.jpg
+arena,Distortion Field,3,,SPR 5,1,As long as this card is in play all champions -5 VIT at the end of their turn,sample_0.jpg
+boon,Ringside Coach,2,,Basic,0,Draw 1 extra card per turn,how-to-become-a-boxing-coach-featured.webp
+boon,Nurse of the Holy Order,1,,SPR 1,1,Prevent all Blood Loss build up / Remove all Blood Loss Counters,d95d3e1e-0eaf-44b3-bd4b-559dd126f2e8.webp
+boon,Blessing of Strength,1,,STR 1,1,-1 to all strength requirements,JlRIggNL_WDSI_1024.webp
+boon,Blessing of Dexterity,1,,DEX 1,1,-1 to all dexterity requirements,depositphotos_77149947-stock-photo-kimberly-souren-a-trapeze-artist.webp
+boon,Blessing of Mind,1,,MND 1,1,-1 to all mind requirements,5qewu6.webp
+boon,Blessing of Spirit,1,,SPR 1,1,-1 to all spirit requirements,51APA4SaK+L._UXNaN_FMjpg_QL85_.jpg
+boon,Blessing of Charisma,1,,CHR 1,1,-1 to all charisma requirements,structure-reference-image-325897652.webp
+boon,Life Coach,1,,CHR 2,1,+2 Dmg to CHR attacks,MainImage_TonyRobbins-888x500.jpg
+boon,Overclock,3,,MND 2,1,Cybernetic Champions +1 prep MVMT,download.jpg
+boon,Proctection of the Forest,2,,SPR 2,1,Humanoids gain armor,NWgyUG85ZyyZ5dGZjOi9--1--drdeh.webp

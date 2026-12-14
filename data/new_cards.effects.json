@@ -1,0 +1,647 @@
+{
+ "mvnt/Quick Draw": {
+  "residency": "discard",
+  "tags": [
+   "Ranged"
+  ],
+  "usableWith": [
+   "Firearm"
+  ],
+  "attack": {
+   "dmg": 3,
+   "reach": true
+  }
+ },
+ "mvnt/Fan the Hammer": {
+  "residency": "discard",
+  "tags": [
+   "Ranged"
+  ],
+  "usableWith": [
+   "Firearm"
+  ],
+  "attack": {
+   "dmg": 5,
+   "reach": true
+  }
+ },
+ "mvnt/Called Shot": {
+  "residency": "discard",
+  "tags": [
+   "Ranged"
+  ],
+  "usableWith": [
+   "Firearm"
+  ],
+  "attack": {
+   "dmg": 4,
+   "reach": true,
+   "onHit": [
+    {
+     "type": "removeEquipped",
+     "target": "opp"
+    }
+   ]
+  }
+ },
+ "mvnt/Iaijutsu Draw": {
+  "residency": "discard",
+  "tags": [
+   "Sword"
+  ],
+  "usableWith": [
+   "Katana"
+  ],
+  "attack": {
+   "dmg": 4,
+   "melee": true,
+   "height": "mid"
+  }
+ },
+ "mvnt/Crimson Cut": {
+  "residency": "discard",
+  "tags": [
+   "Sword"
+  ],
+  "usableWith": [
+   "Katana"
+  ],
+  "attack": {
+   "dmg": 3,
+   "melee": true,
+   "onHit": [
+    {
+     "type": "addCounters",
+     "counter": "blood",
+     "amount": 1,
+     "target": "opp"
+    }
+   ]
+  }
+ },
+ "mvnt/Ember Strike": {
+  "residency": "discard",
+  "tags": [
+   "Fire"
+  ],
+  "usableWith": [],
+  "attack": {
+   "dmg": 3,
+   "stat": [
+    "SPR"
+   ],
+   "noWeaponBonus": true,
+   "dmgType": "Fire"
+  }
+ },
+ "mvnt/Flame Wave": {
+  "residency": "discard",
+  "tags": [
+   "Fire"
+  ],
+  "usableWith": [],
+  "attack": {
+   "dmg": 5,
+   "stat": [
+    "SPR"
+   ],
+   "noWeaponBonus": true,
+   "dmgType": "Fire"
+  }
+ },
+ "mvnt/Inferno": {
+  "residency": "discard",
+  "tags": [
+   "Fire"
+  ],
+  "usableWith": [],
+  "attack": {
+   "dmg": 6,
+   "stat": [
+    "SPR"
+   ],
+   "noWeaponBonus": true,
+   "dmgType": "Fire"
+  }
+ },
+ "mvnt/Silver Tongue": {
+  "residency": "discard",
+  "tags": [
+   "Charisma"
+  ],
+  "usableWith": [],
+  "attack": {
+   "dmg": 2,
+   "stat": "CHR",
+   "noWeaponBonus": true,
+   "onHit": [
+    {
+     "type": "statMod",
+     "stat": "CHR",
+     "amount": -1,
+     "target": "opp",
+     "duration": {
+      "turns": 1
+     }
+    }
+   ]
+  }
+ },
+ "mvnt/Intimidate": {
+  "residency": "discard",
+  "tags": [
+   "Charisma"
+  ],
+  "usableWith": [],
+  "attack": {
+   "dmg": 2,
+   "stat": "CHR",
+   "noWeaponBonus": true,
+   "onHit": [
+    {
+     "type": "mvtMod",
+     "amount": -1,
+     "target": "opp",
+     "duration": {
+      "turns": 1
+     }
+    }
+   ]
+  }
+ },
+ "mvnt/Mind Spike": {
+  "residency": "discard",
+  "tags": [
+   "Mind"
+  ],
+  "usableWith": [],
+  "attack": {
+   "dmg": 3,
+   "stat": "MND",
+   "noWeaponBonus": true
+  }
+ },
+ "mvnt/Psychic Crush": {
+  "residency": "discard",
+  "tags": [
+   "Mind"
+  ],
+  "usableWith": [],
+  "attack": {
+   "dmg": 4,
+   "stat": "MND",
+   "noWeaponBonus": true,
+   "onHit": [
+    {
+     "type": "discardRandom",
+     "target": "opp",
+     "count": 1
+    }
+   ]
+  }
+ },
+ "mvnt/Envenomed Strike": {
+  "residency": "discard",
+  "tags": [
+   "Poison"
+  ],
+  "usableWith": [
+   "BareHanded",
+   "MeleeWeapon"
+  ],
+  "attack": {
+   "dmg": 1,
+   "onHit": [
+    {
+     "type": "poison",
+     "target": "opp"
+    }
+   ]
+  }
+ },
+ "mvnt/Rot the Root": {
+  "residency": "discard",
+  "tags": [
+   "Poison",
+   "Mind"
+  ],
+  "usableWith": [],
+  "attack": {
+   "dmg": 1,
+   "stat": "MND",
+   "noWeaponBonus": true,
+   "bonusIfOppPoisoned": 3
+  }
+ },
+ "prep/Return Fire": {
+  "residency": "discard",
+  "tags": [],
+  "usableWith": [
+   "Firearm"
+  ],
+  "reaction": {
+   "filter": {
+    "tag": "Ranged"
+   },
+   "onlyIfMatch": true,
+   "outcomes": [
+    {
+     "type": "ignoreDamage"
+    }
+   ]
+  }
+ },
+ "prep/Iron Body": {
+  "residency": "discard",
+  "tags": [],
+  "usableWith": [
+   "BareHanded",
+   "MeleeWeapon"
+  ],
+  "reaction": {
+   "outcomes": [
+    {
+     "type": "reduceFlat",
+     "amount": 3
+    }
+   ]
+  }
+ },
+ "prep/Riposte": {
+  "residency": "discard",
+  "tags": [],
+  "usableWith": [
+   "MeleeWeapon"
+  ],
+  "reaction": {
+   "filter": {
+    "melee": true
+   },
+   "onlyIfMatch": true,
+   "outcomes": [
+    {
+     "type": "reflectDamage"
+    }
+   ]
+  }
+ },
+ "prep/Brace": {
+  "residency": "discard",
+  "tags": [],
+  "reaction": {
+   "outcomes": [
+    {
+     "type": "reduceFlat",
+     "amount": 4
+    }
+   ]
+  }
+ },
+ "prep/Second Wind": {
+  "residency": "discard",
+  "tags": [],
+  "onPlay": [
+   {
+    "type": "heal",
+    "amount": 8,
+    "target": "self"
+   }
+  ]
+ },
+ "prep/Shadow Step": {
+  "residency": "discard",
+  "tags": [],
+  "onPlay": [
+   {
+    "type": "disengage",
+    "target": "self"
+   },
+   {
+    "type": "drawCards",
+    "count": 1
+   }
+  ]
+ },
+ "prep/Battle Focus": {
+  "residency": "discard",
+  "tags": [
+   "Mind"
+  ],
+  "onPlay": [
+   {
+    "type": "statMod",
+    "stat": "DEX",
+    "amount": 2,
+    "target": "self",
+    "duration": {
+     "turns": 2
+    }
+   }
+  ]
+ },
+ "eqip/Revolver": {
+  "residency": "equipped",
+  "tags": [
+   "Firearm",
+   "Ranged",
+   "1H",
+   "Reach"
+  ],
+  "equip": {
+   "slot": "hand",
+   "hands": 1,
+   "weapon": true,
+   "melee": false
+  },
+  "passive": [
+   {
+    "type": "attackBonus",
+    "amount": 2,
+    "appliesTo": "ranged"
+   },
+   {
+    "type": "reach"
+   }
+  ]
+ },
+ "eqip/Lever-Action Rifle": {
+  "residency": "equipped",
+  "tags": [
+   "Firearm",
+   "Ranged",
+   "2H",
+   "Reach"
+  ],
+  "equip": {
+   "slot": "hand",
+   "hands": 2,
+   "weapon": true,
+   "melee": false
+  },
+  "passive": [
+   {
+    "type": "attackBonus",
+    "amount": 3,
+    "appliesTo": "ranged"
+   },
+   {
+    "type": "reach"
+   }
+  ]
+ },
+ "eqip/Double-Barrel Shotgun": {
+  "residency": "equipped",
+  "tags": [
+   "Firearm",
+   "Ranged",
+   "2H",
+   "Reach"
+  ],
+  "equip": {
+   "slot": "hand",
+   "hands": 2,
+   "weapon": true,
+   "melee": false
+  },
+  "passive": [
+   {
+    "type": "attackBonus",
+    "amount": 4,
+    "appliesTo": "ranged"
+   },
+   {
+    "type": "reach"
+   }
+  ]
+ },
+ "eqip/Masterwork Katana": {
+  "residency": "equipped",
+  "tags": [
+   "MeleeWeapon",
+   "1H",
+   "Sword",
+   "Katana"
+  ],
+  "needs": [
+   "Samurai"
+  ],
+  "equip": {
+   "slot": "hand",
+   "hands": 1,
+   "weapon": true,
+   "melee": true
+  },
+  "passive": [
+   {
+    "type": "weaponBonus",
+    "oneHand": 3,
+    "twoHand": 3
+   }
+  ]
+ },
+ "eqip/Flame Gauntlets": {
+  "residency": "equipped",
+  "tags": [
+   "BareHanded",
+   "2H",
+   "Fire"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "equip": {
+   "slot": "hand",
+   "hands": 2,
+   "weapon": false,
+   "melee": false
+  },
+  "passive": [
+   {
+    "type": "attackBonus",
+    "amount": 3,
+    "appliesTo": "fire"
+   }
+  ]
+ },
+ "eqip/Venomous Dagger": {
+  "residency": "equipped",
+  "tags": [
+   "MeleeWeapon",
+   "1H",
+   "Knife",
+   "Poison"
+  ],
+  "equip": {
+   "slot": "hand",
+   "hands": 1,
+   "weapon": true,
+   "melee": true
+  },
+  "passive": [
+   {
+    "type": "weaponBonus",
+    "oneHand": 1,
+    "twoHand": 1
+   },
+   {
+    "type": "poisonOnAttack"
+   }
+  ]
+ },
+ "eqip/Charm of Warding": {
+  "residency": "equipped",
+  "tags": [],
+  "equip": {
+   "slot": "wearable"
+  },
+  "passive": [
+   {
+    "type": "immune",
+    "to": "poison"
+   }
+  ]
+ },
+ "cons/Antivenom Draught": {
+  "residency": "cons",
+  "tags": [],
+  "duration": {
+   "turns": 2
+  },
+  "onPlay": [
+   {
+    "type": "curePoison",
+    "target": "self"
+   }
+  ],
+  "passive": [
+   {
+    "type": "immune",
+    "to": "poison"
+   }
+  ]
+ },
+ "cons/Field Dressing": {
+  "residency": "discard",
+  "tags": [],
+  "onPlay": [
+   {
+    "type": "heal",
+    "amount": 4,
+    "target": "self"
+   },
+   {
+    "type": "removeCounters",
+    "counter": "blood",
+    "amount": "all",
+    "target": "self"
+   }
+  ]
+ },
+ "cons/Molotov Cocktail": {
+  "residency": "discard",
+  "tags": [
+   "Fire",
+   "Thrown"
+  ],
+  "onPlay": [
+   {
+    "type": "damage",
+    "amount": 3,
+    "target": "allEngagedOpp",
+    "dmgType": "Fire"
+   }
+  ]
+ },
+ "cons/Adrenaline Shot": {
+  "residency": "discard",
+  "tags": [],
+  "onPlay": [
+   {
+    "type": "mvtMod",
+    "amount": 1,
+    "target": "self",
+    "duration": {
+     "turns": 1
+    }
+   },
+   {
+    "type": "heal",
+    "amount": 2,
+    "target": "self"
+   }
+  ]
+ },
+ "arena/Burning Dojo": {
+  "residency": "arena",
+  "tags": [
+   "Fire"
+  ],
+  "passive": [
+   {
+    "type": "attackBonus",
+    "amount": 2,
+    "appliesTo": "fire"
+   }
+  ]
+ },
+ "arena/Dusty Main Street": {
+  "residency": "arena",
+  "tags": [],
+  "passive": [
+   {
+    "type": "attackBonus",
+    "amount": 1,
+    "appliesTo": "ranged"
+   },
+   {
+    "type": "reach"
+   }
+  ]
+ },
+ "arena/Venom Swamp": {
+  "residency": "arena",
+  "tags": [
+   "Poison"
+  ],
+  "passive": [
+   {
+    "type": "poisonTick",
+    "amount": 2,
+    "who": "all"
+   }
+  ]
+ },
+ "boon/Gunslinger's Code": {
+  "residency": "boon",
+  "tags": [],
+  "passive": [
+   {
+    "type": "attackBonus",
+    "amount": 2,
+    "appliesTo": "ranged"
+   }
+  ]
+ },
+ "boon/Way of the Blade": {
+  "residency": "boon",
+  "tags": [],
+  "passive": [
+   {
+    "type": "attackBonus",
+    "amount": 2,
+    "appliesTo": "melee"
+   }
+  ]
+ },
+ "boon/Venom Lore": {
+  "residency": "boon",
+  "tags": [
+   "Poison"
+  ],
+  "passive": [
+   {
+    "type": "poisonOnAttack"
+   }
+  ]
+ }
+}

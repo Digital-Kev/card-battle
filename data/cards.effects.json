@@ -1,0 +1,1840 @@
+{
+ "arena/Caveside Painting": {
+  "tags": [],
+  "residency": "arena",
+  "passive": [
+   {
+    "type": "statMod",
+    "stat": "STR",
+    "amount": 1,
+    "who": "all"
+   }
+  ]
+ },
+ "arena/Crosstown Traffic": {
+  "tags": [],
+  "residency": "arena",
+  "passive": [
+   {
+    "type": "mvtMod",
+    "amount": -1,
+    "who": "all"
+   }
+  ]
+ },
+ "arena/Distortion Field": {
+  "tags": [],
+  "residency": "arena",
+  "triggers": [
+   {
+    "on": "anyTurnEnd",
+    "effects": [
+     {
+      "type": "loseVit",
+      "amount": 5,
+      "target": "active"
+     }
+    ]
+   }
+  ],
+  "note": "\"-5 VIT\": loses VIT directly (not damage)."
+ },
+ "arena/Gravity Chamber": {
+  "tags": [],
+  "residency": "arena",
+  "passive": [
+   {
+    "type": "mvtMod",
+    "amount": -1,
+    "who": "all",
+    "condition": {
+     "statBelow": {
+      "stat": "STR",
+      "value": 3
+     }
+    }
+   }
+  ]
+ },
+ "arena/Highwire Act": {
+  "tags": [],
+  "residency": "arena",
+  "passive": [
+   {
+    "type": "mvtMod",
+    "amount": -1,
+    "who": "all",
+    "condition": {
+     "statBelow": {
+      "stat": "DEX",
+      "value": 3
+     }
+    }
+   }
+  ]
+ },
+ "arena/Library Courtyard": {
+  "tags": [],
+  "residency": "arena",
+  "passive": [
+   {
+    "type": "statMod",
+    "stat": "MND",
+    "amount": 1,
+    "who": "all"
+   }
+  ]
+ },
+ "arena/Meditation Chamber": {
+  "tags": [],
+  "residency": "arena",
+  "passive": [
+   {
+    "type": "statMod",
+    "stat": "SPR",
+    "amount": 1,
+    "who": "all"
+   }
+  ]
+ },
+ "arena/Mountain Side": {
+  "tags": [],
+  "residency": "arena",
+  "passive": [
+   {
+    "type": "statMod",
+    "stat": "DEX",
+    "amount": 1,
+    "who": "all"
+   }
+  ]
+ },
+ "arena/Operating Room": {
+  "tags": [],
+  "residency": "arena",
+  "passive": [
+   {
+    "type": "bloodThresholdMod",
+    "amount": 3,
+    "who": "all"
+   }
+  ],
+  "triggers": [
+   {
+    "on": "anyTurnEnd",
+    "effects": [
+     {
+      "type": "removeCounters",
+      "counter": "blood",
+      "amount": 3,
+      "target": "active"
+     }
+    ]
+   }
+  ]
+ },
+ "arena/Town Square": {
+  "tags": [],
+  "residency": "arena",
+  "passive": [
+   {
+    "type": "statMod",
+    "stat": "CHR",
+    "amount": 1,
+    "who": "all"
+   }
+  ]
+ },
+ "boon/Blessing of Charisma": {
+  "tags": [],
+  "residency": "boon",
+  "passive": [
+   {
+    "type": "requirementMod",
+    "stat": "CHR",
+    "amount": -1
+   }
+  ]
+ },
+ "boon/Blessing of Dexterity": {
+  "tags": [],
+  "residency": "boon",
+  "passive": [
+   {
+    "type": "requirementMod",
+    "stat": "DEX",
+    "amount": -1
+   }
+  ]
+ },
+ "boon/Blessing of Mind": {
+  "tags": [],
+  "residency": "boon",
+  "passive": [
+   {
+    "type": "requirementMod",
+    "stat": "MND",
+    "amount": -1
+   }
+  ]
+ },
+ "boon/Blessing of Spirit": {
+  "tags": [],
+  "residency": "boon",
+  "passive": [
+   {
+    "type": "requirementMod",
+    "stat": "SPR",
+    "amount": -1
+   }
+  ]
+ },
+ "boon/Blessing of Strength": {
+  "tags": [],
+  "residency": "boon",
+  "passive": [
+   {
+    "type": "requirementMod",
+    "stat": "STR",
+    "amount": -1
+   }
+  ]
+ },
+ "boon/Life Coach": {
+  "tags": [],
+  "residency": "boon",
+  "passive": [
+   {
+    "type": "attackBonus",
+    "amount": 2,
+    "appliesTo": "chr"
+   }
+  ]
+ },
+ "boon/Nurse of the Holy Order": {
+  "tags": [],
+  "residency": "boon",
+  "onPlay": [
+   {
+    "type": "removeCounters",
+    "counter": "blood",
+    "amount": "all",
+    "target": "self"
+   }
+  ],
+  "passive": [
+   {
+    "type": "blockBloodLoss"
+   }
+  ]
+ },
+ "boon/Overclock": {
+  "tags": [],
+  "residency": "boon",
+  "passive": [
+   {
+    "type": "mvtMod",
+    "amount": 1,
+    "condition": {
+     "cybernetic": true
+    }
+   }
+  ]
+ },
+ "boon/Proctection of the Forest": {
+  "tags": [],
+  "residency": "boon",
+  "passive": [
+   {
+    "type": "reduceAll",
+    "amount": "forestArmor",
+    "condition": {
+     "humanoid": true
+    }
+   }
+  ]
+ },
+ "boon/Ringside Coach": {
+  "tags": [],
+  "residency": "boon",
+  "passive": [
+   {
+    "type": "drawExtra",
+    "amount": 1
+   }
+  ]
+ },
+ "cons/Bandages": {
+  "tags": [],
+  "onPlay": [
+   {
+    "type": "removeCounters",
+    "counter": "blood",
+    "amount": "all",
+    "target": "self"
+   }
+  ],
+  "residency": "discard"
+ },
+ "cons/Caltrops": {
+  "tags": [],
+  "onPlay": [
+   {
+    "type": "mvtMod",
+    "amount": -1,
+    "target": "opp",
+    "duration": {
+     "turns": 1
+    }
+   }
+  ],
+  "residency": "discard"
+ },
+ "cons/Charcoal Medicine": {
+  "tags": [],
+  "onPlay": [
+   {
+    "type": "curePoison",
+    "target": "self"
+   }
+  ],
+  "residency": "discard"
+ },
+ "cons/Coagulated Concoction": {
+  "tags": [],
+  "residency": "cons",
+  "duration": {
+   "turns": 0
+  },
+  "passive": [
+   {
+    "type": "lifestealOnOppLoss"
+   }
+  ]
+ },
+ "cons/Healing Gourd": {
+  "tags": [],
+  "onPlay": [
+   {
+    "type": "heal",
+    "amount": 10,
+    "target": "self"
+   }
+  ],
+  "residency": "discard"
+ },
+ "cons/Holy Sacrament": {
+  "tags": [],
+  "residency": "cons",
+  "duration": {
+   "turns": 2
+  },
+  "passive": [
+   {
+    "type": "statMod",
+    "stat": "SPR",
+    "amount": 2
+   },
+   {
+    "type": "statMod",
+    "stat": "DEX",
+    "amount": -1
+   }
+  ]
+ },
+ "cons/Kunai": {
+  "tags": [
+   "Thrown"
+  ],
+  "onPlay": [
+   {
+    "type": "coinFlips",
+    "count": 3,
+    "damagePerHit": 2
+   }
+  ],
+  "residency": "discard"
+ },
+ "cons/Liquid Courage": {
+  "tags": [],
+  "residency": "cons",
+  "duration": {
+   "turns": 2
+  },
+  "passive": [
+   {
+    "type": "statMod",
+    "stat": "CHR",
+    "amount": 2
+   },
+   {
+    "type": "statMod",
+    "stat": "DEX",
+    "amount": -1
+   }
+  ]
+ },
+ "cons/Pain Pills": {
+  "tags": [],
+  "residency": "cons",
+  "duration": {
+   "turns": 3
+  },
+  "passive": [
+   {
+    "type": "ignoreAllDamage"
+   }
+  ],
+  "onExpire": [
+   {
+    "type": "bankPrevented"
+   }
+  ],
+  "note": "Ignored damage is banked and dealt when the pills wear off."
+ },
+ "cons/Refreshing Beverage": {
+  "tags": [],
+  "onPlay": [
+   {
+    "type": "mvtMod",
+    "amount": 1,
+    "target": "self",
+    "duration": {
+     "turns": 1
+    }
+   }
+  ],
+  "residency": "discard"
+ },
+ "cons/Salt Cured Beef": {
+  "tags": [],
+  "residency": "cons",
+  "duration": {
+   "turns": 3
+  },
+  "passive": [
+   {
+    "type": "statMod",
+    "stat": "STR",
+    "amount": 1
+   }
+  ]
+ },
+ "cons/Stick of Dynamite": {
+  "tags": [
+   "Fire"
+  ],
+  "onPlay": [
+   {
+    "type": "damage",
+    "amount": 5,
+    "target": "allEngagedOpp",
+    "dmgType": "Fire"
+   }
+  ],
+  "residency": "discard"
+ },
+ "cons/Stone Skin Elixir": {
+  "tags": [],
+  "residency": "cons",
+  "duration": {
+   "turns": 0
+  },
+  "passive": [
+   {
+    "type": "halveDamage"
+   },
+   {
+    "type": "negateDmgType",
+    "dmgType": "Fire"
+   }
+  ]
+ },
+ "cons/Throwing Knife": {
+  "tags": [
+   "Thrown",
+   "Knife"
+  ],
+  "usableWith": [
+   "BareHanded",
+   "MeleeWeapon"
+  ],
+  "onPlay": [
+   {
+    "type": "damage",
+    "amount": 1,
+    "target": "opp"
+   }
+  ],
+  "residency": "discard"
+ },
+ "eqip/Arm Mounted Crossbow": {
+  "tags": [
+   "Ranged",
+   "Reach",
+   "1H"
+  ],
+  "usableWith": [
+   "BareHanded",
+   "MeleeWeapon"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": 1,
+   "weapon": false,
+   "melee": false
+  },
+  "passive": [
+   {
+    "type": "attackBonus",
+    "amount": 2,
+    "appliesTo": "all"
+   },
+   {
+    "type": "reach"
+   }
+  ]
+ },
+ "eqip/Bloodletting Knife": {
+  "tags": [
+   "MeleeWeapon",
+   "1H",
+   "Knife"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": 1,
+   "weapon": true,
+   "melee": true
+  },
+  "passive": [
+   {
+    "type": "weaponBonus",
+    "oneHand": 0,
+    "twoHand": 0
+   },
+   {
+    "type": "bloodOnAttack",
+    "amount": 1
+   }
+  ]
+ },
+ "eqip/Bo Staff": {
+  "tags": [
+   "MeleeWeapon",
+   "2H",
+   "Reach",
+   "Staff"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": 2,
+   "weapon": true,
+   "melee": true
+  },
+  "passive": [
+   {
+    "type": "weaponBonus",
+    "oneHand": 0,
+    "twoHand": 0
+   },
+   {
+    "type": "reach"
+   }
+  ]
+ },
+ "eqip/Broken Sword": {
+  "tags": [
+   "MeleeWeapon",
+   "1H",
+   "Sword"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": 1,
+   "weapon": true,
+   "melee": true
+  },
+  "passive": [
+   {
+    "type": "weaponBonus",
+    "oneHand": 0,
+    "twoHand": 0
+   }
+  ]
+ },
+ "eqip/Claymore": {
+  "tags": [
+   "MeleeWeapon",
+   "2H",
+   "Reach",
+   "Sword"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": 2,
+   "weapon": true,
+   "melee": true
+  },
+  "passive": [
+   {
+    "type": "weaponBonus",
+    "oneHand": 2,
+    "twoHand": 2
+   },
+   {
+    "type": "reach"
+   }
+  ]
+ },
+ "eqip/Club": {
+  "tags": [
+   "MeleeWeapon",
+   "1H",
+   "2H",
+   "Club"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": "either",
+   "weapon": true,
+   "melee": true
+  },
+  "passive": [
+   {
+    "type": "weaponBonus",
+    "oneHand": 1,
+    "twoHand": 2
+   }
+  ]
+ },
+ "eqip/Cybernetic Arm": {
+  "tags": [
+   "Humanoid"
+  ],
+  "needs": [
+   "Humanoid"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "wearable"
+  },
+  "passive": [
+   {
+    "type": "cybernetic"
+   },
+   {
+    "type": "requirementMod",
+    "stat": "STR",
+    "amount": -1,
+    "section": "eqip"
+   }
+  ]
+ },
+ "eqip/Demon Hunter's Club": {
+  "tags": [
+   "MeleeWeapon",
+   "1H",
+   "2H",
+   "Club"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": "either",
+   "weapon": true,
+   "melee": true
+  },
+  "passive": [
+   {
+    "type": "weaponBonus",
+    "oneHand": 4,
+    "twoHand": 5
+   }
+  ]
+ },
+ "eqip/Falchion": {
+  "tags": [
+   "MeleeWeapon",
+   "1H",
+   "2H",
+   "Sword"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": "either",
+   "weapon": true,
+   "melee": true
+  },
+  "passive": [
+   {
+    "type": "weaponBonus",
+    "oneHand": 1,
+    "twoHand": 2
+   }
+  ]
+ },
+ "eqip/Glass Wrapped Fists": {
+  "tags": [
+   "BareHanded",
+   "2H"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": 2,
+   "weapon": false,
+   "melee": false
+  },
+  "passive": [
+   {
+    "type": "bloodOnAttack",
+    "amount": 2
+   }
+  ]
+ },
+ "eqip/Knights' Heavy Shield": {
+  "tags": [
+   "Shield",
+   "1H",
+   "Knight"
+  ],
+  "usableWith": [
+   "MeleeWeapon"
+  ],
+  "needs": [
+   "Knight"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": 1,
+   "weapon": false,
+   "melee": false
+  },
+  "passive": [
+   {
+    "type": "vitMax",
+    "amount": 5
+   },
+   {
+    "type": "reduceMelee",
+    "amount": 3
+   }
+  ]
+ },
+ "eqip/Lucky Rabbits Foot": {
+  "tags": [],
+  "residency": "equipped",
+  "equip": {
+   "slot": "wearable"
+  },
+  "passive": [
+   {
+    "type": "advantage"
+   }
+  ]
+ },
+ "eqip/Parry Buckler": {
+  "tags": [
+   "Shield",
+   "1H"
+  ],
+  "usableWith": [
+   "BareHanded",
+   "MeleeWeapon"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": 1,
+   "weapon": false,
+   "melee": false
+  },
+  "passive": [
+   {
+    "type": "ignoreMeleeOncePerTurn"
+   }
+  ]
+ },
+ "eqip/Ring of Charisma": {
+  "tags": [],
+  "residency": "equipped",
+  "equip": {
+   "slot": "wearable"
+  },
+  "passive": [
+   {
+    "type": "statMod",
+    "stat": "CHR",
+    "amount": 1
+   }
+  ]
+ },
+ "eqip/Ring of Dexterity": {
+  "tags": [],
+  "residency": "equipped",
+  "equip": {
+   "slot": "wearable"
+  },
+  "passive": [
+   {
+    "type": "statMod",
+    "stat": "DEX",
+    "amount": 1
+   }
+  ]
+ },
+ "eqip/Ring of Mind": {
+  "tags": [],
+  "residency": "equipped",
+  "equip": {
+   "slot": "wearable"
+  },
+  "passive": [
+   {
+    "type": "statMod",
+    "stat": "MND",
+    "amount": 1
+   }
+  ]
+ },
+ "eqip/Ring of Spirit": {
+  "tags": [],
+  "residency": "equipped",
+  "equip": {
+   "slot": "wearable"
+  },
+  "passive": [
+   {
+    "type": "statMod",
+    "stat": "SPR",
+    "amount": 1
+   }
+  ]
+ },
+ "eqip/Ring of Strength": {
+  "tags": [],
+  "residency": "equipped",
+  "equip": {
+   "slot": "wearable"
+  },
+  "passive": [
+   {
+    "type": "statMod",
+    "stat": "STR",
+    "amount": 1
+   }
+  ]
+ },
+ "eqip/Round Brass Shield": {
+  "tags": [
+   "Shield",
+   "1H"
+  ],
+  "usableWith": [
+   "BareHanded",
+   "MeleeWeapon"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": 1,
+   "weapon": false,
+   "melee": false
+  },
+  "passive": [
+   {
+    "type": "vitMax",
+    "amount": 5
+   },
+   {
+    "type": "reduceMelee",
+    "amount": 1
+   }
+  ]
+ },
+ "eqip/Sky Splitting Sword": {
+  "tags": [
+   "MeleeWeapon",
+   "2H",
+   "Sword"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": 2,
+   "weapon": true,
+   "melee": true,
+   "onEquip": [
+    {
+     "type": "removeArena",
+     "target": "opp"
+    }
+   ]
+  },
+  "passive": [
+   {
+    "type": "weaponBonus",
+    "oneHand": 5,
+    "twoHand": 5
+   }
+  ]
+ },
+ "eqip/Snake Fang Fists": {
+  "tags": [
+   "BareHanded",
+   "2H",
+   "Poison"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": 2,
+   "weapon": false,
+   "melee": false
+  },
+  "passive": [
+   {
+    "type": "attackBonus",
+    "amount": 1,
+    "appliesTo": "BareHanded"
+   },
+   {
+    "type": "poisonOnAttack"
+   }
+  ]
+ },
+ "eqip/Spiked Boxing Gloves": {
+  "tags": [
+   "BareHanded",
+   "2H"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": 2,
+   "weapon": false,
+   "melee": false
+  },
+  "passive": [
+   {
+    "type": "attackBonus",
+    "amount": 2,
+    "appliesTo": "punch"
+   },
+   {
+    "type": "bloodOnAttack",
+    "amount": 1,
+    "appliesTo": "punch"
+   }
+  ]
+ },
+ "eqip/Stab Proof Vest": {
+  "tags": [],
+  "residency": "equipped",
+  "equip": {
+   "slot": "wearable"
+  },
+  "passive": [
+   {
+    "type": "blockBloodLoss"
+   }
+  ]
+ },
+ "eqip/Technorganic Limb": {
+  "tags": [
+   "Humanoid"
+  ],
+  "needs": [
+   "Humanoid"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "wearable"
+  },
+  "passive": [
+   {
+    "type": "cybernetic"
+   },
+   {
+    "type": "requirementMod",
+    "stat": "STR",
+    "amount": -2,
+    "section": "eqip"
+   },
+   {
+    "type": "statMod",
+    "stat": "STR",
+    "amount": 1
+   }
+  ]
+ },
+ "eqip/Tower Shield": {
+  "tags": [
+   "Shield",
+   "1H"
+  ],
+  "usableWith": [
+   "BareHanded",
+   "MeleeWeapon"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": 1,
+   "weapon": false,
+   "melee": false
+  },
+  "passive": [
+   {
+    "type": "vitMax",
+    "amount": 10
+   },
+   {
+    "type": "reduceMelee",
+    "amount": 5
+   }
+  ]
+ },
+ "eqip/Upper Exo-Suit": {
+  "tags": [
+   "Humanoid"
+  ],
+  "needs": [
+   "Humanoid"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "wearable"
+  },
+  "passive": [
+   {
+    "type": "statMod",
+    "stat": "STR",
+    "amount": 3
+   },
+   {
+    "type": "attackBonus",
+    "amount": 1,
+    "appliesTo": "punch"
+   }
+  ]
+ },
+ "eqip/World Splitting Axe": {
+  "tags": [
+   "MeleeWeapon",
+   "2H",
+   "Axe"
+  ],
+  "residency": "equipped",
+  "equip": {
+   "slot": "hand",
+   "hands": 2,
+   "weapon": true,
+   "melee": true,
+   "onEquip": [
+    {
+     "type": "removeArena",
+     "target": "opp"
+    }
+   ]
+  },
+  "passive": [
+   {
+    "type": "weaponBonus",
+    "oneHand": 5,
+    "twoHand": 5
+   }
+  ]
+ },
+ "mvnt/Axe Kick": {
+  "tags": [
+   "Kick"
+  ],
+  "usableWith": [
+   "BareHanded",
+   "MeleeWeapon"
+  ],
+  "attack": {
+   "dmg": 4,
+   "height": "high"
+  },
+  "residency": "discard"
+ },
+ "mvnt/Blood Control - Knife": {
+  "tags": [
+   "Knife"
+  ],
+  "usableWith": [],
+  "becomesEquipment": true,
+  "residency": "equipped",
+  "onPlay": [
+   {
+    "type": "selfDamage",
+    "amount": 2
+   }
+  ],
+  "equip": {
+   "slot": "hand",
+   "hands": 1,
+   "weapon": true,
+   "melee": true
+  },
+  "passive": [
+   {
+    "type": "weaponBonus",
+    "oneHand": 1,
+    "twoHand": 1
+   }
+  ]
+ },
+ "mvnt/Crushing Blows": {
+  "tags": [
+   "Punch"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "attack": {
+   "dmg": 0,
+   "d6x": "STR"
+  },
+  "residency": "discard"
+ },
+ "mvnt/Disarming Fist": {
+  "tags": [
+   "Punch"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "attack": {
+   "dmg": 5,
+   "onHit": [
+    {
+     "type": "removeEquipped",
+     "target": "opp"
+    }
+   ]
+  },
+  "needs": [
+   "MartialArtist"
+  ],
+  "residency": "discard"
+ },
+ "mvnt/Disarming Kick": {
+  "tags": [
+   "Kick"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "attack": {
+   "dmg": 4,
+   "height": "low",
+   "onHit": [
+    {
+     "type": "removeEquipped",
+     "target": "opp"
+    }
+   ]
+  },
+  "needs": [
+   "MartialArtist"
+  ],
+  "residency": "discard"
+ },
+ "mvnt/Disarming Strike": {
+  "tags": [
+   "Punch"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "attack": {
+   "dmg": 2,
+   "onHit": [
+    {
+     "type": "removeEquipped",
+     "target": "opp"
+    }
+   ]
+  },
+  "residency": "discard"
+ },
+ "mvnt/Flash Step": {
+  "tags": [],
+  "perpetual": true,
+  "residency": "perpetual",
+  "passive": [
+   {
+    "type": "dodgePerOppTurn",
+    "amount": 1
+   }
+  ]
+ },
+ "mvnt/Hack": {
+  "tags": [
+   "Axe"
+  ],
+  "usableWith": [
+   "MeleeWeapon"
+  ],
+  "attack": {
+   "dmg": 1,
+   "melee": true,
+   "height": "high",
+   "bonusIfWeapon": {
+    "tag": "Axe",
+    "amount": 1
+   }
+  },
+  "residency": "discard"
+ },
+ "mvnt/Hand it Over": {
+  "tags": [
+   "Charisma"
+  ],
+  "onPlay": [
+   {
+    "type": "stealEquipped"
+   }
+  ],
+  "residency": "discard"
+ },
+ "mvnt/Healing Rite": {
+  "tags": [],
+  "perpetual": true,
+  "residency": "perpetual",
+  "triggers": [
+   {
+    "on": "ownerTurnStart",
+    "effects": [
+     {
+      "type": "heal",
+      "amount": 5,
+      "target": "self"
+     }
+    ]
+   }
+  ]
+ },
+ "mvnt/Heavy Debt": {
+  "tags": [],
+  "perpetual": true,
+  "residency": "perpetual",
+  "debt": true,
+  "note": "Rolls a D6 at the end of each of your turns; when removed (or cashed in) the total is dealt to your opponent."
+ },
+ "mvnt/Heavy Slash": {
+  "tags": [
+   "Sword"
+  ],
+  "usableWith": [
+   "MeleeWeapon"
+  ],
+  "attack": {
+   "dmg": 4,
+   "melee": true,
+   "height": "high"
+  },
+  "residency": "discard"
+ },
+ "mvnt/Hemorrhage": {
+  "tags": [],
+  "onPlay": [
+   {
+    "type": "addCounters",
+    "counter": "blood",
+    "amount": "X",
+    "target": "opp",
+    "loseRoundOnTrigger": true
+   }
+  ],
+  "residency": "discard"
+ },
+ "mvnt/Hurricane Kick": {
+  "tags": [
+   "Kick"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "attack": {
+   "dmg": 5,
+   "height": "high",
+   "onHit": [
+    {
+     "type": "removeArena",
+     "target": "opp"
+    }
+   ]
+  },
+  "needs": [
+   "MartialArtist"
+  ],
+  "residency": "discard"
+ },
+ "mvnt/Jab": {
+  "tags": [
+   "Punch"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "attack": {
+   "dmg": 1,
+   "height": "high"
+  },
+  "residency": "discard"
+ },
+ "mvnt/Leap": {
+  "tags": [],
+  "onPlay": [
+   {
+    "type": "disengage",
+    "target": "self"
+   }
+  ],
+  "residency": "discard"
+ },
+ "mvnt/Left Hook": {
+  "tags": [
+   "Punch"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "attack": {
+   "dmg": 1,
+   "height": "high"
+  },
+  "residency": "discard"
+ },
+ "mvnt/Movement": {
+  "tags": [],
+  "unplayable": true,
+  "note": "Template row, not a playable card.",
+  "residency": "discard"
+ },
+ "mvnt/Palm Strike": {
+  "tags": [
+   "Punch"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "attack": {
+   "dmg": 4
+  },
+  "needs": [
+   "MartialArtist"
+  ],
+  "residency": "discard"
+ },
+ "mvnt/Parry": {
+  "tags": [],
+  "usableWith": [
+   "MeleeWeapon"
+  ],
+  "quickPlay": true,
+  "reaction": {
+   "filter": {
+    "melee": true
+   },
+   "onlyIfMatch": true,
+   "outcomes": [
+    {
+     "type": "ignoreDamage"
+    }
+   ]
+  },
+  "residency": "discard"
+ },
+ "mvnt/Perfect Parry": {
+  "tags": [],
+  "usableWith": [
+   "MeleeWeapon"
+  ],
+  "quickPlay": true,
+  "reaction": {
+   "filter": {
+    "melee": true
+   },
+   "onlyIfMatch": true,
+   "outcomes": [
+    {
+     "type": "ignoreDamage"
+    },
+    {
+     "type": "endAttackerTurn"
+    }
+   ]
+  },
+  "residency": "discard"
+ },
+ "mvnt/Piercing Stab": {
+  "tags": [
+   "Sword"
+  ],
+  "usableWith": [
+   "MeleeWeapon"
+  ],
+  "attack": {
+   "dmg": 2,
+   "melee": true,
+   "onHit": [
+    {
+     "type": "discardRandom",
+     "target": "opp",
+     "count": 1
+    }
+   ]
+  },
+  "residency": "discard"
+ },
+ "mvnt/Piercing Strike": {
+  "tags": [
+   "Punch"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "attack": {
+   "dmg": 3,
+   "height": "high",
+   "onHit": [
+    {
+     "type": "discardRandom",
+     "target": "opp",
+     "count": 1
+    }
+   ]
+  },
+  "needs": [
+   "MartialArtist"
+  ],
+  "residency": "discard"
+ },
+ "mvnt/Precision Punches": {
+  "tags": [
+   "Punch"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "attack": {
+   "dmg": 0,
+   "d6x": "DEX"
+  },
+  "residency": "discard"
+ },
+ "mvnt/Quick Roll": {
+  "tags": [],
+  "quickPlay": true,
+  "reaction": {
+   "outcomes": [
+    {
+     "type": "ignoreDamage"
+    }
+   ]
+  },
+  "residency": "discard"
+ },
+ "mvnt/Quick Step": {
+  "tags": [],
+  "onPlay": [
+   {
+    "type": "nextAttackFromRear"
+   }
+  ],
+  "residency": "discard"
+ },
+ "mvnt/Right Low Kick": {
+  "tags": [
+   "Kick"
+  ],
+  "usableWith": [
+   "BareHanded",
+   "MeleeWeapon"
+  ],
+  "attack": {
+   "dmg": 2,
+   "height": "low"
+  },
+  "residency": "discard"
+ },
+ "mvnt/Ripping Slash": {
+  "tags": [
+   "Sword"
+  ],
+  "usableWith": [
+   "MeleeWeapon"
+  ],
+  "attack": {
+   "dmg": 1,
+   "melee": true,
+   "onHit": [
+    {
+     "type": "addCounters",
+     "counter": "blood",
+     "amount": 1,
+     "target": "opp"
+    }
+   ]
+  },
+  "residency": "discard"
+ },
+ "mvnt/Slash": {
+  "tags": [
+   "Sword"
+  ],
+  "usableWith": [
+   "MeleeWeapon"
+  ],
+  "attack": {
+   "dmg": 2,
+   "melee": true
+  },
+  "residency": "discard"
+ },
+ "mvnt/Slice": {
+  "tags": [
+   "Sword"
+  ],
+  "usableWith": [
+   "MeleeWeapon"
+  ],
+  "attack": {
+   "dmg": 1,
+   "melee": true,
+   "bonusIfWeapon": {
+    "tag": "Sword",
+    "amount": 1
+   }
+  },
+  "residency": "discard"
+ },
+ "mvnt/Straight Right Punch": {
+  "tags": [
+   "Punch"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "attack": {
+   "dmg": 2,
+   "height": "high"
+  },
+  "residency": "discard"
+ },
+ "mvnt/Strike": {
+  "tags": [],
+  "usableWith": [],
+  "attack": {
+   "dmg": 0,
+   "stat": [
+    "STR",
+    "DEX",
+    "MND",
+    "SPR",
+    "CHR"
+   ],
+   "noWeaponBonus": true
+  },
+  "note": "DMG equal to one ability modifier: the best of your six stats.",
+  "residency": "discard"
+ },
+ "mvnt/Suplex": {
+  "tags": [
+   "Grapple"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "attack": {
+   "dmg": 5,
+   "onHit": [
+    {
+     "type": "mvtMod",
+     "amount": -1,
+     "target": "opp",
+     "duration": {
+      "turns": 1
+     }
+    }
+   ]
+  },
+  "needs": [
+   "MartialArtist"
+  ],
+  "residency": "discard"
+ },
+ "mvnt/Swift Slash": {
+  "tags": [
+   "Sword"
+  ],
+  "usableWith": [
+   "MeleeWeapon"
+  ],
+  "attack": {
+   "dmg": 3,
+   "melee": true
+  },
+  "residency": "discard"
+ },
+ "mvnt/Tongue Tied": {
+  "tags": [
+   "Charisma"
+  ],
+  "usableWith": [],
+  "attack": {
+   "dmg": 2,
+   "stat": "CHR",
+   "noWeaponBonus": true,
+   "onHit": [
+    {
+     "type": "statMod",
+     "stat": "CHR",
+     "amount": -1,
+     "target": "opp",
+     "duration": {
+      "turns": 1
+     }
+    }
+   ]
+  },
+  "residency": "discard"
+ },
+ "mvnt/Uppercut": {
+  "tags": [
+   "Punch"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "attack": {
+   "dmg": 3,
+   "height": "high"
+  },
+  "residency": "discard"
+ },
+ "mvnt/World Crushing Fist": {
+  "tags": [
+   "Punch"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "attack": {
+   "dmg": 4,
+   "onHit": [
+    {
+     "type": "removeArena",
+     "target": "opp"
+    }
+   ]
+  },
+  "residency": "discard"
+ },
+ "prep/Bear Hug": {
+  "tags": [
+   "Grapple"
+  ],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "reaction": {
+   "outcomes": [
+    {
+     "type": "zeroAttackerMpAfterHit"
+    }
+   ]
+  },
+  "residency": "discard"
+ },
+ "prep/Counter Punch": {
+  "tags": [],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "reaction": {
+   "filter": {
+    "tag": "Punch"
+   },
+   "outcomes": [
+    {
+     "type": "reflectDamage"
+    }
+   ],
+   "otherwise": [
+    {
+     "type": "ignoreDamage"
+    }
+   ]
+  },
+  "residency": "discard"
+ },
+ "prep/Cross Block": {
+  "tags": [],
+  "usableWith": [
+   "BareHanded"
+  ],
+  "reaction": {
+   "filter": {
+    "direction": "frontal"
+   },
+   "onlyIfMatch": true,
+   "outcomes": [
+    {
+     "type": "ignoreDamage"
+    }
+   ]
+  },
+  "residency": "discard"
+ },
+ "prep/Duck": {
+  "tags": [],
+  "reaction": {
+   "filter": {
+    "height": "high"
+   },
+   "onlyIfMatch": true,
+   "outcomes": [
+    {
+     "type": "ignoreDamage"
+    }
+   ]
+  },
+  "residency": "discard"
+ },
+ "prep/Fester with Boils": {
+  "tags": [],
+  "attack": {
+   "dmg": 5,
+   "stat": [
+    "SPR",
+    "MND"
+   ],
+   "noWeaponBonus": true,
+   "onHit": [
+    {
+     "type": "winRoundIf",
+     "oppVitBelow": 5
+    }
+   ]
+  },
+  "residency": "discard"
+ },
+ "prep/IT ALL ADDS UP": {
+  "tags": [],
+  "perpetual": true,
+  "residency": "perpetual",
+  "triggers": [
+   {
+    "on": "ownerTurnStart",
+    "effects": [
+     {
+      "type": "revealRandomCard"
+     }
+    ]
+   }
+  ]
+ },
+ "prep/Parry": {
+  "tags": [],
+  "usableWith": [
+   "MeleeWeapon"
+  ],
+  "reaction": {
+   "filter": {
+    "melee": true
+   },
+   "onlyIfMatch": true,
+   "outcomes": [
+    {
+     "type": "ignoreDamage"
+    }
+   ]
+  },
+  "residency": "discard"
+ },
+ "prep/Quick Block": {
+  "tags": [],
+  "usableWith": [
+   "BareHanded",
+   "MeleeWeapon"
+  ],
+  "quickPlay": true,
+  "reaction": {
+   "outcomes": [
+    {
+     "type": "reduceD6"
+    }
+   ]
+  },
+  "residency": "discard"
+ },
+ "prep/Static Field": {
+  "tags": [],
+  "perpetual": true,
+  "residency": "perpetual",
+  "triggers": [
+   {
+    "on": "ownerTurnEnd",
+    "effects": [
+     {
+      "type": "loseVit",
+      "amount": 5,
+      "target": "cybernetic"
+     }
+    ]
+   }
+  ],
+  "note": "\"-5 VIT\": loses VIT directly (not damage)."
+ },
+ "prep/Telepathic Strength": {
+  "tags": [
+   "Mind"
+  ],
+  "residency": "cons",
+  "duration": {
+   "turns": 2
+  },
+  "passive": [
+   {
+    "type": "statMod",
+    "stat": "STR",
+    "amount": 2
+   }
+  ]
+ },
+ "prep/Weave": {
+  "tags": [],
+  "reaction": {
+   "outcomes": [
+    {
+     "type": "ignoreDamage"
+    }
+   ]
+  },
+  "residency": "discard"
+ }
+}

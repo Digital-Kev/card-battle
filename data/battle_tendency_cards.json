@@ -1,0 +1,3403 @@
+{
+  "deck": "Battle Tendency",
+  "source": "https://www.dextrous.com.au/decks/FeEO0AWkGYb8xhigP3Wx",
+  "extracted": "2026-12-13",
+  "sections": {
+    "Champs": "Champion cards (legacy layout, 65 rows, most are name-only placeholders)",
+    "champ": "Champion cards (newer layout with MVT stat, 3 rows)",
+    "mvnt": "Movement cards = attacks / actions (green-teal frame)",
+    "prep": "Preparation cards = defensive / reactive",
+    "eqip": "Equipment = weapons, armour, rings, cybernetics (grey frame)",
+    "cons": "Consumables = one-shot items",
+    "arena": "Arena cards = field/environment effects",
+    "boon": "Boons = persistent allies / blessings"
+  },
+  "fieldNotes": {
+    "cost": "Big number in the top-left circle of play cards (Dextrous zone6). Believed to be Movement points spent to play the card.",
+    "secondaryNumber": "Dextrous zone5, filled on a few cards only (Flash Step, Crushing Blows, Precision Punches, World Crushing Fist, Cross Block, Bear Hug). Meaning not labelled - possibly duration/turns or a second cost.",
+    "requirement": "Stat prerequisite printed on the card. '/' = either stat satisfies it, '+' = all listed. 'Basic' = no requirement.",
+    "tier": "Champion big top-left number (zone56). Correlates with stat budget (see GAME_DESIGN.md).",
+    "movement": "Champion small top-right number (zone63). The newer champ layout labels this MVT.",
+    "image": "focusX/focusY are crop focus % and zoomPct is image zoom, as used by Dextrous."
+  },
+  "champions": [
+    {
+      "section": "Champs",
+      "name": "CHAMPION NAME",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Setsuo the Seventh Sword",
+      "image": {
+        "file": null
+      },
+      "text": "Specialty: Equip a +1 Dmg Katana for 0 Mvmt cost (7)",
+      "stats": {
+        "VIT": 100,
+        "STR": 1,
+        "DEX": 7,
+        "MND": 0,
+        "SPR": 2,
+        "CHR": 0
+      },
+      "tier": 5,
+      "movement": 3,
+      "type": "Humanoid",
+      "subType": "Samurai",
+      "level": 1,
+      "status": "designed"
+    },
+    {
+      "section": "Champs",
+      "name": "Fumito the Fourth Sword",
+      "image": {
+        "file": null
+      },
+      "text": "Specialty: Equip a +1 Dmg Katana for 0 Mvmt cost (4)",
+      "stats": {
+        "VIT": 60,
+        "STR": 1,
+        "DEX": 4,
+        "MND": 0,
+        "SPR": 1,
+        "CHR": 0
+      },
+      "tier": 3,
+      "movement": 3,
+      "type": "Humanoid",
+      "subType": "Samurai",
+      "level": 1,
+      "status": "designed"
+    },
+    {
+      "section": "Champs",
+      "name": "Fashionable Fist Fighter",
+      "image": {
+        "file": null
+      },
+      "text": "Specialty: Unable to equip Weapons, instead has 4 Wearable Slots",
+      "stats": {
+        "VIT": 90,
+        "STR": 5,
+        "DEX": 1,
+        "MND": 2,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 4,
+      "movement": 2,
+      "type": "Humanoid",
+      "subType": "Martial Artist",
+      "level": 1,
+      "status": "designed"
+    },
+    {
+      "section": "Champs",
+      "name": "Warren Wanton Werewolf",
+      "image": {
+        "file": "sample_0.jpg"
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 120,
+        "STR": 8,
+        "DEX": 2,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 5,
+      "movement": 2,
+      "type": "BeastKin",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "designed"
+    },
+    {
+      "section": "Champs",
+      "name": "Hard Puncher",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Barefoot Martial Artist",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Wielder of the 4th Flame",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Desert Death Dealer",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Saharan Silent Slayer",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Arthur, Honorable Outlaw",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "John, Lone Gunfighter",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Jack, The Last Cowboy",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Theodore, Rough Rider",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Lesser Dragon Tarn",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Lightweight Champ",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Garl, Lonesome Knight",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Training Dummy #8",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Vinnie, Strong and Silent",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Johnny, Precocious Scamp",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Richie, Reliable Repairman",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Edward, Degenerate Gambler",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Ed, Lovable Oaf",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "D.D. Cyber Savant",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Alexander, World Conquerer",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Cleopatra, Jewel of the Nile",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Gilgamesh, the First Hero",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Götz the Iron Hand",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Vlad the Impaler",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Lü Bu",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Genghis Khan",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Attila the Hun",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Bass Reaves",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Simo Häyhä",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Geronimo",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Hugh Glass",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Daniel Daly",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Spartacus",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Miyamoto Musashi",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "sasaki kojiro",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "madJack Churchill",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Hannibal, General of Cartha",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Ching Shih",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Ivar The Boneless",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "George S. Patton",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Joan Of Arc",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Agustina de Aragón",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Deborah Sampson",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Napoleon Bonaparte",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Wild Bill Hickok",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Billy the Kid",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Stonewall Jackson",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Al Capone",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Grigori Rasputin",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Charles Bronson",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Socrates",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Plato",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Diogenes the Dog",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Aristotle",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "CHAMPION NAME",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Achilles",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Il Duce",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Bloody Maria",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "Benkei",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "Champs",
+      "name": "CHAMPION NAME",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 0,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "tier": 1,
+      "movement": 3,
+      "type": "Type",
+      "subType": "Sub-Type",
+      "level": 1,
+      "status": "template/placeholder"
+    },
+    {
+      "section": "champ",
+      "name": "Mico, Hard Puncher",
+      "image": {
+        "file": null
+      },
+      "text": "Bare Handed",
+      "stats": {
+        "VIT": 20,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 1,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "movement": 1,
+      "type": "Humanoid Martial Artist",
+      "subType": "",
+      "level": 1,
+      "status": "designed (v2 layout)"
+    },
+    {
+      "section": "champ",
+      "name": "Sabu, Barefoot Martial Artist",
+      "image": {
+        "file": null
+      },
+      "text": "Bare Handed, Melee Weapons",
+      "stats": {
+        "VIT": 10,
+        "STR": 0,
+        "DEX": 1,
+        "MND": 0,
+        "SPR": 1,
+        "CHR": 0
+      },
+      "movement": 3,
+      "type": "Humanoid Martial Artist",
+      "subType": "",
+      "level": 1,
+      "status": "designed (v2 layout)"
+    },
+    {
+      "section": "champ",
+      "name": "CHAMPION NAME",
+      "image": {
+        "file": null
+      },
+      "text": "ABILITIES\nSPECIALTY\nFLAVOR TEXT",
+      "stats": {
+        "VIT": 10,
+        "STR": 1,
+        "DEX": 0,
+        "MND": 1,
+        "SPR": 0,
+        "CHR": 0
+      },
+      "movement": 3,
+      "type": "TYPE SUB",
+      "subType": "",
+      "level": 1,
+      "status": "template/placeholder"
+    }
+  ],
+  "cards": [
+    {
+      "section": "mvnt",
+      "name": "Straight Right Punch",
+      "cost": 1,
+      "requirementRaw": "STR 1 / DEX 1",
+      "requirement": {
+        "mode": "any",
+        "stats": {
+          "STR": 1,
+          "DEX": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed\n+2 DMG",
+      "copies": 1,
+      "image": {
+        "file": "SOTW-Straight-Punch-BLANK-600.jpg"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Leap",
+      "cost": 2,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Disengage until your next turn (Opponent's attack miss without reach)",
+      "copies": 1,
+      "image": {
+        "file": "d2z0bkw-8fd3a5c9-a998-4e6f-97fd-88b23fcdad36.jpg"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Strike",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Deal DMG equal to one ability modifier",
+      "copies": 1,
+      "image": {
+        "file": "1000_F_242278600_xvMzoLqomxliTk55VSvxHZyD55HK9Cxw.jpg"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Healing Rite",
+      "cost": 3,
+      "requirementRaw": "SPR 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "SPR": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Perpetual\nHeal 5 VIT every turn",
+      "copies": 1,
+      "image": {
+        "file": "3356071-praying-buddhist-monk-with-folded-hands-buddhist-photocase-stock-photo-large.webp",
+        "focusX": 50,
+        "focusY": 11,
+        "zoomPct": 100
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Left Hook",
+      "cost": 1,
+      "requirementRaw": "STR 1 / DEX 1",
+      "requirement": {
+        "mode": "any",
+        "stats": {
+          "STR": 1,
+          "DEX": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed\n+1 DMG",
+      "copies": 1,
+      "image": {
+        "file": "142746.jpg"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Uppercut",
+      "cost": 2,
+      "requirementRaw": "STR 2 / DEX 2",
+      "requirement": {
+        "mode": "any",
+        "stats": {
+          "STR": 2,
+          "DEX": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed\n+3 DMG",
+      "copies": 1,
+      "image": {
+        "file": "Uppercut.webp",
+        "focusX": 100,
+        "focusY": 50,
+        "zoomPct": 141
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Slash",
+      "cost": 1,
+      "requirementRaw": "STR 1 / DEX 1",
+      "requirement": {
+        "mode": "any",
+        "stats": {
+          "STR": 1,
+          "DEX": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon\n+2 DMG",
+      "copies": 1,
+      "image": {
+        "file": "7_380aefea-977d-417a-8c11-7cf37b49605b.webp"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Quick Step",
+      "cost": 1,
+      "requirementRaw": "DEX 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Champions next attack this turn is from the rear",
+      "copies": 1,
+      "image": {
+        "file": "speed-icon-fast-walk-burning-260nw-2329351893.webp"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Flash Step",
+      "cost": 2,
+      "requirementRaw": "DEX 3",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 3
+        }
+      },
+      "secondaryNumber": 2,
+      "text": "Perpetual\nDodge one movement during opponents turn",
+      "copies": 1,
+      "image": {
+        "file": "naruto_dodge.webp"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Hack",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Melee Weapon\nDMG +1 (Axe +1)",
+      "copies": 1,
+      "image": {
+        "file": "0_fdQSvh7PcgmhkI_G.jpg"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Crushing Blows",
+      "cost": 2,
+      "requirementRaw": "STR 3",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 3
+        }
+      },
+      "secondaryNumber": 2,
+      "text": "Bare Handed\nRoll a D6, multiply by STR",
+      "copies": 1,
+      "image": {
+        "file": "images.jpg"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Precision Punches",
+      "cost": 2,
+      "requirementRaw": "DEX 3",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 3
+        }
+      },
+      "secondaryNumber": 2,
+      "text": "Bare Handed\nRoll a D6, multiply by DEX",
+      "copies": 1,
+      "image": {
+        "file": "MG.Punch.Ep.097.webp"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Slice",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Melee Weapon\nDmg +1 (Sword +1)",
+      "copies": 1,
+      "image": {
+        "file": "istockphoto-1250265056-640x640.jpg"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Jab",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Bare Handed\nDmg +1",
+      "copies": 1,
+      "image": {
+        "file": "Allongecolor.jpg",
+        "focusX": 50,
+        "focusY": 10,
+        "zoomPct": 100
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Right Low Kick",
+      "cost": 1,
+      "requirementRaw": "STR 1 / DEX 1",
+      "requirement": {
+        "mode": "any",
+        "stats": {
+          "STR": 1,
+          "DEX": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / Melee Weapon\n+2 Dmg",
+      "copies": 1,
+      "image": {
+        "file": "low-kick-set-up.jpg"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Axe Kick",
+      "cost": 2,
+      "requirementRaw": "DEX 3",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 3
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / Melee Weapon\n+4 Dmg",
+      "copies": 1,
+      "image": {
+        "file": "maxresdefault.jpg",
+        "focusX": 100,
+        "focusY": 50,
+        "zoomPct": 100
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Quick Roll",
+      "cost": 1,
+      "requirementRaw": "DEX 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Quick play: can be played from hand\nIgnore all Dmg from opponent movement",
+      "copies": 1,
+      "image": {
+        "file": "149-1491537_classic-sonic-roll-120px-sonic-rolling.jpg"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Heavy Slash",
+      "cost": 1,
+      "requirementRaw": "STR 3",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 3
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon\n+4 Dmg",
+      "copies": 1,
+      "image": {
+        "file": "75aeaf3a-a007-4115-8ca7-d13e24ec3893.webp",
+        "focusX": 50,
+        "focusY": 6,
+        "zoomPct": 100
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Ripping Slash",
+      "cost": 1,
+      "requirementRaw": "STR 2 / DEX 2",
+      "requirement": {
+        "mode": "any",
+        "stats": {
+          "STR": 2,
+          "DEX": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon\n+1 Dmg / +1 Blood Loss",
+      "copies": 1,
+      "image": {
+        "file": "fb1b1c82-a602-4d83-b0a8-340e2505bf50.webp"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Swift Slash",
+      "cost": 1,
+      "requirementRaw": "DEX 3",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 3
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon\n+3 Dmg",
+      "copies": 1,
+      "image": {
+        "file": "aa0344a5-5c10-4a63-a50e-db087af073cb.webp",
+        "focusX": 50,
+        "focusY": 0,
+        "zoomPct": 100
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Parry",
+      "cost": 1,
+      "requirementRaw": "DEX 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon\nQuick play\nIgnore Dmg from opponent Melee weapon attack",
+      "copies": 1,
+      "image": {
+        "file": null
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Perfect Parry",
+      "cost": 2,
+      "requirementRaw": "DEX 5",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 5
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon\nQuick play\nIgnore Dmg from opponent Melee weapon attack, and end their turn",
+      "copies": 1,
+      "image": {
+        "file": "phmc54.jpg"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Piercing Stab",
+      "cost": 2,
+      "requirementRaw": "DEX 3",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 3
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon\n+2 Dmg\nSelect an opponent's card randomly and discard it",
+      "copies": 1,
+      "image": {
+        "file": "how_to_draw_sword_stabbing_by_starynight9846_d9m09o1-fullview.jpg",
+        "focusX": 0,
+        "focusY": 21,
+        "zoomPct": 300
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Piercing Strike",
+      "cost": 2,
+      "requirementRaw": "STR 2 + DEX 4",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 2,
+          "DEX": 4
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / Martial Artist\n+3 Dmg\nSelect an opponent's card randomly and discard it",
+      "copies": 1,
+      "image": {
+        "file": "SLTX7BxwsBj42Ol3AaCZ4UtthzR0oP4IQXi8cBVRIdw.webp"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Disarming Strike",
+      "cost": 3,
+      "requirementRaw": "STR 2 + DEX 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 2,
+          "DEX": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed\n+2 Dmg\nRemove one Equipped or Perpetual card from opponent",
+      "copies": 1,
+      "image": {
+        "file": null
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Disarming Fist",
+      "cost": 2,
+      "requirementRaw": "STR 5 + DEX 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 5,
+          "DEX": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / Martial Artist\n+5 Dmg\nRemove one Equipped or Perpetual card from opponent",
+      "copies": 1,
+      "image": {
+        "file": null
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Disarming Kick",
+      "cost": 2,
+      "requirementRaw": "STR 3 + DEX 4",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 3,
+          "DEX": 4
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / Martial Artist\n+4 Dmg\nRemove one Equipped or Perpetual card from opponent",
+      "copies": 1,
+      "image": {
+        "file": null
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "World Crushing Fist",
+      "cost": 2,
+      "requirementRaw": "STR 5 + SPR 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 5,
+          "SPR": 1
+        }
+      },
+      "secondaryNumber": 2,
+      "text": "Bare Handed\n+4 Dmg\nRemove opponents Arena",
+      "copies": 1,
+      "image": {
+        "file": "planet-earth-crushed-human-fist-222969276.webp"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Hurricane Kick",
+      "cost": 2,
+      "requirementRaw": "DEX 4 + SPR 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 4,
+          "SPR": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / Martial Artist\n+5 Dmg\nRemove opponents Arena",
+      "copies": 1,
+      "image": {
+        "file": "hqdefault.jpg"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Heavy Debt",
+      "cost": 1,
+      "requirementRaw": "CHR 5 + MND 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "CHR": 5,
+          "MND": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Perpetual\nRoll a D6 once each turn, when this card is removed deal total as damage to opponents champion",
+      "copies": 1,
+      "image": {
+        "file": "heavy-debt-20409201.webp",
+        "focusX": 50,
+        "focusY": 21,
+        "zoomPct": 100
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Palm Strike",
+      "cost": 1,
+      "requirementRaw": "DEX 3 + STR 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 3,
+          "STR": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / Martial Artist\n+4 Dmg",
+      "copies": 1,
+      "image": {
+        "file": "qxvn9uqewhu1gnesmlei.webp",
+        "focusX": 50,
+        "focusY": 23,
+        "zoomPct": 100
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Tongue Tied",
+      "cost": 1,
+      "requirementRaw": "CHR 3",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "CHR": 3
+        }
+      },
+      "secondaryNumber": null,
+      "text": "+2 Dmg\nOpponent -1 CHR until next turn",
+      "copies": 1,
+      "image": {
+        "file": "tongue-tied-man-DM8W5K.jpg"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Hand it Over",
+      "cost": 2,
+      "requirementRaw": "CHR 5",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "CHR": 5
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Take on of your opponents equipped cards, and equip or discard it",
+      "copies": 1,
+      "image": {
+        "file": "whats-the-difference-between-give-it-to-me-and-hand-it-over-v0-v2cu2iazo3jc1.webp"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Suplex",
+      "cost": 1,
+      "requirementRaw": "STR 4 + DEX 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 4,
+          "DEX": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / Martial Artist\n+5 Dmg\n-1 Movement on opponent's next turn",
+      "copies": 1,
+      "image": {
+        "file": "2165608338.jpg"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Blood Control - Knife",
+      "cost": 1,
+      "requirementRaw": "SPR 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "SPR": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "-2 VIT create a +1 knife from champions blood\nThis Card becomes an Equipment",
+      "copies": 1,
+      "image": {
+        "file": null
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Hemorrhage",
+      "cost": "X",
+      "requirementRaw": "SPR 4",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "SPR": 4
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Add (X) Blood counters, if this card inflicts Blood Loss that Champion loses the round",
+      "copies": 1,
+      "image": {
+        "file": "maxresdefault.jpg"
+      }
+    },
+    {
+      "section": "mvnt",
+      "name": "Movement",
+      "cost": 1,
+      "requirementRaw": "(template)",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Description\nFlavor Text",
+      "copies": 1,
+      "image": {
+        "file": null
+      }
+    },
+    {
+      "section": "prep",
+      "name": "Counter Punch",
+      "cost": 2,
+      "requirementRaw": "DEX 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed\nWhen playing against an opponents punch, reverse all DMG back onto them, otherwise negate all damage",
+      "copies": 1,
+      "image": {
+        "file": "images.jpg"
+      }
+    },
+    {
+      "section": "prep",
+      "name": "Cross Block",
+      "cost": 2,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": 2,
+      "text": "Bare Handed\nBlock all DMG from a frontal attack",
+      "copies": 1,
+      "image": {
+        "file": "why-is-the-cross-guard-used-like-this-in-the-show-v0-207thiosko9c1.webp"
+      }
+    },
+    {
+      "section": "prep",
+      "name": "Quick Block",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Bare Handed / Melee Weapon\nRoll a D6, subtract result from DMG taken\nQuick play: can be played from the hand",
+      "copies": 1,
+      "image": {
+        "file": "strike-and-parry1-768.jpg",
+        "focusX": 50,
+        "focusY": -8,
+        "zoomPct": 100
+      }
+    },
+    {
+      "section": "prep",
+      "name": "Bear Hug",
+      "cost": 2,
+      "requirementRaw": "STR 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 2
+        }
+      },
+      "secondaryNumber": 2,
+      "text": "Bare Handed\nAfter taking DMG prevent further movements from your opponent",
+      "copies": 1,
+      "image": {
+        "file": "BearHug.webp"
+      }
+    },
+    {
+      "section": "prep",
+      "name": "Parry",
+      "cost": 1,
+      "requirementRaw": "STR 1 / DEX 1",
+      "requirement": {
+        "mode": "any",
+        "stats": {
+          "STR": 1,
+          "DEX": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon\nIgnore Dmg from opponent Melee weapon attack",
+      "copies": 1,
+      "image": {
+        "file": "220px-Parry-prime.png",
+        "focusX": 50,
+        "focusY": 50,
+        "zoomPct": 68
+      }
+    },
+    {
+      "section": "prep",
+      "name": "IT ALL ADDS UP",
+      "cost": 2,
+      "requirementRaw": "MND 4",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "MND": 4
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Perpetual\nOnce per turn randomly select an opponents card and view it",
+      "copies": 1,
+      "image": {
+        "file": null
+      }
+    },
+    {
+      "section": "prep",
+      "name": "Fester with Boils",
+      "cost": 2,
+      "requirementRaw": "SPR 4 + MND 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "SPR": 4,
+          "MND": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "+5 Dmg\nIf your opponent's champions has less than 5 VIT you win the round",
+      "copies": 1,
+      "image": {
+        "file": "Job-with-boils-400x200.jpg"
+      }
+    },
+    {
+      "section": "prep",
+      "name": "Weave",
+      "cost": 1,
+      "requirementRaw": "DEX 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Ignore Dmg from 1 movement",
+      "copies": 1,
+      "image": {
+        "file": "n4exm8204ts21.png"
+      }
+    },
+    {
+      "section": "prep",
+      "name": "Duck",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Ignore Dmg from High Attacks",
+      "copies": 1,
+      "image": {
+        "file": "naruto_dodge.webp"
+      }
+    },
+    {
+      "section": "prep",
+      "name": "Telepathic Strength",
+      "cost": 2,
+      "requirementRaw": "MND 3",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "MND": 3
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Champion gains +2 STR for 2 turns (moves to cons slot)",
+      "copies": 1,
+      "image": {
+        "file": "457792-cassandra_nova_john_cassaday05_super.webp"
+      }
+    },
+    {
+      "section": "prep",
+      "name": "Static Field",
+      "cost": 2,
+      "requirementRaw": "MND 5",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "MND": 5
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Perpetual\nAt the end of your turn all cybernetics take -5 VIT",
+      "copies": 1,
+      "image": {
+        "file": "sample_0.jpg"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Broken Sword",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Melee Weapon / 1H\nSword broken from battle, seemingly useless at first glance",
+      "copies": 1,
+      "image": {
+        "file": "il_fullxfull.4980629776_nafz.webp"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Bo Staff",
+      "cost": 1,
+      "requirementRaw": "DEX 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon / 2H\nReach (Champions with reach can attack disengaged opponents)\nJust a simple stick",
+      "copies": 1,
+      "image": {
+        "file": "Bo(weapon).png",
+        "focusX": 50,
+        "focusY": 0,
+        "zoomPct": 130
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Falchion",
+      "cost": 1,
+      "requirementRaw": "STR 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon / 1H +1 Dmg, 2H +2Dmg\nA curved sword with a short heavy slashing blade",
+      "copies": 1,
+      "image": {
+        "file": "Falchion-Shadow.png"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Bloodletting Knife",
+      "cost": 1,
+      "requirementRaw": "DEX 1 / MND 1",
+      "requirement": {
+        "mode": "any",
+        "stats": {
+          "DEX": 1,
+          "MND": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon / 1H\nAttacks add 1 Blood Loss counter (6 counters lose half VIT)\nKnife used by blood thirsty marauders",
+      "copies": 1,
+      "image": {
+        "file": "wulfgarprops_87of1_4afe228b-0a88-4e08-bff9-035e2489bba6.webp"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Glass Wrapped Fists",
+      "cost": 2,
+      "requirementRaw": "DEX 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / 2H / Attacks add 2 Blood Loss counters\nA brutal technique used in illegal underground street fights",
+      "copies": 1,
+      "image": {
+        "file": "qvWptvV5PEqEGrls5JmgKXiJ0UU.jpg",
+        "focusX": 86,
+        "focusY": 100,
+        "zoomPct": 242
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Ring of Strength",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Equipment / Grants wearer +1 STR\nRing of mysterious origin, maybe there are more like it?",
+      "copies": 1,
+      "image": {
+        "file": "4db72242-f370-4d5d-9446-97c27a2cc536.webp"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Ring of Dexterity",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Equipment / Grants wearer +1 DEX\nRing of mysterious origin, maybe there are more like it?",
+      "copies": 1,
+      "image": {
+        "file": "74e85d21-edf6-4e65-98ba-c407eb613f88.webp"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Ring of Mind",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Equipment / Grants wearer +1 MND\nRing of mysterious origin, maybe there are more like it?",
+      "copies": 1,
+      "image": {
+        "file": "57b07082-378d-4d1a-ba1c-90d23b303dac.webp"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Ring of Spirit",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Equipment / Grants wearer +1 SPR\nRing of mysterious origin, maybe there are more like it?",
+      "copies": 1,
+      "image": {
+        "file": "7e74027a-e714-4c5d-8cf8-4aa0981c8d76.webp"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Ring of Charisma",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Equipment / Grants wearer +1 CHR\nRing of mysterious origin, maybe there are more like it?",
+      "copies": 1,
+      "image": {
+        "file": "04673d58-925d-4847-9b0d-16ee44a7a3ca.webp"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Club",
+      "cost": 1,
+      "requirementRaw": "STR 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon / 1H +1 DMG 2H +2 DMG\nSimple, crude, and effective",
+      "copies": 1,
+      "image": {
+        "file": "1000_F_273711876_HVdbERjXLbwdaEGpsjVQGwrvXN6mGGFO.jpg",
+        "focusX": 50,
+        "focusY": 50,
+        "zoomPct": 165
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Demon Hunter's Club",
+      "cost": 1,
+      "requirementRaw": "STR 4",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 4
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon / 2H +5 DMG 1H +4 DMG (STR 5)\nA massive spiked club said to be carried by Oni",
+      "copies": 1,
+      "image": {
+        "file": "download.jpg"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Claymore",
+      "cost": 1,
+      "requirementRaw": "STR 2 + DEX 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 2,
+          "DEX": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon / 2H +2 DMG\nReach (Champions with reach can attack disengaged opponents)\nTwo-handed cutting sword used in the Highlands of Scotland",
+      "copies": 1,
+      "image": {
+        "file": "51WtjSVlOgL._AC_SL1500_.jpg"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "World Splitting Axe",
+      "cost": 2,
+      "requirementRaw": "STR 5",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 5
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon / 2H +5 DMG\nSpecial: Equip remove opponent's arena",
+      "copies": 1,
+      "image": {
+        "file": "Bui%27s_Axe.webp",
+        "focusX": 0,
+        "focusY": 50,
+        "zoomPct": 100
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Sky Splitting Sword",
+      "cost": 2,
+      "requirementRaw": "DEX 5",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 5
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon / 2H +5 DMG\nSpecial: Equip remove opponent's arena",
+      "copies": 1,
+      "image": {
+        "file": "2584850.jpg"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Snake Fang Fists",
+      "cost": 1,
+      "requirementRaw": "DEX 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / 2H +1 DMG\nPoison\nFighting gauntlets fashioned from giant poisonous snake heads",
+      "copies": 1,
+      "image": {
+        "file": "be4a37e2-df8b-4acf-8fed-3baaeac87a18.webp"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Stab Proof Vest",
+      "cost": 2,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Prevent Blood Loss counter build up",
+      "copies": 1,
+      "image": {
+        "file": "61BKGDYPbFL.jpg"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Spiked Boxing Gloves",
+      "cost": 1,
+      "requirementRaw": "STR 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / 2H\nAll punch attacks gain +2 Dmg and add 1 Blood Loss counter",
+      "copies": 1,
+      "image": {
+        "file": "24 Punch-a-bunch with Metal Glove.jpg"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Upper Exo-Suit",
+      "cost": 3,
+      "requirementRaw": "STR 1 + MND 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 1,
+          "MND": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Humanoid\nSTR +3 / Punch Attacks +1 Dmg",
+      "copies": 1,
+      "image": {
+        "file": "280723.jpg"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Round Brass Shield",
+      "cost": 1,
+      "requirementRaw": "STR 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / Melee Weapon\n+5 VIT, -1 Dmg from Melee weapons",
+      "copies": 1,
+      "image": {
+        "file": "il_fullxfull.5920371642_sm82.webp"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Parry Buckler",
+      "cost": 1,
+      "requirementRaw": "DEX 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / Melee Weapon\nIgnore Dmg from opponent Melee weapon attack once per turn",
+      "copies": 1,
+      "image": {
+        "file": "92BKPB_1__34325.jpg"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Knights' Heavy Shield",
+      "cost": 1,
+      "requirementRaw": "STR 4",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 4
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Melee Weapon / Knight\n+5 VIT, -3 Dmg from Melee weapons",
+      "copies": 1,
+      "image": {
+        "file": "stock-photo-the-girl-knight-in-heavy-armor-with-a-huge-tower-shield-and-a-sword-peacefully-catches-the-rays-of-1941667516.jpg",
+        "focusX": 50,
+        "focusY": 21,
+        "zoomPct": 90
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Tower Shield",
+      "cost": 3,
+      "requirementRaw": "STR 5 + DEX 3",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 5,
+          "DEX": 3
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / Melee Weapon\n+10 VIT, -5 Dmg from Melee weapons",
+      "copies": 1,
+      "image": {
+        "file": "download.jpg"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Arm Mounted Crossbow",
+      "cost": 1,
+      "requirementRaw": "DEX 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / Melee Weapons\nReach\n+2 Dmg",
+      "copies": 1,
+      "image": {
+        "file": "allan-politano-render01.jpg"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Cybernetic Arm",
+      "cost": 1,
+      "requirementRaw": "MND 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "MND": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Humanoid\nChampion is now Cybernetic\nChoose one hand, Equipment STR rqmt -1",
+      "copies": 1,
+      "image": {
+        "file": "fffaf48c556cec2c03509afe568c91a7.jpg"
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Technorganic Limb",
+      "cost": 2,
+      "requirementRaw": "MND 3",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "MND": 3
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Humanoid\nChampion is now Cybernetic\nChoose one hand, Equipment STR rqmt -2 / STR +1",
+      "copies": 1,
+      "image": {
+        "file": "f531e96061a7d76b3866d669ef3f33b4.jpg",
+        "focusX": 50,
+        "focusY": 73,
+        "zoomPct": 87
+      }
+    },
+    {
+      "section": "eqip",
+      "name": "Lucky Rabbits Foot",
+      "cost": 2,
+      "requirementRaw": "CHR 3",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "CHR": 3
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Gain Advantage on Die rolls",
+      "copies": 1,
+      "image": {
+        "file": "download.jpg"
+      }
+    },
+    {
+      "section": "cons",
+      "name": "Refreshing Beverage",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Adds 1 movement on your next turn\nThat is a tasty Beverage",
+      "copies": 1,
+      "image": {
+        "file": "glass-bottle-isolated-cartoon-in-3d-rendering-on-colored-background_9621681.jpg"
+      }
+    },
+    {
+      "section": "cons",
+      "name": "Healing Gourd",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Restore 10 VIT\nBlessed Vessel filled with ordinary water",
+      "copies": 1,
+      "image": {
+        "file": "97a01d6b-a19f-406d-8aeb-852fca1f2c1a.543414f6ec9306f5edb62934df20d429.jpg"
+      }
+    },
+    {
+      "section": "cons",
+      "name": "Salt Cured Beef",
+      "cost": 2,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Adds 1 STR for the next 3 turns\nSmoked, salted, and dried meat. Enough to keep any Champion fighting",
+      "copies": 1,
+      "image": {
+        "file": "dziuks-2138.jpg",
+        "focusX": 50,
+        "focusY": 50,
+        "zoomPct": 99
+      }
+    },
+    {
+      "section": "cons",
+      "name": "Bandages",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Remove all Blood Loss counters\nHigh quality cloth bandages",
+      "copies": 1,
+      "image": {
+        "file": "0000379_cardinal-health-100-cotton-gauze-bandage-roll-4-x-41yd-3-ply-sterile_550.png"
+      }
+    },
+    {
+      "section": "cons",
+      "name": "Throwing Knife",
+      "cost": 1,
+      "requirementRaw": "DEX 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Bare Handed / Melee Weapon\nDeal 1 DMG to opponent\nAn ordinary steel throwing knife",
+      "copies": 1,
+      "image": {
+        "file": "can-we-please-make-it-so-the-throwing-knife-can-be-picked-v0-5qn3pnt05s6d1.webp"
+      }
+    },
+    {
+      "section": "cons",
+      "name": "Kunai",
+      "cost": 1,
+      "requirementRaw": "DEX 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Flip a coin 3 times, for each correct call deal 2 Dmg",
+      "copies": 1,
+      "image": {
+        "file": "DM1118TH-1.jpg"
+      }
+    },
+    {
+      "section": "cons",
+      "name": "Stick of Dynamite",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Deals 5 Dmg to all opponents engaged in combat",
+      "copies": 1,
+      "image": {
+        "file": "dynamite-drawing-burning-stick-39520591.webp"
+      }
+    },
+    {
+      "section": "cons",
+      "name": "Pain Pills",
+      "cost": 2,
+      "requirementRaw": "MND 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "MND": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Ignore all Dmg taken for 3 turns, on the start of your 4th turn all damage is dealt to your champion",
+      "copies": 1,
+      "image": {
+        "file": "th.jpg"
+      }
+    },
+    {
+      "section": "cons",
+      "name": "Liquid Courage",
+      "cost": 1,
+      "requirementRaw": "CHR 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "CHR": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "+2 CHR / -1 DEX for the next 2 turns",
+      "copies": 1,
+      "image": {
+        "file": "liquidcourage-2.jpg"
+      }
+    },
+    {
+      "section": "cons",
+      "name": "Holy Sacrament",
+      "cost": 1,
+      "requirementRaw": "SPR 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "SPR": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "+2 SPR / -1 DEX for the next 2 turns",
+      "copies": 1,
+      "image": {
+        "file": "gad40e40fq3ds5cp3eeh6fg3d0l.png"
+      }
+    },
+    {
+      "section": "cons",
+      "name": "Charcoal Medicine",
+      "cost": 1,
+      "requirementRaw": "MND 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "MND": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Your Champion is no longer poisoned",
+      "copies": 1,
+      "image": {
+        "file": "Activated-Charcoal-Benefits-and-side-effects.webp"
+      }
+    },
+    {
+      "section": "cons",
+      "name": "Caltrops",
+      "cost": 1,
+      "requirementRaw": "DEX 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Reduce your opponents movement by 1 next turn",
+      "copies": 1,
+      "image": {
+        "file": "Tumblr_ndqb9mF1Vb1tc3wpso1_500.webp"
+      }
+    },
+    {
+      "section": "cons",
+      "name": "Stone Skin Elixir",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Reduce all incoming Dmg by half next turn. Fire Dmg is negated",
+      "copies": 1,
+      "image": {
+        "file": "Stoneskin_CLB.webp"
+      }
+    },
+    {
+      "section": "cons",
+      "name": "Coagulated Concoction",
+      "cost": 1,
+      "requirementRaw": "SPR 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "SPR": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Champion +1 VIT for every -1 VIT opponent loses",
+      "copies": 1,
+      "image": {
+        "file": "download.jpg"
+      }
+    },
+    {
+      "section": "arena",
+      "name": "Caveside Painting",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Champions gain +1 STR",
+      "copies": 1,
+      "image": {
+        "file": "caveart.jpg"
+      }
+    },
+    {
+      "section": "arena",
+      "name": "Mountain Side",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Champions gain +1 DEX",
+      "copies": 1,
+      "image": {
+        "file": "download.jpg"
+      }
+    },
+    {
+      "section": "arena",
+      "name": "Library Courtyard",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Champions gain +1 MND",
+      "copies": 1,
+      "image": {
+        "file": "webpc-passthru.webp"
+      }
+    },
+    {
+      "section": "arena",
+      "name": "Meditation Chamber",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Champions gain +1 SPR",
+      "copies": 1,
+      "image": {
+        "file": "minimalist-meditation-chamber-symmetrical-wall-patterns-created-generative-ai-293984275.webp"
+      }
+    },
+    {
+      "section": "arena",
+      "name": "Town Square",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Champions gain +1 CHR",
+      "copies": 1,
+      "image": {
+        "file": "sample_0.jpg"
+      }
+    },
+    {
+      "section": "arena",
+      "name": "Operating Room",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "+3 counters for Blood loss affect you champion\n-3 counters for blood loss status",
+      "copies": 1,
+      "image": {
+        "file": "Theatre-2022.jpg"
+      }
+    },
+    {
+      "section": "arena",
+      "name": "Highwire Act",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Champions with less than DEX 3, -1 movement",
+      "copies": 1,
+      "image": {
+        "file": "l_riggs_1983-7-27_web.jpg"
+      }
+    },
+    {
+      "section": "arena",
+      "name": "Gravity Chamber",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Champions with less than STR 3, -1 movement",
+      "copies": 1,
+      "image": {
+        "file": "images.jpg"
+      }
+    },
+    {
+      "section": "arena",
+      "name": "Crosstown Traffic",
+      "cost": 1,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "-1 Mvmt while this card is in play",
+      "copies": 1,
+      "image": {
+        "file": "29906170001_5461347444001_5461335892001-vs.jpg"
+      }
+    },
+    {
+      "section": "arena",
+      "name": "Distortion Field",
+      "cost": 3,
+      "requirementRaw": "SPR 5",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "SPR": 5
+        }
+      },
+      "secondaryNumber": null,
+      "text": "As long as this card is in play all champions -5 VIT at the end of their turn",
+      "copies": 1,
+      "image": {
+        "file": "sample_0.jpg"
+      }
+    },
+    {
+      "section": "boon",
+      "name": "Ringside Coach",
+      "cost": 2,
+      "requirementRaw": "Basic",
+      "requirement": {},
+      "secondaryNumber": null,
+      "text": "Draw 1 extra card per turn",
+      "copies": 0,
+      "image": {
+        "file": "how-to-become-a-boxing-coach-featured.webp",
+        "focusX": 24,
+        "focusY": 50,
+        "zoomPct": 100
+      }
+    },
+    {
+      "section": "boon",
+      "name": "Nurse of the Holy Order",
+      "cost": 1,
+      "requirementRaw": "SPR 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "SPR": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Prevent all Blood Loss build up / Remove all Blood Loss Counters",
+      "copies": 1,
+      "image": {
+        "file": "d95d3e1e-0eaf-44b3-bd4b-559dd126f2e8.webp",
+        "focusX": 50,
+        "focusY": 50,
+        "zoomPct": 99
+      }
+    },
+    {
+      "section": "boon",
+      "name": "Blessing of Strength",
+      "cost": 1,
+      "requirementRaw": "STR 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "STR": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "-1 to all strength requirements",
+      "copies": 1,
+      "image": {
+        "file": "JlRIggNL_WDSI_1024.webp"
+      }
+    },
+    {
+      "section": "boon",
+      "name": "Blessing of Dexterity",
+      "cost": 1,
+      "requirementRaw": "DEX 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "DEX": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "-1 to all dexterity requirements",
+      "copies": 1,
+      "image": {
+        "file": "depositphotos_77149947-stock-photo-kimberly-souren-a-trapeze-artist.webp"
+      }
+    },
+    {
+      "section": "boon",
+      "name": "Blessing of Mind",
+      "cost": 1,
+      "requirementRaw": "MND 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "MND": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "-1 to all mind requirements",
+      "copies": 1,
+      "image": {
+        "file": "5qewu6.webp"
+      }
+    },
+    {
+      "section": "boon",
+      "name": "Blessing of Spirit",
+      "cost": 1,
+      "requirementRaw": "SPR 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "SPR": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "-1 to all spirit requirements",
+      "copies": 1,
+      "image": {
+        "file": "51APA4SaK+L._UXNaN_FMjpg_QL85_.jpg"
+      }
+    },
+    {
+      "section": "boon",
+      "name": "Blessing of Charisma",
+      "cost": 1,
+      "requirementRaw": "CHR 1",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "CHR": 1
+        }
+      },
+      "secondaryNumber": null,
+      "text": "-1 to all charisma requirements",
+      "copies": 1,
+      "image": {
+        "file": "structure-reference-image-325897652.webp"
+      }
+    },
+    {
+      "section": "boon",
+      "name": "Life Coach",
+      "cost": 1,
+      "requirementRaw": "CHR 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "CHR": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "+2 Dmg to CHR attacks",
+      "copies": 1,
+      "image": {
+        "file": "MainImage_TonyRobbins-888x500.jpg"
+      }
+    },
+    {
+      "section": "boon",
+      "name": "Overclock",
+      "cost": 3,
+      "requirementRaw": "MND 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "MND": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Cybernetic Champions +1 prep MVMT",
+      "copies": 1,
+      "image": {
+        "file": "download.jpg"
+      }
+    },
+    {
+      "section": "boon",
+      "name": "Proctection of the Forest",
+      "cost": 2,
+      "requirementRaw": "SPR 2",
+      "requirement": {
+        "mode": "all",
+        "stats": {
+          "SPR": 2
+        }
+      },
+      "secondaryNumber": null,
+      "text": "Humanoids gain armor",
+      "copies": 1,
+      "image": {
+        "file": "NWgyUG85ZyyZ5dGZjOi9--1--drdeh.webp"
+      }
+    }
+  ]
+}
