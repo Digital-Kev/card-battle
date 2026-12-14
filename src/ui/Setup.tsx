@@ -8,28 +8,26 @@ export interface MatchConfig { mode: 'hotseat' | 'ai'; sides: [Side, Side]; seed
 const SECTIONS: Section[] = ['mvnt', 'prep', 'eqip', 'cons', 'arena', 'boon']
 const STATS: Stat[] = ['STR', 'DEX', 'MND', 'SPR', 'CHR']
 
-function DeckBuilder({ side, set, label }: { side: Side; set: (s: Side) => void; label: string }) {
+export function DeckBuilder({ side, set, label, size = DEFAULT_RULES.deckSize, champs, onAuto }: { side: { deck: string[] }; set: (s: any) => void; label: string; size?: number; champs: ChampDef[]; onAuto: () => string[] }) {
   const [sec, setSec] = useState<'all' | Section>('all')
   const [cost, setCost] = useState<'all' | string>('all')
   const [req, setReq] = useState<'all' | 'Basic' | Stat>('all')
   const [q, setQ] = useState('')
   const [castable, setCastable] = useState(true)
-  const champ = side.champ ? listChampions().find(c => c.id === side.champ) : undefined
   const pool = useMemo(() => deckableCards(), [])
   const count = (id: string) => side.deck.filter(d => d === id).length
   const usable = (c: CardDef) => {
-    if (!champ || !c.req) return true
-    const s = champ.data.stats as Record<string, number>
+    if (!champs.length || !c.req) return true
     const entries = Object.entries(c.req.stats ?? {})
     if (!entries.length) return true
-    return c.req.mode === 'any' ? entries.some(([k, v]) => s[k] >= (v as number)) : entries.every(([k, v]) => s[k] >= (v as number))
+    return champs.some(ch => { const s = ch.data.stats as Record<string, number>; return c.req!.mode === 'any' ? entries.some(([k, v]) => s[k] >= (v as number)) : entries.every(([k, v]) => s[k] >= (v as number)) })
   }
   const shown = pool.filter(c =>
     (sec === 'all' || c.section === sec) && (cost === 'all' || String(c.cost) === cost) &&
     (req === 'all' || (req === 'Basic' ? !c.req || !Object.keys(c.req.stats ?? {}).length : !!c.req?.stats?.[req])) &&
     (!q || c.name.toLowerCase().includes(q.toLowerCase())) && (!castable || usable(c)))
-  const errs = validateDeck(side.deck, DEFAULT_RULES)
-  const add = (c: CardDef) => { if (count(c.id) < Math.min(c.copies || DEFAULT_RULES.maxCopies, DEFAULT_RULES.maxCopies) && side.deck.length < DEFAULT_RULES.deckSize) set({ ...side, deck: [...side.deck, c.id] }) }
+  const errs = validateDeck(side.deck, { ...DEFAULT_RULES, deckSize: size })
+  const add = (c: CardDef) => { if (count(c.id) < Math.min(c.copies || DEFAULT_RULES.maxCopies, DEFAULT_RULES.maxCopies) && side.deck.length < size) set({ ...side, deck: [...side.deck, c.id] }) }
   const remove = (id: string) => { const i = side.deck.indexOf(id); if (i >= 0) set({ ...side, deck: side.deck.filter((_, j) => j !== i) }) }
   const grouped = [...new Set(side.deck)].map(id => CARDS[id]).sort((a, b) => a.section.localeCompare(b.section) || a.name.localeCompare(b.name))
   return (
@@ -40,8 +38,8 @@ function DeckBuilder({ side, set, label }: { side: Side; set: (s: Side) => void;
         <select value={cost} onChange={e => setCost(e.target.value)}><option value="all">Any cost</option>{['0', '1', '2', '3', '4', '5', 'X'].map(c => <option key={c}>{c}</option>)}</select>
         <select value={req} onChange={e => setReq(e.target.value as any)}><option value="all">Any requirement</option><option>Basic</option>{STATS.map(s => <option key={s}>{s}</option>)}</select>
         <input placeholder="Search name…" value={q} onChange={e => setQ(e.target.value)} />
-        <label><input type="checkbox" checked={castable} onChange={e => setCastable(e.target.checked)} /> only cards my champion meets</label>
-        <button disabled={!champ} onClick={() => champ && set({ ...side, deck: autoDeck(champ, new RNG(Date.now() % 2 ** 30), DEFAULT_RULES) })}>Auto-build</button>
+        <label><input type="checkbox" checked={castable} onChange={e => setCastable(e.target.checked)} /> only cards my champion(s) can use</label>
+        <button disabled={!champs.length} onClick={() => set({ ...side, deck: onAuto() })}>Auto-build</button>
         <button onClick={() => set({ ...side, deck: [] })}>Clear</button>
       </div>
       <div className="builder-cols">
@@ -50,7 +48,7 @@ function DeckBuilder({ side, set, label }: { side: Side; set: (s: Side) => void;
           {!shown.length && <p>No cards match these filters.</p>}
         </div>
         <div className="decklist">
-          <div className={errs.length ? 'bad' : 'good'}>{side.deck.length}/{DEFAULT_RULES.deckSize} cards {errs.length ? '— ' + errs[0] : '— valid'}</div>
+          <div className={errs.length ? 'bad' : 'good'}>{side.deck.length}/{size} cards {errs.length ? '— ' + errs[0] : '— valid'}</div>
           {grouped.map(c => <div key={c.id} className={`deckrow sec-${c.section}`} onClick={() => remove(c.id)} title="Click to remove one copy"><span>{c.cost}</span> {c.name} <b>×{count(c.id)}</b></div>)}
         </div>
       </div>
@@ -83,7 +81,7 @@ export function Setup({ onStart }: { onStart: (c: MatchConfig) => void }) {
       <div className="tabs">{([0, 1] as const).map(i => <button key={i} className={tab === i ? 'on' : ''} onClick={() => setTab(i)}>{name(i)}: {sides[i].champ ?? 'choose champion'}</button>)}</div>
       <div className="row"><b>Champion</b> <select value={tier} onChange={e => setTier(e.target.value)}><option value="all">All tiers</option>{[1, 2, 3, 4, 5].map(t => <option key={t}>{t}</option>)}</select></div>
       <div className="champgrid">{shownChamps.map(c => <ChampView key={c.id} champ={c} selected={sides[tab].champ === c.id} onClick={() => pick(c)} />)}</div>
-      <DeckBuilder side={sides[tab]} set={s => setSide(tab, s)} label={name(tab)} />
+      <DeckBuilder side={sides[tab]} set={s => setSide(tab, s)} label={name(tab)} champs={champs.filter(c => c.id === sides[tab].champ)} onAuto={() => { const c = champs.find(c => c.id === sides[tab].champ); return c ? autoDeck(c, new RNG(Date.now() % 2 ** 30), DEFAULT_RULES) : [] }} />
     </div>
   )
 }

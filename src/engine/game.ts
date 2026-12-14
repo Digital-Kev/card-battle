@@ -104,7 +104,7 @@ function specialtyReason(state: GameState, p: PlayerState): string | null {
 // ---------------------------------------------------------------------------------------------
 // Turn flow
 // ---------------------------------------------------------------------------------------------
-function expireCons(state: GameState, p: PlayerState, inst: CardInst): void {
+export function expireCons(state: GameState, p: PlayerState, inst: CardInst): void {
   note(state, p.idx, 'status', () => `${inst.def.name} wears off on ${p.name}`)
   const oe = inst.def.fx.onExpire
   const oldMax = maxVit(state, p)
@@ -115,7 +115,7 @@ function expireCons(state: GameState, p: PlayerState, inst: CardInst): void {
   void oldMax
 }
 
-function fireTriggers(state: GameState, when: 'ownerTurnStart' | 'ownerTurnEnd' | 'anyTurnEnd', owner: PlayerIndex): void {
+export function fireTriggers(state: GameState, when: 'ownerTurnStart' | 'ownerTurnEnd' | 'anyTurnEnd', owner: PlayerIndex): void {
   const p = state.players[owner]
   const list: CardInst[] = [...p.perpetuals, ...p.boons, ...p.cons, ...p.equipped]
   if (p.arena) list.push(p.arena)
@@ -161,7 +161,7 @@ function startTurn(state: GameState): void {
   }
 }
 
-function endTurnEffects(state: GameState): void {
+export function endTurnEffects(state: GameState): void {
   const p = state.players[state.active]
   // Heavy Debt accumulates a D6
   for (const c of p.perpetuals) if (c.def.fx.debt) {

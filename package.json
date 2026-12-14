@@ -11,6 +11,7 @@
     "sim": "tsx scripts/sim.ts",
     "outliers": "tsx scripts/outliers.ts",
     "tune": "tsx scripts/tune.ts",
+    "squad-sim": "tsx scripts/squad_sim.ts",
     "gen": "node scripts/gen_effects.mjs && node scripts/gen_new_content.mjs",
     "art": "tsx scripts/art_manifest.ts"
   },

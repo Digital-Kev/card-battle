@@ -83,6 +83,24 @@ export interface RulesConfig {
   heavyDebtCashIn: boolean
   /** Starting hand mulligan: none implemented; kept for the designer. */
   mulligan: boolean
+  /** SQUAD MODE (5 v 5). Each side fields squadTeamSize champions, shares one deck/hand/Movement pool. */
+  squadTeamSize: number
+  /** Champions in the front row; the rest stand in the back row (only Reach / ranged / spell attacks can touch them). */
+  squadFrontRow: number
+  /** Max sum of champion tiers in a team. */
+  squadTierBudget: number
+  squadDeckSize: number
+  squadStartingHand: number
+  squadDrawPerTurn: number
+  squadHandLimit: number
+  /** Team Movement per turn = ceil(sum of living champions MVT / this). */
+  squadMpDivisor: number
+  /** Turn cap (each side taking a turn = 1). At the cap the side with more total VIT% wins. */
+  squadMaxTurns: number
+  /** Champion VIT is multiplied by this in squad mode (five champions each side would make games endless otherwise). */
+  squadVitScale: number
+  /** Extra opening cards for the side that plays second (the first player won ~56% in simulation). */
+  squadSecondPlayerExtraCards: number
 }
 
 export const DEFAULT_RULES: RulesConfig = {
@@ -119,6 +137,18 @@ export const DEFAULT_RULES: RulesConfig = {
   allowV2Champions: false,
   heavyDebtCashIn: true,
   mulligan: false,
+  // ---- Squad (5 v 5) mode: see src/squad and DECISIONS.md ----
+  squadTeamSize: 5,
+  squadFrontRow: 2,
+  squadTierBudget: 15,
+  squadDeckSize: 40,
+  squadStartingHand: 6,
+  squadDrawPerTurn: 3,
+  squadHandLimit: 8,
+  squadMpDivisor: 2,
+  squadMaxTurns: 80,
+  squadVitScale: 0.4,
+  squadSecondPlayerExtraCards: 2,
 }
 
 export function makeRules(over: Partial<RulesConfig> = {}): RulesConfig {

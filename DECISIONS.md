@@ -28,10 +28,48 @@ Master data (`data/battle_tendency_cards.json`, CSVs) is never modified; all new
 | V2 champions (Mico, Sabu) | Excluded from sims and from deck building together with legacy champions | They use a different scale (VIT in the hundreds). `allowV2Champions` enables them. |
 | `Parry` | Exists in both `mvnt` and `prep`; effects are keyed `section/name` | |
 
+NaN requirements into a real decision. |
+| Targeting | Attacks and hostile effects target one enemy champion; equipment goes on the playing champion | |
+| Rows | Close-range attacks only from / against the front row; Reach, ranged, firearm, Fire, Mind, Charisma attacks ignore rows | Reuses the card's own *Engaged / Reach / disengage* wording. |
+| Reactions | Only the attacked champion may respond, with a card from the squad's hand, paid from the squad's unspent Movement | |
+| Arena / Boons | Per squad; Arena "both champions" effects hit the two front-row champions | |
+| VIT | Printed VIT × `squadVitScale` (0.4) | ~50 turns otherwise. |
+| End | All five enemy champions KO'd; 80-turn cap, then higher total VIT% | |
+| Stolen cards | `Hand it Over` takes a card from the opponent; if it can't be equipped it goes to *the thief's* discard pile (it has no owner-return rule) | Card-conservation tests count by original owner. |
+
+Implementation: `src/squad/` wraps the proven duel engine. A play builds a two-champion view (actor vs target) that shares the squad's hand / deck / discard / Arena / Boons arrays, runs the duel engine on it, and copies the result back. All 150 cards therefore behave exactly as in the duel; the duel tests are unchanged. AI: `src/squad/ai.ts` (greedy: finishing blows, focus-fire on the wounded, value per Movement). Report: `reports/squad.md` (`npm run squad-sim`).
+
+Known gaps: the 4 invented specialties that depend on a single champion (e.g. dodge) are tuned for the duel, not the squad; deck editing in squad mode uses the same filters but no per-champion balance check; art exists for ~100 of 175 cards.
+
+## Squad Battle (5 v 5) — added after the first release
+
+The brief was "5 champions vs 5 champions". I read that as **all ten champions on the table at once** (not one active champion plus a bench). The cards say nothing about teams, so every number is mine (full rules in `RULES.md`):
+
+| Topic | Choice | Why |
+|---|---|---|
+| Team | 5 champions, total tier ≤ 15, first 2 front / last 3 back | Without a cap everyone picks five tier-5s; 15 = average tier 3. |
+| Deck / hand | One shared 40-card deck, hand limit 8, draw 3, start with 6 (second player +2 cards) | Five champions need more cards than one; the first player won ~56% before the +2 compensation (now ≈50%). |
+| Movement | Team pool = ⌈Σ living champions' MVT ÷ 2⌉ | Summing all MVTs (≈15) breaks card costs; one champion's MVT (≈3) makes five champions pointless. Dead champions shrink the pool. |
+| Who plays a card | The player picks the champion; requirements / loadout / equipment are checked against **that** champion | Makes the `/` and `+` requirements a real decision. |
+| Targeting | Attacks and hostile effects target one enemy champion; equipment goes on the playing champion | |
+| Rows | Close-range attacks only from / against the front row; Reach, ranged, firearm, Fire, Mind and Charisma attacks ignore rows | Reuses the cards' own *Engaged / Reach / disengage* wording. |
+| Reactions | Only the attacked champion may respond, with a card from the squad's hand, paid from the squad's unspent Movement | |
+| Arena / Boons | Per squad; Arena "both champions" effects hit the two champions in the current view | |
+| VIT | Printed VIT × `squadVitScale` (0.4) | ~50 turns otherwise. |
+| End | All five enemy champions KO'd; 80-turn cap, then higher total VIT% | |
+| Stolen cards | `Hand it Over` takes a card; if it can't be equipped it goes to the thief's discard pile | Card-conservation tests count by original owner. |
+
+Implementation: `src/squad/` wraps the proven duel engine. A play builds a two-champion *view* (actor vs target) that shares the squad's hand / deck / discard / Arena / Boons arrays, runs the duel engine on it, and copies the result back, so all 150 cards behave as in the duel and the duel tests are unchanged. AI: `src/squad/ai.ts` (greedy: finishing blows, focus-fire on the wounded, value per Movement). Report: `reports/squad.md` (`npm run squad-sim`).
+
+Known gaps: champion specialties and VIT were tuned for the duel, not for squads (see `reports/squad.md` for who over/under-performs); art exists for ~100 of 175 cards; the squad AI is greedy, not strategic.
+
+**Later changes to champions:** Geronimo's dodge specialty was replaced by Blood-Loss immunity (it made him unkillable even at minimum VIT); D.D. Cyber Savant got STR-based stats and a Cybernetic Arm (his MND-heavy stats had too few castable cards for VIT tuning to help).
+
 ## Content decisions
 
 * **61 champions completed** (62 placeholder rows: 58 named + 4 "CHAMPION NAME"; the first template row is left as the template). Three invented names fill gaps: *Okami, Nameless Ronin*, *Sister Agnes, Plague Doctor*, *Boris the Bear-Wrestler*. Tier counts 6/12/16/17/10.
 * Stat points = 2 × tier, VIT = 20 × tier + 20 × (3 − MVT) with a 0/−5/−10 price for specialties, as the budget in `GAME_DESIGN.md` suggests. **After that, VIT was auto-tuned** (`scripts/tune.ts`, written to `data/tuning.json`, ±40 VIT cap, steps of 5) toward 50% win rate in tier-matched greedy mirrors. This is a blunt instrument: the tuned VIT of some champions sits far from the budget (see `reports/balance.md` and the table at the end of it). That is information for the designer — *those champions' stats/specialties are the real balance problem* — not a recommendation to ship tuned VIT.
+* **Later changes:** Geronimo's dodge specialty was replaced by Blood-Loss immunity (it made him unkillable even at minimum VIT); D.D. Cyber Savant got STR-based stats and a Cybernetic Arm (his MND-heavy stats had too few castable cards for VIT tuning to help).
 * **Fist Fighter** (master): VIT 90 vs a combined budget of 100 — reported in `reports/outliers.md`, not "fixed".
 * **New cards (38)** are `copies: 1`, `image.file: null` (no art; the UI draws a placeholder), within ±10% of the power curve under *my* value table for riders (poison, blood, removal, draw…). Themes: ranged/firearm (Revolver, rifle, shotgun, Quick Draw, Return Fire…), fire (Ember Strike…Inferno, Flame Gauntlets, Burning Dojo), Katana for Samurai, CHR/MND attack lines, poison (Envenomed Strike, Venom Lore, Venom Swamp, Antivenom, Charm of Warding).
 * Firearms are modelled as a new tag set (`Firearm`, `Ranged`, `Reach`); a Firearm card needs a Firearm equipped; Ranged attacks use `reach`.
