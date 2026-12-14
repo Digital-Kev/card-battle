@@ -31,7 +31,7 @@ function makePlayer(state: GameState, idx: PlayerIndex, champ: ChampDef, deckIds
     timed: [], roundWins: 0, specialtyUsed: 0, dodgeUsed: 0, painBank: 0, revealed: [], extraDraw: 0,
     stats: { STR: s.STR, DEX: s.DEX, MND: s.MND, SPR: s.SPR, CHR: s.CHR } as Record<Stat, number>,
   }
-  for (const id of deckIds) p.deck.push(newInst(state, getCard(id)))
+  for (const id of deckIds) { const inst = newInst(state, getCard(id)); inst.owner = idx; p.deck.push(inst) }
   return p
 }
 

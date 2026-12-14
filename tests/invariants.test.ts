@@ -8,6 +8,7 @@ const champs = listChampions()
 
 function check(s: GameState, expectedCounts: [number, number]): void {
   const seen = new Set<string>()
+  const owned: [number, number] = [0, 0]
   for (const p of s.players) {
     expect(Number.isInteger(p.vit)).toBe(true)
     expect(p.vit).toBeGreaterThanOrEqual(0)
@@ -17,14 +18,14 @@ function check(s: GameState, expectedCounts: [number, number]): void {
     expect(p.mp).toBeGreaterThanOrEqual(0)
     expect(Number.isInteger(p.mp)).toBe(true)
     expect(p.painBank).toBeGreaterThanOrEqual(0)
-    let n = 0
     for (const c of allInsts(p)) {
       expect(seen.has(c.uid), `duplicate zone entry ${c.uid}`).toBe(false)
       seen.add(c.uid)
-      if (!c.token) n++
+      if (!c.token) owned[c.owner ?? p.idx]++
     }
-    expect(n).toBe(expectedCounts[p.idx])
   }
+  // every card still exists exactly once, and belongs to the player it started with (it may be held by the opponent after a steal)
+  expect(owned).toEqual(expectedCounts)
 }
 
 function runRandom(seed: number, ci: [number, number], style: 'legal' | 'greedy', wild: boolean, rules = {}): GameState {
@@ -52,7 +53,7 @@ describe('invariants (property based)', () => {
     fc.assert(fc.property(fc.integer({ min: 1, max: 1e6 }), fc.integer({ min: 0, max: 80 }), fc.integer({ min: 0, max: 80 }), (seed, a, b) => { runRandom(seed, [a, b], 'legal', false); return true }), { numRuns: 25 })
   })
   it('random legal play with arbitrary (even nonsensical) decks', () => {
-    fc.assert(fc.property(fc.integer({ min: 1, max: 1e6 }), fc.integer({ min: 0, max: 80 }), fc.integer({ min: 0, max: 80 }), (seed, a, b) => { runRandom(seed, [a, b], 'legal', true); return true }), { numRuns: 25 })
+    fc.assert(fc.property(fc.integer({ min: 1, max: 1e6 }), fc.integer({ min: 0, max: 80 }), fc.integer({ min: 0, max: 80 }), (seed, a, b) => { runRandom(seed, [a, b], 'legal', true); return true }), { numRuns: 25, examples: [[111406, 7, 59]] })
   })
   it('greedy play keeps invariants too', () => {
     fc.assert(fc.property(fc.integer({ min: 1, max: 1e6 }), fc.integer({ min: 0, max: 80 }), fc.integer({ min: 0, max: 80 }), (seed, a, b) => { runRandom(seed, [a, b], 'greedy', false); return true }), { numRuns: 25 })

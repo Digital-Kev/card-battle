@@ -204,7 +204,17 @@ export function applyStartEquipped(state: GameState, p: PlayerState): void {
   }
 }
 
+/** Cards taken from the opponent (Hand it Over …) go back to their owner's discard pile when a round ends. */
+function returnStolenCards(state: GameState): void {
+  for (const p of state.players) {
+    for (const c of [...allInsts(p)]) {
+      if (c.owner !== undefined && c.owner !== p.idx) { detach(p, c.uid); state.players[c.owner].discard.push(c) }
+    }
+  }
+}
+
 function resetForNewRound(state: GameState): void {
+  returnStolenCards(state)
   for (const p of state.players) {
     for (const c of [...p.perpetuals]) { detach(p, c.uid); c.counter = undefined; p.discard.push(c) }
     for (const c of [...p.cons]) { detach(p, c.uid); c.counter = undefined; p.discard.push(c) }

@@ -270,6 +270,7 @@ export interface CardInst {
   grip?: 1 | 2
   counter?: number
   used?: boolean                // once-per-turn passive used this turn
+  owner?: PlayerIndex           // original owner (cards can be stolen, e.g. Hand it Over)
   token?: boolean
   faceDown?: boolean
 }
